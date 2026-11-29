@@ -19,7 +19,9 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "2",
           "consultada_en": "2026-11-24T18:07:52.736030+00:00",
-          "estado": "pendiente"
+          "estado": "acertado",
+          "marcador": "2-3",
+          "fuente_resultado": "football-data.org"
         },
         {
           "liga": "ESP",
@@ -41,8 +43,8 @@
       "registrada_en": "2026-11-24T18:21:34.304241+00:00",
       "stake": 5,
       "cuota": 1.5889,
-      "estado": "pendiente",
-      "beneficio": null,
+      "estado": "acertada",
+      "beneficio": 2.94,
       "partidos": [
         {
           "liga": "SCO",
@@ -70,17 +72,20 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "1",
           "consultada_en": "2026-11-24T18:07:52.690909+00:00",
-          "estado": "pendiente"
+          "estado": "acertado",
+          "marcador": "4-0",
+          "fuente_resultado": "football-data.org"
         }
-      ]
+      ],
+      "liquidada_en": "2026-11-29T09:37:09.679721+00:00"
     },
     {
       "dia": "2026-11-24",
       "registrada_en": "2026-11-24T18:21:34.304241+00:00",
       "stake": 5,
       "cuota": 1.9206,
-      "estado": "pendiente",
-      "beneficio": null,
+      "estado": "fallada",
+      "beneficio": -5,
       "partidos": [
         {
           "liga": "ESP",
@@ -93,7 +98,9 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "1",
           "consultada_en": "2026-11-24T18:07:52.745864+00:00",
-          "estado": "pendiente"
+          "estado": "fallado",
+          "marcador": "0-1",
+          "fuente_resultado": "football-data.org"
         },
         {
           "liga": "NED",
@@ -106,9 +113,12 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "1",
           "consultada_en": "2026-11-24T18:08:05.497824+00:00",
-          "estado": "pendiente"
+          "estado": "acertado",
+          "marcador": "4-0",
+          "fuente_resultado": "football-data.org"
         }
-      ]
+      ],
+      "liquidada_en": "2026-11-29T09:37:09.679721+00:00"
     },
     {
       "dia": "2026-11-24",
@@ -129,7 +139,9 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "2",
           "consultada_en": "2026-11-24T18:08:05.509788+00:00",
-          "estado": "pendiente"
+          "estado": "fallado",
+          "marcador": "0-0",
+          "fuente_resultado": "OpenLigaDB"
         },
         {
           "liga": "ITA",
@@ -165,7 +177,9 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "1",
           "consultada_en": "2026-11-24T18:07:52.758970+00:00",
-          "estado": "pendiente"
+          "estado": "acertado",
+          "marcador": "2-1",
+          "fuente_resultado": "SportAPI.ai"
         },
         {
           "liga": "GRE",
@@ -184,7 +198,7 @@
     }
   ],
   "version": 2,
-  "actualizado_en": "2026-11-28T09:35:26.965919+00:00",
+  "actualizado_en": "2026-11-29T09:37:09.679721+00:00",
   "stake_simulado": 5,
   "confirmaciones": {}
 }
