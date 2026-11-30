@@ -69,6 +69,22 @@ button:focus-visible,select:focus-visible{outline:2px solid #4ade80;outline-offs
  footer{padding:20px 12px;font-size:11px}
 }
 @media(max-width:340px){.ligas{grid-template-columns:1fr} .tarjeta{padding:9px}}
+
+/* Estados del seguimiento: símbolos y texto, no solo color. */
+.partido-seguimiento{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0;overflow-wrap:anywhere}
+.detalle-seguimiento{font-size:12px;color:#cbd5e1}
+.resultado-seguimiento{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:3px}
+.estado-seguimiento{display:inline-flex;align-items:center;gap:4px;padding:4px 8px;border-radius:6px;border:1px solid;font-weight:700;font-size:12px;line-height:1.4;white-space:nowrap;max-width:100%}
+.estado-acierto{color:#86efac;background:#14532d;border-color:#22c55e}
+.estado-fallo{color:#fecaca;background:#7f1d1d;border-color:#ef4444}
+.estado-pendiente{color:#e2e8f0;background:#334155;border-color:#64748b}
+.estado-anulado{color:#fde68a;background:#422006;border-color:#a16207}
+.marcador-seguimiento{font-variant-numeric:tabular-nums;font-size:15px;color:#f1f5f9}
+@media(max-width:700px){
+ #lista-seguimiento table.fichas td:nth-child(2),#lista-seguimiento table.fichas td:nth-child(3){grid-template-columns:1fr;gap:4px;padding:10px 0}
+ #lista-seguimiento table.fichas td:nth-child(3){border-top:1px solid #475569}
+ #lista-seguimiento .estado-seguimiento{justify-self:start}
+}
 </style>
 </head>
 <body>
@@ -163,8 +179,8 @@ button:focus-visible,select:focus-visible{outline:2px solid #4ade80;outline-offs
 <footer>Fútbol Dashboard | Versión 1.2<br>Football data provided by the Football-Data.org API · Bundesliga: OpenLigaDB</footer>
 
 <script src="datos.js?v=20261124-1835"></script>
-<script src="panel.js?v=20261126-mobile2"></script>
-<script src="seguimiento.js?v=20261124-1920"></script>
+<script src="panel.js?v=20261130-estados1"></script>
+<script src="seguimiento.js?v=20261130-estados1"></script>
 
 </body>
 </html>

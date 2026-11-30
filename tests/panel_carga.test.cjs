@@ -62,5 +62,29 @@ const contexto=vm.createContext({
   assert.equal(doble[5].textContent,"1.50");
   assert.equal(doble[6].textContent,"2.25");
   assert.ok(doble.every(c=>!String(c.textContent).includes("MoviOdds")));
-  console.log("Carga completa y formato móvil de dobles comprobados.");
+  // Verificar el seguimiento con estados reales del esquema, incluidos empate/fallo y anulados.
+  registro.actualizado_en="2026-11-30T12:00:00Z";
+  const p1={...partido("Equipo A","Equipo B","2026-11-29T18:00:00Z"),favorito:"Equipo A",estado:"acertado",marcador:"2-1"};
+  const p2={...partido("Equipo C","Equipo D","2026-11-29T19:00:00Z"),favorito:"Equipo C",estado:"fallado",marcador:"1-1"};
+  registro.dobles=[
+    {registrada_en:"2026-11-24T19:00:00Z",cuota:2.25,stake:5,estado:"pendiente",beneficio:null,partidos:[{...p1,estado:"pendiente",marcador:null},{...p2,estado:"anulado",marcador:null}]},
+    {registrada_en:"2026-11-24T19:00:00Z",cuota:2.25,stake:5,estado:"fallada",beneficio:-5,partidos:[p1,p2]}
+  ];
+  await vm.runInContext(fs.readFileSync("seguimiento.js","utf8"),contexto);
+  const filasSeguimiento=obtener("#lista-seguimiento").children[0].children[1].children;
+  const primera=filasSeguimiento[0].children;
+  const resultado1=primera[1].children[0].children[3];
+  const resultado2=primera[2].children[0].children[3];
+  assert.equal(resultado1.children[0].className,"estado-seguimiento estado-acierto");
+  assert.equal(resultado1.children[0].textContent,"✓ Acertado");
+  assert.equal(resultado1.children[1].textContent,"2-1");
+  assert.equal(resultado2.children[0].className,"estado-seguimiento estado-fallo");
+  assert.equal(resultado2.children[0].textContent,"✕ Fallado");
+  assert.equal(resultado2.children[1].textContent,"1-1");
+  assert.equal(primera[5].children[0].textContent,"✕ Fallada");
+  const segunda=filasSeguimiento[1].children;
+  assert.equal(segunda[1].children[0].children[3].children[0].textContent,"… Pendiente");
+  assert.equal(segunda[2].children[0].children[3].children[0].textContent,"— Anulado");
+  assert.equal(segunda[5].children[0].className,"estado-seguimiento estado-pendiente");
+  console.log("Carga completa, formato móvil y estados del seguimiento comprobados.");
 })().catch(e=>{console.error(e);process.exitCode=1;});

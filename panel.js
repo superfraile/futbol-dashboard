@@ -6,7 +6,7 @@ function tabla(dest,headers,rows){
  headers.forEach(v=>{const c=document.createElement("th");c.textContent=v;h.append(c)});
  const fichas=["Equipo fijo","Local","Favorito fijo","Partido 1","Registro"].some(k=>headers.includes(k));
  if(fichas){t.className="fichas";t.setAttribute("role","table");}
- const b=t.createTBody();rows.forEach(row=>{const r=b.insertRow();row.forEach((v,i)=>{const c=r.insertCell();c.textContent=v??"—";c.setAttribute("data-label",headers[i]||"");})});
+ const b=t.createTBody();rows.forEach(row=>{const r=b.insertRow();row.forEach((v,i)=>{const c=r.insertCell();if(typeof v==="function")v(c);else c.textContent=v??"—";c.setAttribute("data-label",headers[i]||"");})});
  dest.replaceChildren(t);
 }
 function liga(){
