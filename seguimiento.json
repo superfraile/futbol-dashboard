@@ -5,8 +5,8 @@
       "registrada_en": "2026-11-24T18:21:34.304241+00:00",
       "stake": 5,
       "cuota": 1.85,
-      "estado": "pendiente",
-      "beneficio": null,
+      "estado": "acertada",
+      "beneficio": 4.25,
       "partidos": [
         {
           "liga": "ESP",
@@ -34,9 +34,12 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "2",
           "consultada_en": "2026-11-24T18:07:52.763206+00:00",
-          "estado": "pendiente"
+          "estado": "acertado",
+          "marcador": "1-5",
+          "fuente_resultado": "football-data.org"
         }
-      ]
+      ],
+      "liquidada_en": "2026-11-30T09:58:21.920648+00:00"
     },
     {
       "dia": "2026-11-24",
@@ -163,8 +166,8 @@
       "registrada_en": "2026-11-24T18:21:34.304241+00:00",
       "stake": 5,
       "cuota": 2.0192,
-      "estado": "pendiente",
-      "beneficio": null,
+      "estado": "acertada",
+      "beneficio": 5.1,
       "partidos": [
         {
           "liga": "SCO",
@@ -192,13 +195,16 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "1",
           "consultada_en": "2026-11-24T18:07:52.760627+00:00",
-          "estado": "pendiente"
+          "estado": "acertado",
+          "marcador": "3-2",
+          "fuente_resultado": "SportAPI.ai"
         }
-      ]
+      ],
+      "liquidada_en": "2026-11-30T09:58:21.920648+00:00"
     }
   ],
   "version": 2,
-  "actualizado_en": "2026-11-29T09:37:09.679721+00:00",
+  "actualizado_en": "2026-11-30T09:58:21.920648+00:00",
   "stake_simulado": 5,
   "confirmaciones": {}
 }
