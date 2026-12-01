@@ -204,10 +204,89 @@
         }
       ],
       "liquidada_en": "2026-11-30T09:58:21.920648+00:00"
+    },
+    {
+      "dia": "2026-12-01",
+      "semana_confirmada": "2026-12-01",
+      "registrada_en": "2026-12-01T19:41:00.048975+00:00",
+      "stake": 5,
+      "cuota": 1.9643,
+      "estado": "pendiente",
+      "beneficio": null,
+      "partidos": [
+        {
+          "liga": "NOR",
+          "fecha": "2026-12-05T15:00:00+00:00",
+          "local": "Aalesund",
+          "visitante": "Bodø / Glimt",
+          "favorito": "Bodo/Glimt",
+          "equipo_proveedor": "Bodø / Glimt",
+          "cuota": 1.25,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "2",
+          "consultada_en": "2026-12-01T17:59:42.528017+00:00",
+          "estado": "pendiente"
+        },
+        {
+          "liga": "SCO",
+          "fecha": "2026-12-07T20:00:00+00:00",
+          "local": "Hibernian",
+          "visitante": "Rangers",
+          "favorito": "Rangers",
+          "equipo_proveedor": "Rangers",
+          "cuota": 1.5714285714285714,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "2",
+          "consultada_en": "2026-12-01T17:59:16.612997+00:00",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "dia": "2026-12-01",
+      "semana_confirmada": "2026-12-01",
+      "registrada_en": "2026-12-01T19:41:00.048975+00:00",
+      "stake": 5,
+      "cuota": 2.1538,
+      "estado": "pendiente",
+      "beneficio": null,
+      "partidos": [
+        {
+          "liga": "SCO",
+          "fecha": "2026-12-02T19:45:00+00:00",
+          "local": "Dundee",
+          "visitante": "Celtic",
+          "favorito": "Celtic",
+          "equipo_proveedor": "Celtic",
+          "cuota": 1.3333333333333333,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "2",
+          "consultada_en": "2026-12-01T17:59:16.619379+00:00",
+          "estado": "pendiente"
+        },
+        {
+          "liga": "ESP",
+          "fecha": "2026-12-06T15:15:00Z",
+          "local": "Athletic Club",
+          "visitante": "Real Madrid CF",
+          "favorito": "Real Madrid",
+          "equipo_proveedor": "Real Madrid CF",
+          "cuota": 1.6153846153846154,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "2",
+          "consultada_en": "2026-12-01T17:59:16.681039+00:00",
+          "estado": "pendiente"
+        }
+      ]
     }
   ],
   "version": 2,
-  "actualizado_en": "2026-12-01T11:05:21.960995+00:00",
+  "actualizado_en": "2026-12-01T19:41:00.048975+00:00",
   "stake_simulado": 5,
-  "confirmaciones": {}
+  "confirmaciones": {
+    "2026-12-01": {
+      "confirmada_en": "2026-12-01T19:41:00.048975+00:00",
+      "cantidad": 2
+    }
+  }
 }
