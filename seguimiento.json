@@ -128,8 +128,8 @@
       "registrada_en": "2026-11-24T18:21:34.304241+00:00",
       "stake": 5,
       "cuota": 2.125,
-      "estado": "pendiente",
-      "beneficio": null,
+      "estado": "fallada",
+      "beneficio": -5,
       "partidos": [
         {
           "liga": "GER",
@@ -157,9 +157,12 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "2",
           "consultada_en": "2026-11-24T18:07:52.687733+00:00",
-          "estado": "pendiente"
+          "estado": "acertado",
+          "marcador": "0-1",
+          "fuente_resultado": "football-data.org"
         }
-      ]
+      ],
+      "liquidada_en": "2026-12-01T11:05:21.960995+00:00"
     },
     {
       "dia": "2026-11-24",
@@ -204,7 +207,7 @@
     }
   ],
   "version": 2,
-  "actualizado_en": "2026-11-30T09:58:21.920648+00:00",
+  "actualizado_en": "2026-12-01T11:05:21.960995+00:00",
   "stake_simulado": 5,
   "confirmaciones": {}
 }
