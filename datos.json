@@ -18159,16 +18159,9 @@
       "ppp_rival": 1.13,
       "bonus_local": 0.0,
       "valoracion": 1.14,
-      "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "cuota": 1.38,
-      "consultada_en": "2026-12-02T17:56:39.823230+00:00",
-      "ultimo_cambio": "2026-12-02T17:43:10.412290+00:00",
-      "cuota_verificada": true,
-      "casa_apuestas": "MoviOdds",
-      "mercado": "1X2",
-      "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "estado": "Pendiente de cuota actualizada",
+      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds",
+      "cuota": null
     },
     {
       "liga": "SCO",
@@ -18319,7 +18312,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.25,
-      "consultada_en": "2026-12-02T17:56:16.595151+00:00",
+      "consultada_en": "2026-12-02T19:57:49.254974+00:00",
       "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -18475,9 +18468,9 @@
       "valoracion": 0.9,
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "cuota": 1.6666666666666665,
-      "consultada_en": "2026-12-02T17:56:38.286808+00:00",
-      "ultimo_cambio": "2026-12-02T13:39:24.129961+00:00",
+      "cuota": 1.6153846153846154,
+      "consultada_en": "2026-12-02T19:57:17.647912+00:00",
+      "ultimo_cambio": "2026-12-02T19:49:28.156976+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
@@ -18543,7 +18536,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5714285714285714,
-      "consultada_en": "2026-12-02T17:56:38.313647+00:00",
+      "consultada_en": "2026-12-02T19:57:17.647115+00:00",
       "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -18569,7 +18562,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.25,
-          "consultada_en": "2026-12-02T17:56:16.595151+00:00",
+          "consultada_en": "2026-12-02T19:57:49.254974+00:00",
           "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -18591,7 +18584,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.5714285714285714,
-          "consultada_en": "2026-12-02T17:56:38.313647+00:00",
+          "consultada_en": "2026-12-02T19:57:17.647115+00:00",
           "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -18601,55 +18594,6 @@
         }
       ],
       "cuota_combinada": 1.964
-    },
-    {
-      "partidos": [
-        {
-          "liga": "SCO",
-          "fecha": "2026-12-02T19:45:00+00:00",
-          "local": "Dundee",
-          "visitante": "Celtic",
-          "favorito": "Celtic",
-          "equipo_proveedor": "Celtic",
-          "ppp": 2.27,
-          "ppp_rival": 1.13,
-          "bonus_local": 0.0,
-          "valoracion": 1.14,
-          "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "cuota": 1.38,
-          "consultada_en": "2026-12-02T17:56:39.823230+00:00",
-          "ultimo_cambio": "2026-12-02T17:43:10.412290+00:00",
-          "cuota_verificada": true,
-          "casa_apuestas": "MoviOdds",
-          "mercado": "1X2",
-          "seleccion": "2",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
-        },
-        {
-          "liga": "ESP",
-          "fecha": "2026-12-06T15:15:00Z",
-          "local": "Athletic Club",
-          "visitante": "Real Madrid CF",
-          "favorito": "Real Madrid",
-          "equipo_proveedor": "Real Madrid CF",
-          "ppp": 2.36,
-          "ppp_rival": 1.46,
-          "bonus_local": 0.0,
-          "valoracion": 0.9,
-          "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "cuota": 1.6666666666666665,
-          "consultada_en": "2026-12-02T17:56:38.286808+00:00",
-          "ultimo_cambio": "2026-12-02T13:39:24.129961+00:00",
-          "cuota_verificada": true,
-          "casa_apuestas": "MoviOdds",
-          "mercado": "1X2",
-          "seleccion": "2",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
-        }
-      ],
-      "cuota_combinada": 2.3
     }
   ],
   "fecha_estadisticas_por_liga": {
@@ -18662,51 +18606,29 @@
     "TUR": "2026-11-30T05:54:21.041027+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-02T17:57:00.779963+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-02T19:57:55.022526+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 1275,
+    "partidos_proveedor": 1283,
     "candidatos": 26,
     "candidatos_sin_hora": 0,
-    "emparejamientos_unicos": 6,
-    "emparejados_con_mercado_1x2_vigente": 6,
-    "selecciones_en_rango": 4,
-    "emparejados_con_favorito_identificado": 6,
+    "emparejamientos_unicos": 5,
+    "emparejados_con_mercado_1x2_vigente": 5,
+    "selecciones_en_rango": 3,
+    "emparejados_con_favorito_identificado": 5,
     "sin_cuota_vigente_del_favorito": 0,
     "cuotas_fuera_de_1_20_a_1_80": 2,
     "candidatos_con_nombres_exactos_en_proveedor": 4,
-    "coincidencias_nombres_sin_horario_compatible": 0,
+    "coincidencias_nombres_sin_horario_compatible": 1,
     "nombres_coincidentes_con_horario_mas_de_3h": 0,
     "nombres_coincidentes_sin_hora_proveedor": 0,
     "detalle_mercado_1x2": {
-      "con_grupo_1x2": 6,
-      "grupo_1x2_con_cotizaciones_recientes": 6
+      "con_grupo_1x2": 5,
+      "grupo_1x2_con_cotizaciones_recientes": 5
     },
     "formatos_fechas_cuotas": {
-      "ts:iso_con_zona": 18
+      "ts:iso_con_zona": 15
     },
     "propuestas_equivalencias_no_validadas": [
-      {
-        "local": "Real Sociedad de Fútbol",
-        "visitante": "Real Madrid CF",
-        "posibles": [
-          [
-            0.83,
-            "Real Sociedad",
-            "Real Madrid"
-          ]
-        ]
-      },
-      {
-        "local": "Rangers",
-        "visitante": "Dundee United",
-        "posibles": [
-          [
-            0.929,
-            "Rangers",
-            "Dundee Utd"
-          ]
-        ]
-      },
       {
         "local": "Brentford FC",
         "visitante": "Arsenal FC",
@@ -18895,12 +18817,12 @@
         ]
       }
     ],
-    "partidos_con_polled_at": 6,
-    "antiguedad_comprobacion_minima_minutos": 0.3,
-    "antiguedad_comprobacion_maxima_minutos": 0.7,
-    "antiguedad_1x2_minima_minutos": 13.8,
-    "antiguedad_1x2_maxima_minutos": 5685.2,
+    "partidos_con_polled_at": 5,
+    "antiguedad_comprobacion_minima_minutos": 0.1,
+    "antiguedad_comprobacion_maxima_minutos": 0.6,
+    "antiguedad_1x2_minima_minutos": 8.4,
+    "antiguedad_1x2_maxima_minutos": 5806.1,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 16
+    "cotizaciones_1x2_mas_de_60_minutos": 12
   }
 }
