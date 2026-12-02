@@ -6,7 +6,6 @@ on:
       - 'scripts/construir_datos.py'
       - 'scripts/estadisticas.py'
       - 'scripts/elo.py'
-      - 'tests/test_*.py'
       - '.github/workflows/reconstruir-seleccion.yml'
   workflow_dispatch:
 permissions:
@@ -19,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
