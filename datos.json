@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-02T22:25:59.881357+00:00",
+  "ultima_actualizacion": "2026-12-02T22:27:15.920440+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -2856,13 +2856,13 @@
     {
       "liga": "SCO",
       "equipo": "Celtic",
-      "elo": 1559.0,
+      "elo": 1568.2,
       "equipo_proveedor": "Celtic"
     },
     {
       "liga": "SCO",
       "equipo": "Rangers",
-      "elo": 1588.0,
+      "elo": 1594.2,
       "equipo_proveedor": "Rangers"
     },
     {
@@ -3036,7 +3036,7 @@
     {
       "liga": "TUR",
       "equipo": "Galatasaray",
-      "elo": 1576.1,
+      "elo": 1576.9,
       "equipo_proveedor": "Galatasaray"
     },
     {
@@ -12911,15 +12911,15 @@
           "victorias_pct": 25.0
         },
         "local": {
-          "pj": 7,
-          "g": 3,
+          "pj": 8,
+          "g": 4,
           "e": 1,
           "p": 3,
-          "gf": 10,
-          "gc": 12,
-          "puntos": 10,
-          "ppp": 1.43,
-          "victorias_pct": 42.86
+          "gf": 12,
+          "gc": 13,
+          "puntos": 13,
+          "ppp": 1.62,
+          "victorias_pct": 50.0
         }
       },
       "AGF": {
@@ -13092,15 +13092,15 @@
       },
       "Nordsjælland": {
         "visitante": {
-          "pj": 8,
+          "pj": 9,
           "g": 2,
           "e": 4,
-          "p": 2,
-          "gf": 17,
-          "gc": 14,
+          "p": 3,
+          "gf": 18,
+          "gc": 16,
           "puntos": 10,
-          "ppp": 1.25,
-          "victorias_pct": 25.0
+          "ppp": 1.11,
+          "victorias_pct": 22.22
         },
         "local": {
           "pj": 7,
@@ -13177,15 +13177,15 @@
           "victorias_pct": 28.57
         },
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 3,
           "e": 2,
-          "p": 2,
+          "p": 3,
           "gf": 14,
-          "gc": 10,
+          "gc": 13,
           "puntos": 11,
-          "ppp": 1.57,
-          "victorias_pct": 42.86
+          "ppp": 1.38,
+          "victorias_pct": 37.5
         }
       },
       "Rangers": {
@@ -13201,28 +13201,28 @@
           "victorias_pct": 62.5
         },
         "local": {
-          "pj": 7,
-          "g": 6,
+          "pj": 8,
+          "g": 7,
           "e": 0,
           "p": 1,
-          "gf": 15,
+          "gf": 18,
           "gc": 6,
-          "puntos": 18,
-          "ppp": 2.57,
-          "victorias_pct": 85.71
+          "puntos": 21,
+          "ppp": 2.62,
+          "victorias_pct": 87.5
         }
       },
       "Falkirk": {
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 4,
-          "e": 0,
+          "e": 1,
           "p": 3,
-          "gf": 11,
-          "gc": 8,
-          "puntos": 12,
-          "ppp": 1.71,
-          "victorias_pct": 57.14
+          "gf": 12,
+          "gc": 9,
+          "puntos": 13,
+          "ppp": 1.62,
+          "victorias_pct": 50.0
         },
         "visitante": {
           "pj": 8,
@@ -13238,15 +13238,15 @@
       },
       "St. Mirren": {
         "visitante": {
-          "pj": 7,
-          "g": 2,
+          "pj": 8,
+          "g": 3,
           "e": 0,
           "p": 5,
-          "gf": 5,
-          "gc": 14,
-          "puntos": 6,
-          "ppp": 0.86,
-          "victorias_pct": 28.57
+          "gf": 9,
+          "gc": 15,
+          "puntos": 9,
+          "ppp": 1.12,
+          "victorias_pct": 37.5
         },
         "local": {
           "pj": 8,
@@ -13273,15 +13273,15 @@
           "victorias_pct": 37.5
         },
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 2,
           "e": 1,
-          "p": 4,
-          "gf": 13,
-          "gc": 14,
+          "p": 5,
+          "gf": 14,
+          "gc": 18,
           "puntos": 7,
-          "ppp": 1.0,
-          "victorias_pct": 28.57
+          "ppp": 0.88,
+          "victorias_pct": 25.0
         }
       },
       "Hearts": {
@@ -13297,28 +13297,28 @@
           "victorias_pct": 42.86
         },
         "local": {
-          "pj": 7,
-          "g": 5,
+          "pj": 8,
+          "g": 6,
           "e": 1,
           "p": 1,
-          "gf": 20,
-          "gc": 10,
-          "puntos": 16,
-          "ppp": 2.29,
-          "victorias_pct": 71.43
+          "gf": 24,
+          "gc": 11,
+          "puntos": 19,
+          "ppp": 2.38,
+          "victorias_pct": 75.0
         }
       },
       "St. Johnstone": {
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 3,
           "e": 3,
-          "p": 1,
-          "gf": 12,
-          "gc": 10,
+          "p": 2,
+          "gf": 13,
+          "gc": 14,
           "puntos": 12,
-          "ppp": 1.71,
-          "victorias_pct": 42.86
+          "ppp": 1.5,
+          "victorias_pct": 37.5
         },
         "visitante": {
           "pj": 8,
@@ -13345,15 +13345,15 @@
           "victorias_pct": 25.0
         },
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 1,
           "e": 2,
-          "p": 4,
-          "gf": 9,
-          "gc": 19,
+          "p": 5,
+          "gf": 10,
+          "gc": 21,
           "puntos": 5,
-          "ppp": 0.71,
-          "victorias_pct": 14.29
+          "ppp": 0.62,
+          "victorias_pct": 12.5
         }
       },
       "Hibernian": {
@@ -13369,28 +13369,28 @@
           "victorias_pct": 12.5
         },
         "visitante": {
-          "pj": 7,
-          "g": 3,
+          "pj": 8,
+          "g": 4,
           "e": 1,
           "p": 3,
-          "gf": 10,
-          "gc": 9,
-          "puntos": 10,
-          "ppp": 1.43,
-          "victorias_pct": 42.86
+          "gf": 12,
+          "gc": 10,
+          "puntos": 13,
+          "ppp": 1.62,
+          "victorias_pct": 50.0
         }
       },
       "Motherwell": {
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 1,
-          "e": 3,
+          "e": 4,
           "p": 3,
-          "gf": 11,
-          "gc": 13,
-          "puntos": 6,
-          "ppp": 0.86,
-          "victorias_pct": 14.29
+          "gf": 12,
+          "gc": 14,
+          "puntos": 7,
+          "ppp": 0.88,
+          "victorias_pct": 12.5
         },
         "local": {
           "pj": 8,
@@ -13417,15 +13417,15 @@
           "victorias_pct": 75.0
         },
         "visitante": {
-          "pj": 7,
-          "g": 5,
+          "pj": 8,
+          "g": 6,
           "e": 0,
           "p": 2,
-          "gf": 13,
-          "gc": 8,
-          "puntos": 15,
-          "ppp": 2.14,
-          "victorias_pct": 71.43
+          "gf": 16,
+          "gc": 9,
+          "puntos": 18,
+          "ppp": 2.25,
+          "victorias_pct": 75.0
         }
       },
       "Dundee": {
@@ -13441,15 +13441,15 @@
           "victorias_pct": 25.0
         },
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 3,
           "e": 2,
-          "p": 2,
-          "gf": 11,
-          "gc": 15,
+          "p": 3,
+          "gf": 12,
+          "gc": 18,
           "puntos": 11,
-          "ppp": 1.57,
-          "victorias_pct": 42.86
+          "ppp": 1.38,
+          "victorias_pct": 37.5
         }
       }
     },
@@ -14370,54 +14370,6 @@
       }
     },
     "GRE": {
-      "AEK Athens": {
-        "local": {
-          "pj": 6,
-          "g": 6,
-          "e": 0,
-          "p": 0,
-          "gf": 22,
-          "gc": 3,
-          "puntos": 18,
-          "ppp": 3.0,
-          "victorias_pct": 100.0
-        },
-        "visitante": {
-          "pj": 5,
-          "g": 2,
-          "e": 2,
-          "p": 1,
-          "gf": 5,
-          "gc": 5,
-          "puntos": 8,
-          "ppp": 1.6,
-          "victorias_pct": 40.0
-        }
-      },
-      "Iraklis 1908": {
-        "visitante": {
-          "pj": 7,
-          "g": 1,
-          "e": 3,
-          "p": 3,
-          "gf": 7,
-          "gc": 14,
-          "puntos": 6,
-          "ppp": 0.86,
-          "victorias_pct": 14.29
-        },
-        "local": {
-          "pj": 5,
-          "g": 2,
-          "e": 1,
-          "p": 2,
-          "gf": 9,
-          "gc": 6,
-          "puntos": 7,
-          "ppp": 1.4,
-          "victorias_pct": 40.0
-        }
-      },
       "Kalamata": {
         "local": {
           "pj": 6,
@@ -14464,6 +14416,54 @@
           "puntos": 13,
           "ppp": 2.17,
           "victorias_pct": 66.67
+        }
+      },
+      "AEK Athens": {
+        "local": {
+          "pj": 6,
+          "g": 6,
+          "e": 0,
+          "p": 0,
+          "gf": 22,
+          "gc": 3,
+          "puntos": 18,
+          "ppp": 3.0,
+          "victorias_pct": 100.0
+        },
+        "visitante": {
+          "pj": 5,
+          "g": 2,
+          "e": 2,
+          "p": 1,
+          "gf": 5,
+          "gc": 5,
+          "puntos": 8,
+          "ppp": 1.6,
+          "victorias_pct": 40.0
+        }
+      },
+      "Iraklis 1908": {
+        "visitante": {
+          "pj": 7,
+          "g": 1,
+          "e": 3,
+          "p": 3,
+          "gf": 7,
+          "gc": 14,
+          "puntos": 6,
+          "ppp": 0.86,
+          "victorias_pct": 14.29
+        },
+        "local": {
+          "pj": 5,
+          "g": 2,
+          "e": 1,
+          "p": 2,
+          "gf": 9,
+          "gc": 6,
+          "puntos": 7,
+          "ppp": 1.4,
+          "victorias_pct": 40.0
         }
       },
       "Olympiakos": {
@@ -15685,15 +15685,15 @@
           "victorias_pct": 42.86
         },
         "visitante": {
-          "pj": 13,
+          "pj": 14,
           "g": 2,
           "e": 4,
-          "p": 7,
+          "p": 8,
           "gf": 18,
-          "gc": 29,
+          "gc": 31,
           "puntos": 10,
-          "ppp": 0.77,
-          "victorias_pct": 15.38
+          "ppp": 0.71,
+          "victorias_pct": 14.29
         }
       },
       "Viking": {
@@ -15853,15 +15853,15 @@
           "victorias_pct": 57.14
         },
         "local": {
-          "pj": 13,
-          "g": 7,
+          "pj": 14,
+          "g": 8,
           "e": 1,
           "p": 5,
-          "gf": 25,
+          "gf": 27,
           "gc": 21,
-          "puntos": 22,
-          "ppp": 1.69,
-          "victorias_pct": 53.85
+          "puntos": 25,
+          "ppp": 1.79,
+          "victorias_pct": 57.14
         }
       },
       "KFUM": {
@@ -17312,54 +17312,6 @@
       }
     },
     "SUI": {
-      "Lausanne-Sport": {
-        "local": {
-          "pj": 7,
-          "g": 0,
-          "e": 3,
-          "p": 4,
-          "gf": 11,
-          "gc": 18,
-          "puntos": 3,
-          "ppp": 0.43,
-          "victorias_pct": 0.0
-        },
-        "visitante": {
-          "pj": 8,
-          "g": 1,
-          "e": 3,
-          "p": 4,
-          "gf": 3,
-          "gc": 7,
-          "puntos": 6,
-          "ppp": 0.75,
-          "victorias_pct": 12.5
-        }
-      },
-      "Grasshoppers": {
-        "visitante": {
-          "pj": 7,
-          "g": 1,
-          "e": 2,
-          "p": 4,
-          "gf": 7,
-          "gc": 15,
-          "puntos": 5,
-          "ppp": 0.71,
-          "victorias_pct": 14.29
-        },
-        "local": {
-          "pj": 8,
-          "g": 2,
-          "e": 3,
-          "p": 3,
-          "gf": 12,
-          "gc": 17,
-          "puntos": 9,
-          "ppp": 1.12,
-          "victorias_pct": 25.0
-        }
-      },
       "Servette": {
         "local": {
           "pj": 8,
@@ -17406,6 +17358,54 @@
           "puntos": 4,
           "ppp": 0.57,
           "victorias_pct": 14.29
+        }
+      },
+      "Lausanne-Sport": {
+        "local": {
+          "pj": 7,
+          "g": 0,
+          "e": 3,
+          "p": 4,
+          "gf": 11,
+          "gc": 18,
+          "puntos": 3,
+          "ppp": 0.43,
+          "victorias_pct": 0.0
+        },
+        "visitante": {
+          "pj": 8,
+          "g": 1,
+          "e": 3,
+          "p": 4,
+          "gf": 3,
+          "gc": 7,
+          "puntos": 6,
+          "ppp": 0.75,
+          "victorias_pct": 12.5
+        }
+      },
+      "Grasshoppers": {
+        "visitante": {
+          "pj": 7,
+          "g": 1,
+          "e": 2,
+          "p": 4,
+          "gf": 7,
+          "gc": 15,
+          "puntos": 5,
+          "ppp": 0.71,
+          "victorias_pct": 14.29
+        },
+        "local": {
+          "pj": 8,
+          "g": 2,
+          "e": 3,
+          "p": 3,
+          "gf": 12,
+          "gc": 17,
+          "puntos": 9,
+          "ppp": 1.12,
+          "victorias_pct": 25.0
         }
       },
       "Luzern": {
@@ -17615,15 +17615,15 @@
           "victorias_pct": 85.71
         },
         "visitante": {
-          "pj": 5,
+          "pj": 6,
           "g": 4,
-          "e": 0,
+          "e": 1,
           "p": 1,
-          "gf": 12,
-          "gc": 6,
-          "puntos": 12,
-          "ppp": 2.4,
-          "victorias_pct": 80.0
+          "gf": 13,
+          "gc": 7,
+          "puntos": 13,
+          "ppp": 2.17,
+          "victorias_pct": 66.67
         }
       },
       "Çorum": {
@@ -17676,15 +17676,15 @@
       },
       "Trabzonspor": {
         "visitante": {
-          "pj": 6,
-          "g": 3,
+          "pj": 7,
+          "g": 4,
           "e": 1,
           "p": 2,
-          "gf": 11,
+          "gf": 12,
           "gc": 7,
-          "puntos": 10,
-          "ppp": 1.67,
-          "victorias_pct": 50.0
+          "puntos": 13,
+          "ppp": 1.86,
+          "victorias_pct": 57.14
         },
         "local": {
           "pj": 6,
@@ -17940,15 +17940,15 @@
       },
       "Beşiktaş": {
         "local": {
-          "pj": 6,
+          "pj": 7,
           "g": 6,
-          "e": 0,
+          "e": 1,
           "p": 0,
-          "gf": 17,
-          "gc": 3,
-          "puntos": 18,
-          "ppp": 3.0,
-          "victorias_pct": 100.0
+          "gf": 18,
+          "gc": 4,
+          "puntos": 19,
+          "ppp": 2.71,
+          "victorias_pct": 85.71
         },
         "visitante": {
           "pj": 6,
@@ -18023,15 +18023,15 @@
           "victorias_pct": 57.14
         },
         "local": {
-          "pj": 5,
+          "pj": 6,
           "g": 1,
           "e": 1,
-          "p": 3,
+          "p": 4,
           "gf": 7,
-          "gc": 9,
+          "gc": 10,
           "puntos": 4,
-          "ppp": 0.8,
-          "victorias_pct": 20.0
+          "ppp": 0.67,
+          "victorias_pct": 16.67
         }
       }
     }
@@ -18050,14 +18050,13 @@
       "valoracion": 1.12,
       "cuota": 1.3636363636363638,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T22:25:58.497709+00:00",
-      "ultimo_cambio": "2026-12-02T22:17:10.673630+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "1",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:58.497709+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-02T22:17:10.673630+00:00"
     },
     {
       "liga": "GER",
@@ -18071,8 +18070,7 @@
       "bonus_local": 0.2,
       "valoracion": 1.11,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "FRA",
@@ -18086,8 +18084,7 @@
       "bonus_local": 0.0,
       "valoracion": 1.0,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "POR",
@@ -18101,8 +18098,7 @@
       "bonus_local": 0.2,
       "valoracion": 1.47,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "GER",
@@ -18117,14 +18113,13 @@
       "valoracion": 1.02,
       "cuota": 1.5333333333333332,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T22:25:38.689879+00:00",
-      "ultimo_cambio": "2026-12-01T08:49:57.289741+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "1",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:38.689879+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-01T08:49:57.289741+00:00"
     },
     {
       "liga": "GER",
@@ -18139,14 +18134,13 @@
       "valoracion": 1.75,
       "cuota": 1.2857142857142856,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T22:25:38.697136+00:00",
-      "ultimo_cambio": "2026-12-02T21:32:38.538211+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "1",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:38.697136+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-02T21:32:38.538211+00:00"
     },
     {
       "liga": "SCO",
@@ -18159,16 +18153,15 @@
       "ppp_rival": 1.25,
       "bonus_local": 0.2,
       "valoracion": 1.26,
-      "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.2,
-      "consultada_en": "2026-12-02T22:25:49.196212+00:00",
-      "ultimo_cambio": "2026-12-02T21:09:06.018524+00:00",
+      "estado": "Cuota MoviOdds; no verificada en bet365",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "1",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:49.196212+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-02T21:09:06.018524+00:00"
     },
     {
       "liga": "NOR",
@@ -18181,16 +18174,15 @@
       "ppp_rival": 0.89,
       "bonus_local": 0.0,
       "valoracion": 1.54,
-      "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.25,
-      "consultada_en": "2026-12-02T22:25:38.755878+00:00",
-      "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00",
+      "estado": "Cuota MoviOdds; no verificada en bet365",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:38.755878+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00"
     },
     {
       "liga": "POR",
@@ -18204,8 +18196,7 @@
       "bonus_local": 0.0,
       "valoracion": 1.5,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "SUI",
@@ -18220,14 +18211,13 @@
       "valoracion": 1.47,
       "cuota": 1.5714285714285714,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T22:25:58.484187+00:00",
-      "ultimo_cambio": "2026-11-30T08:46:17.100406+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:58.484187+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-11-30T08:46:17.100406+00:00"
     },
     {
       "liga": "ITA",
@@ -18242,14 +18232,13 @@
       "valoracion": 0.69,
       "cuota": 1.48,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T22:25:38.722515+00:00",
-      "ultimo_cambio": "2026-12-01T12:52:07.483536+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:38.722515+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-01T12:52:07.483536+00:00"
     },
     {
       "liga": "POR",
@@ -18264,14 +18253,13 @@
       "valoracion": 1.0,
       "cuota": 1.42,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T22:25:58.545221+00:00",
-      "ultimo_cambio": "2026-12-02T11:14:00.081357+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:58.545221+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-02T11:14:00.081357+00:00"
     },
     {
       "liga": "NED",
@@ -18285,8 +18273,7 @@
       "bonus_local": 0.0,
       "valoracion": 0.36,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "ESP",
@@ -18300,8 +18287,7 @@
       "bonus_local": 0.2,
       "valoracion": 2.06,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "DEN",
@@ -18316,14 +18302,13 @@
       "valoracion": 1.51,
       "cuota": 1.3636363636363638,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T22:25:46.910159+00:00",
-      "ultimo_cambio": "2026-12-02T12:42:26.335586+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "1",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:46.910159+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-02T12:42:26.335586+00:00"
     },
     {
       "liga": "NED",
@@ -18338,14 +18323,13 @@
       "valoracion": 1.2,
       "cuota": 1.3333333333333333,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T22:25:38.721865+00:00",
-      "ultimo_cambio": "2026-11-29T21:10:25.349369+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "1",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:38.721865+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-11-29T21:10:25.349369+00:00"
     },
     {
       "liga": "GER",
@@ -18360,14 +18344,13 @@
       "valoracion": 1.54,
       "cuota": 1.6153846153846154,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T22:25:38.651473+00:00",
-      "ultimo_cambio": "2026-12-01T02:59:35.379060+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:38.651473+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-01T02:59:35.379060+00:00"
     },
     {
       "liga": "ESP",
@@ -18380,16 +18363,15 @@
       "ppp_rival": 1.46,
       "bonus_local": 0.0,
       "valoracion": 0.9,
-      "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5714285714285714,
-      "consultada_en": "2026-12-02T22:25:49.195646+00:00",
-      "ultimo_cambio": "2026-12-02T21:24:03.230062+00:00",
+      "estado": "Cuota MoviOdds; no verificada en bet365",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:49.195646+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-02T21:24:03.230062+00:00"
     },
     {
       "liga": "ENG",
@@ -18403,8 +18385,7 @@
       "bonus_local": 0.0,
       "valoracion": 0.92,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "DEN",
@@ -18419,14 +18400,13 @@
       "valoracion": 0.87,
       "cuota": 1.5333333333333332,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T22:25:46.930590+00:00",
-      "ultimo_cambio": "2026-12-02T12:42:47.566946+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:46.930590+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-02T12:42:47.566946+00:00"
     },
     {
       "liga": "ITA",
@@ -18441,14 +18421,13 @@
       "valoracion": 1.89,
       "cuota": 1.2,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T22:25:38.740948+00:00",
-      "ultimo_cambio": "2026-12-02T00:46:00.352716+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "1",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:38.740948+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-02T00:46:00.352716+00:00"
     },
     {
       "liga": "SCO",
@@ -18461,16 +18440,15 @@
       "ppp_rival": 1.06,
       "bonus_local": 0.0,
       "valoracion": 1.38,
-      "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5714285714285714,
-      "consultada_en": "2026-12-02T22:25:49.193758+00:00",
-      "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00",
+      "estado": "Cuota MoviOdds; no verificada en bet365",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T22:25:49.193758+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00"
     }
   ],
   "dobles": [
@@ -18489,14 +18467,13 @@
           "valoracion": 1.75,
           "cuota": 1.2857142857142856,
           "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "consultada_en": "2026-12-02T22:25:38.697136+00:00",
-          "ultimo_cambio": "2026-12-02T21:32:38.538211+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "1",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T22:25:38.697136+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-12-02T21:32:38.538211+00:00"
         },
         {
           "liga": "ITA",
@@ -18511,14 +18488,13 @@
           "valoracion": 1.89,
           "cuota": 1.2,
           "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "consultada_en": "2026-12-02T22:25:38.740948+00:00",
-          "ultimo_cambio": "2026-12-02T00:46:00.352716+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "1",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T22:25:38.740948+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-12-02T00:46:00.352716+00:00"
         }
       ],
       "cuota_combinada": 1.543
@@ -18536,16 +18512,15 @@
           "ppp_rival": 0.89,
           "bonus_local": 0.0,
           "valoracion": 1.54,
-          "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.25,
-          "consultada_en": "2026-12-02T22:25:38.755878+00:00",
-          "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00",
+          "estado": "Cuota MoviOdds; no verificada en bet365",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "2",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T22:25:38.755878+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00"
         },
         {
           "liga": "GER",
@@ -18560,14 +18535,13 @@
           "valoracion": 1.54,
           "cuota": 1.6153846153846154,
           "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "consultada_en": "2026-12-02T22:25:38.651473+00:00",
-          "ultimo_cambio": "2026-12-01T02:59:35.379060+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "2",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T22:25:38.651473+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-12-01T02:59:35.379060+00:00"
         }
       ],
       "cuota_combinada": 2.019
@@ -18587,14 +18561,13 @@
           "valoracion": 1.47,
           "cuota": 1.5714285714285714,
           "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "consultada_en": "2026-12-02T22:25:58.484187+00:00",
-          "ultimo_cambio": "2026-11-30T08:46:17.100406+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "2",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T22:25:58.484187+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-11-30T08:46:17.100406+00:00"
         },
         {
           "liga": "DEN",
@@ -18609,14 +18582,13 @@
           "valoracion": 1.51,
           "cuota": 1.3636363636363638,
           "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "consultada_en": "2026-12-02T22:25:46.910159+00:00",
-          "ultimo_cambio": "2026-12-02T12:42:26.335586+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "1",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T22:25:46.910159+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-12-02T12:42:26.335586+00:00"
         }
       ],
       "cuota_combinada": 2.143
@@ -18634,16 +18606,15 @@
           "ppp_rival": 1.25,
           "bonus_local": 0.2,
           "valoracion": 1.26,
-          "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.2,
-          "consultada_en": "2026-12-02T22:25:49.196212+00:00",
-          "ultimo_cambio": "2026-12-02T21:09:06.018524+00:00",
+          "estado": "Cuota MoviOdds; no verificada en bet365",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "1",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T22:25:49.196212+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-12-02T21:09:06.018524+00:00"
         },
         {
           "liga": "SCO",
@@ -18656,16 +18627,15 @@
           "ppp_rival": 1.06,
           "bonus_local": 0.0,
           "valoracion": 1.38,
-          "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.5714285714285714,
-          "consultada_en": "2026-12-02T22:25:49.193758+00:00",
-          "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00",
+          "estado": "Cuota MoviOdds; no verificada en bet365",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "2",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T22:25:49.193758+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00"
         }
       ],
       "cuota_combinada": 1.886
@@ -18685,14 +18655,13 @@
           "valoracion": 1.12,
           "cuota": 1.3636363636363638,
           "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "consultada_en": "2026-12-02T22:25:58.497709+00:00",
-          "ultimo_cambio": "2026-12-02T22:17:10.673630+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "1",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T22:25:58.497709+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-12-02T22:17:10.673630+00:00"
         },
         {
           "liga": "NED",
@@ -18707,58 +18676,27 @@
           "valoracion": 1.2,
           "cuota": 1.3333333333333333,
           "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "consultada_en": "2026-12-02T22:25:38.721865+00:00",
-          "ultimo_cambio": "2026-11-29T21:10:25.349369+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "1",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T22:25:38.721865+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-11-29T21:10:25.349369+00:00"
         }
       ],
       "cuota_combinada": 1.818
     }
   ],
   "fecha_estadisticas_por_liga": {
-    "DEN": "2026-11-30T05:54:21.041027+00:00",
-    "SCO": "2026-11-30T05:54:21.041027+00:00",
-    "GRE": "2026-11-30T05:54:21.041027+00:00",
-    "NOR": "2026-11-30T05:54:21.041027+00:00",
-    "SWE": "2026-11-30T05:54:21.041027+00:00",
-    "SUI": "2026-11-30T05:54:21.041027+00:00",
-    "TUR": "2026-11-30T05:54:21.041027+00:00"
+    "DEN": "2026-12-02T22:27:00.443461+00:00",
+    "SCO": "2026-12-02T22:27:00.443461+00:00",
+    "GRE": "2026-12-02T22:27:00.443461+00:00",
+    "NOR": "2026-12-02T22:27:00.443461+00:00",
+    "SWE": "2026-12-02T22:27:00.443461+00:00",
+    "SUI": "2026-12-02T22:27:00.443461+00:00",
+    "TUR": "2026-12-02T22:27:00.443461+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-02T22:26:06.720663+00:00",
-  "diagnostico_cuotas": {
-    "partidos_proveedor": 1215,
-    "candidatos": 22,
-    "candidatos_sin_hora": 0,
-    "emparejamientos_unicos": 21,
-    "emparejados_con_mercado_1x2_vigente": 21,
-    "selecciones_en_rango": 15,
-    "emparejados_con_favorito_identificado": 21,
-    "sin_cuota_vigente_del_favorito": 0,
-    "cuotas_fuera_de_1_20_a_1_80": 6,
-    "candidatos_con_nombres_exactos_en_proveedor": 3,
-    "coincidencias_nombres_sin_horario_compatible": 0,
-    "nombres_coincidentes_con_horario_mas_de_3h": 0,
-    "nombres_coincidentes_sin_hora_proveedor": 0,
-    "detalle_mercado_1x2": {
-      "con_grupo_1x2": 21,
-      "grupo_1x2_con_cotizaciones_recientes": 21
-    },
-    "formatos_fechas_cuotas": {
-      "ts:iso_con_zona": 63
-    },
-    "propuestas_equivalencias_no_validadas": [],
-    "partidos_con_polled_at": 21,
-    "antiguedad_comprobacion_minima_minutos": 0.1,
-    "antiguedad_comprobacion_maxima_minutos": 0.5,
-    "antiguedad_1x2_minima_minutos": 8.9,
-    "antiguedad_1x2_maxima_minutos": 5954.3,
-    "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 52
-  }
+  "ultima_actualizacion_cuotas": "2026-12-02T22:26:06.720663+00:00"
 }
