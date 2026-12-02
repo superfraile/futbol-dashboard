@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-01T07:30:03.664085+00:00",
+  "ultima_actualizacion": "2026-12-02T07:32:35.206502+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -1301,6 +1301,18 @@
         "ppp": 1.25
       },
       {
+        "equipo": "Coventry City FC",
+        "pj": 13,
+        "g": 5,
+        "e": 0,
+        "p": 8,
+        "gf": 15,
+        "gc": 24,
+        "puntos": 15,
+        "posicion": 14,
+        "ppp": 1.15
+      },
+      {
         "equipo": "Nottingham Forest FC",
         "pj": 12,
         "g": 3,
@@ -1309,32 +1321,20 @@
         "gf": 12,
         "gc": 17,
         "puntos": 12,
-        "posicion": 14,
-        "ppp": 1.0
-      },
-      {
-        "equipo": "Ipswich Town FC",
-        "pj": 12,
-        "g": 3,
-        "e": 3,
-        "p": 6,
-        "gf": 17,
-        "gc": 24,
-        "puntos": 12,
         "posicion": 15,
         "ppp": 1.0
       },
       {
-        "equipo": "Coventry City FC",
-        "pj": 12,
-        "g": 4,
-        "e": 0,
-        "p": 8,
-        "gf": 13,
-        "gc": 24,
+        "equipo": "Ipswich Town FC",
+        "pj": 13,
+        "g": 3,
+        "e": 3,
+        "p": 7,
+        "gf": 17,
+        "gc": 26,
         "puntos": 12,
         "posicion": 16,
-        "ppp": 1.0
+        "ppp": 0.92
       },
       {
         "equipo": "Fulham FC",
@@ -3047,12 +3047,6 @@
     }
   ],
   "partidos": [
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-01T20:00:00Z",
-      "local": "Coventry City FC",
-      "visitante": "Ipswich Town FC"
-    },
     {
       "liga": "ESP",
       "fecha": "2026-12-02T18:00:00Z",
@@ -14847,15 +14841,15 @@
           "victorias_pct": 16.67
         },
         "local": {
-          "pj": 6,
-          "g": 3,
+          "pj": 7,
+          "g": 4,
           "e": 0,
           "p": 3,
-          "gf": 10,
+          "gf": 12,
           "gc": 11,
-          "puntos": 9,
-          "ppp": 1.5,
-          "victorias_pct": 50.0
+          "puntos": 12,
+          "ppp": 1.71,
+          "victorias_pct": 57.14
         }
       },
       "Hull City AFC": {
@@ -14919,15 +14913,15 @@
           "victorias_pct": 33.33
         },
         "visitante": {
-          "pj": 6,
+          "pj": 7,
           "g": 1,
           "e": 1,
-          "p": 4,
+          "p": 5,
           "gf": 9,
-          "gc": 15,
+          "gc": 17,
           "puntos": 4,
-          "ppp": 0.67,
-          "victorias_pct": 16.67
+          "ppp": 0.57,
+          "victorias_pct": 14.29
         }
       },
       "Sunderland AFC": {
@@ -18168,7 +18162,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.3333333333333333,
-      "consultada_en": "2026-12-02T07:23:10.176615+00:00",
+      "consultada_en": "2026-12-02T07:31:56.917454+00:00",
       "ultimo_cambio": "2026-11-29T23:32:31.663292+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -18325,7 +18319,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.25,
-      "consultada_en": "2026-12-02T07:23:09.416964+00:00",
+      "consultada_en": "2026-12-02T07:31:56.444689+00:00",
       "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -18482,7 +18476,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.6153846153846154,
-      "consultada_en": "2026-12-02T07:23:10.213735+00:00",
+      "consultada_en": "2026-12-02T07:31:56.925789+00:00",
       "ultimo_cambio": "2026-11-28T01:03:28.236724+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -18549,7 +18543,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5714285714285714,
-      "consultada_en": "2026-12-02T07:23:10.212695+00:00",
+      "consultada_en": "2026-12-02T07:31:56.926231+00:00",
       "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -18575,7 +18569,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.25,
-          "consultada_en": "2026-12-02T07:23:09.416964+00:00",
+          "consultada_en": "2026-12-02T07:31:56.444689+00:00",
           "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -18597,7 +18591,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.5714285714285714,
-          "consultada_en": "2026-12-02T07:23:10.212695+00:00",
+          "consultada_en": "2026-12-02T07:31:56.926231+00:00",
           "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -18624,7 +18618,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.3333333333333333,
-          "consultada_en": "2026-12-02T07:23:10.176615+00:00",
+          "consultada_en": "2026-12-02T07:31:56.917454+00:00",
           "ultimo_cambio": "2026-11-29T23:32:31.663292+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -18646,7 +18640,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.6153846153846154,
-          "consultada_en": "2026-12-02T07:23:10.213735+00:00",
+          "consultada_en": "2026-12-02T07:31:56.925789+00:00",
           "ultimo_cambio": "2026-11-28T01:03:28.236724+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -18668,9 +18662,9 @@
     "TUR": "2026-11-30T05:54:21.041027+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-02T07:23:16.063237+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-02T07:32:41.116305+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 1196,
+    "partidos_proveedor": 1180,
     "candidatos": 26,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 6,
@@ -18902,10 +18896,10 @@
       }
     ],
     "partidos_con_polled_at": 6,
-    "antiguedad_comprobacion_minima_minutos": 0.1,
-    "antiguedad_comprobacion_maxima_minutos": 0.1,
-    "antiguedad_1x2_minima_minutos": 357.9,
-    "antiguedad_1x2_maxima_minutos": 6139.8,
+    "antiguedad_comprobacion_minima_minutos": 0.7,
+    "antiguedad_comprobacion_maxima_minutos": 0.7,
+    "antiguedad_1x2_minima_minutos": 367.3,
+    "antiguedad_1x2_maxima_minutos": 6149.2,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 18
   }
