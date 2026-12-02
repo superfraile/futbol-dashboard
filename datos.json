@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-02T07:32:35.206502+00:00",
+  "ultima_actualizacion": "2026-12-02T22:21:53.212291+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -3047,102 +3047,6 @@
     }
   ],
   "partidos": [
-    {
-      "liga": "ESP",
-      "fecha": "2026-12-02T18:00:00Z",
-      "local": "Real Sociedad de Fútbol",
-      "visitante": "Real Madrid CF"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-02T19:30:00Z",
-      "local": "Liverpool FC",
-      "visitante": "Sunderland AFC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-02T19:30:00Z",
-      "local": "Hull City AFC",
-      "visitante": "Nottingham Forest FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-02T19:30:00Z",
-      "local": "Chelsea FC",
-      "visitante": "Crystal Palace FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-02T19:30:00Z",
-      "local": "Manchester City FC",
-      "visitante": "Leeds United FC"
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-02T19:45:00+00:00",
-      "local": "Dundee",
-      "visitante": "Celtic"
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-02T19:45:00+00:00",
-      "local": "Falkirk",
-      "visitante": "Motherwell"
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-02T19:45:00+00:00",
-      "local": "Hearts",
-      "visitante": "Aberdeen"
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-02T19:45:00+00:00",
-      "local": "Kilmarnock",
-      "visitante": "Hibernian"
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-02T19:45:00+00:00",
-      "local": "Rangers",
-      "visitante": "Dundee United"
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-02T19:45:00+00:00",
-      "local": "St. Johnstone",
-      "visitante": "St. Mirren"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-02T20:15:00Z",
-      "local": "Aston Villa FC",
-      "visitante": "Everton FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-02T20:15:00Z",
-      "local": "Brentford FC",
-      "visitante": "Arsenal FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-02T20:15:00Z",
-      "local": "Newcastle United FC",
-      "visitante": "Manchester United FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-02T20:15:00Z",
-      "local": "AFC Bournemouth",
-      "visitante": "Brighton & Hove Albion FC"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2026-12-02T20:30:00Z",
-      "local": "FC Barcelona",
-      "visitante": "Club Atlético de Madrid"
-    },
     {
       "liga": "ENG",
       "fecha": "2026-12-03T20:00:00Z",
@@ -18134,66 +18038,6 @@
   },
   "candidatos": [
     {
-      "liga": "ESP",
-      "fecha": "2026-12-02T18:00:00Z",
-      "local": "Real Sociedad de Fútbol",
-      "visitante": "Real Madrid CF",
-      "favorito": "Real Madrid",
-      "equipo_proveedor": "Real Madrid CF",
-      "ppp": 2.36,
-      "ppp_rival": 1.57,
-      "bonus_local": 0.0,
-      "valoracion": 0.79,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-02T19:45:00+00:00",
-      "local": "Dundee",
-      "visitante": "Celtic",
-      "favorito": "Celtic",
-      "equipo_proveedor": "Celtic",
-      "ppp": 2.27,
-      "ppp_rival": 1.13,
-      "bonus_local": 0.0,
-      "valoracion": 1.14,
-      "estado": "Pendiente de cuota actualizada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds",
-      "cuota": null
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-02T19:45:00+00:00",
-      "local": "Rangers",
-      "visitante": "Dundee United",
-      "favorito": "Rangers",
-      "equipo_proveedor": "Rangers",
-      "ppp": 2.4,
-      "ppp_rival": 1.43,
-      "bonus_local": 0.2,
-      "valoracion": 1.17,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-02T20:15:00Z",
-      "local": "Brentford FC",
-      "visitante": "Arsenal FC",
-      "favorito": "Arsenal",
-      "equipo_proveedor": "Arsenal FC",
-      "ppp": 2.42,
-      "ppp_rival": 1.67,
-      "bonus_local": 0.0,
-      "valoracion": 0.75,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
       "liga": "TUR",
       "fecha": "2026-12-04T17:00:00+00:00",
       "local": "Galatasaray",
@@ -18205,8 +18049,7 @@
       "bonus_local": 0.2,
       "valoracion": 1.12,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "GER",
@@ -18220,8 +18063,7 @@
       "bonus_local": 0.2,
       "valoracion": 1.11,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "FRA",
@@ -18235,8 +18077,7 @@
       "bonus_local": 0.0,
       "valoracion": 1.0,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "POR",
@@ -18250,8 +18091,7 @@
       "bonus_local": 0.2,
       "valoracion": 1.47,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "GER",
@@ -18265,8 +18105,7 @@
       "bonus_local": 0.2,
       "valoracion": 1.02,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "GER",
@@ -18280,8 +18119,7 @@
       "bonus_local": 0.2,
       "valoracion": 1.75,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "SCO",
@@ -18296,14 +18134,13 @@
       "valoracion": 1.14,
       "cuota": 1.2,
       "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-02T21:59:29.488287+00:00",
-      "ultimo_cambio": "2026-12-02T21:09:06.018524+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "1",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T21:59:29.488287+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-02T21:09:06.018524+00:00"
     },
     {
       "liga": "NOR",
@@ -18316,16 +18153,15 @@
       "ppp_rival": 0.89,
       "bonus_local": 0.0,
       "valoracion": 1.54,
-      "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.25,
-      "consultada_en": "2026-12-02T21:59:19.550531+00:00",
-      "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00",
+      "estado": "Cuota MoviOdds; no verificada en bet365",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T21:59:19.550531+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00"
     },
     {
       "liga": "POR",
@@ -18339,8 +18175,7 @@
       "bonus_local": 0.0,
       "valoracion": 1.5,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "SUI",
@@ -18354,8 +18189,7 @@
       "bonus_local": 0.0,
       "valoracion": 1.47,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "ITA",
@@ -18369,8 +18203,7 @@
       "bonus_local": 0.0,
       "valoracion": 0.69,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "POR",
@@ -18384,8 +18217,7 @@
       "bonus_local": 0.0,
       "valoracion": 1.0,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "NED",
@@ -18399,8 +18231,7 @@
       "bonus_local": 0.0,
       "valoracion": 0.36,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "ESP",
@@ -18414,8 +18245,7 @@
       "bonus_local": 0.2,
       "valoracion": 2.06,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "DEN",
@@ -18429,8 +18259,7 @@
       "bonus_local": 0.2,
       "valoracion": 1.51,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "NED",
@@ -18444,8 +18273,7 @@
       "bonus_local": 0.2,
       "valoracion": 1.2,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "GER",
@@ -18459,8 +18287,7 @@
       "bonus_local": 0.0,
       "valoracion": 1.54,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "ESP",
@@ -18473,16 +18300,15 @@
       "ppp_rival": 1.46,
       "bonus_local": 0.0,
       "valoracion": 0.9,
-      "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5714285714285714,
-      "consultada_en": "2026-12-02T21:59:29.454233+00:00",
-      "ultimo_cambio": "2026-12-02T21:24:03.230062+00:00",
+      "estado": "Cuota MoviOdds; no verificada en bet365",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T21:59:29.454233+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-12-02T21:24:03.230062+00:00"
     },
     {
       "liga": "ENG",
@@ -18496,8 +18322,7 @@
       "bonus_local": 0.0,
       "valoracion": 0.92,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "DEN",
@@ -18511,8 +18336,7 @@
       "bonus_local": 0.0,
       "valoracion": 0.87,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "ITA",
@@ -18526,8 +18350,7 @@
       "bonus_local": 0.2,
       "valoracion": 1.89,
       "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "estado": "Pendiente de cuota verificada"
     },
     {
       "liga": "SCO",
@@ -18540,16 +18363,15 @@
       "ppp_rival": 0.93,
       "bonus_local": 0.0,
       "valoracion": 1.47,
-      "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5714285714285714,
-      "consultada_en": "2026-12-02T21:59:29.465019+00:00",
-      "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00",
+      "estado": "Cuota MoviOdds; no verificada en bet365",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
       "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "consultada_en": "2026-12-02T21:59:29.465019+00:00",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer",
+      "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00"
     }
   ],
   "dobles": [
@@ -18566,16 +18388,15 @@
           "ppp_rival": 0.89,
           "bonus_local": 0.0,
           "valoracion": 1.54,
-          "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.25,
-          "consultada_en": "2026-12-02T21:59:19.550531+00:00",
-          "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00",
+          "estado": "Cuota MoviOdds; no verificada en bet365",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "2",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T21:59:19.550531+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-12-01T13:06:10.282268+00:00"
         },
         {
           "liga": "SCO",
@@ -18588,16 +18409,15 @@
           "ppp_rival": 0.93,
           "bonus_local": 0.0,
           "valoracion": 1.47,
-          "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.5714285714285714,
-          "consultada_en": "2026-12-02T21:59:29.465019+00:00",
-          "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00",
+          "estado": "Cuota MoviOdds; no verificada en bet365",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "2",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T21:59:29.465019+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-11-28T19:11:52.696223+00:00"
         }
       ],
       "cuota_combinada": 1.964
@@ -18617,14 +18437,13 @@
           "valoracion": 1.14,
           "cuota": 1.2,
           "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "consultada_en": "2026-12-02T21:59:29.488287+00:00",
-          "ultimo_cambio": "2026-12-02T21:09:06.018524+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "1",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T21:59:29.488287+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-12-02T21:09:06.018524+00:00"
         },
         {
           "liga": "ESP",
@@ -18637,16 +18456,15 @@
           "ppp_rival": 1.46,
           "bonus_local": 0.0,
           "valoracion": 0.9,
-          "estado": "Cuota MoviOdds; no verificada en bet365",
-          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.5714285714285714,
-          "consultada_en": "2026-12-02T21:59:29.454233+00:00",
-          "ultimo_cambio": "2026-12-02T21:24:03.230062+00:00",
+          "estado": "Cuota MoviOdds; no verificada en bet365",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "2",
-          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+          "consultada_en": "2026-12-02T21:59:29.454233+00:00",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer",
+          "ultimo_cambio": "2026-12-02T21:24:03.230062+00:00"
         }
       ],
       "cuota_combinada": 1.886
@@ -18662,212 +18480,5 @@
     "TUR": "2026-11-30T05:54:21.041027+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-02T21:59:57.350782+00:00",
-  "diagnostico_cuotas": {
-    "partidos_proveedor": 1202,
-    "candidatos": 26,
-    "candidatos_sin_hora": 0,
-    "emparejamientos_unicos": 5,
-    "emparejados_con_mercado_1x2_vigente": 5,
-    "selecciones_en_rango": 4,
-    "emparejados_con_favorito_identificado": 5,
-    "sin_cuota_vigente_del_favorito": 0,
-    "cuotas_fuera_de_1_20_a_1_80": 1,
-    "candidatos_con_nombres_exactos_en_proveedor": 3,
-    "coincidencias_nombres_sin_horario_compatible": 0,
-    "nombres_coincidentes_con_horario_mas_de_3h": 0,
-    "nombres_coincidentes_sin_hora_proveedor": 0,
-    "detalle_mercado_1x2": {
-      "con_grupo_1x2": 5,
-      "grupo_1x2_con_cotizaciones_recientes": 5
-    },
-    "formatos_fechas_cuotas": {
-      "ts:iso_con_zona": 15
-    },
-    "propuestas_equivalencias_no_validadas": [
-      {
-        "local": "Galatasaray",
-        "visitante": "Rizespor",
-        "posibles": [
-          [
-            0.864,
-            "Galatasaray",
-            "Caykur Rizespor"
-          ]
-        ]
-      },
-      {
-        "local": "FC Bayern München",
-        "visitante": "SC Paderborn 07",
-        "posibles": [
-          [
-            0.816,
-            "Bayern Munich",
-            "Paderborn"
-          ]
-        ]
-      },
-      {
-        "local": "Sporting Clube de Portugal",
-        "visitante": "CS Marítimo",
-        "posibles": [
-          [
-            0.703,
-            "Sporting",
-            "Maritimo"
-          ]
-        ]
-      },
-      {
-        "local": "RB Leipzig",
-        "visitante": "1. FSV Mainz 05",
-        "posibles": [
-          [
-            0.812,
-            "RB Leipzig",
-            "Mainz"
-          ]
-        ]
-      },
-      {
-        "local": "Bayer 04 Leverkusen",
-        "visitante": "Borussia Mönchengladbach",
-        "posibles": [
-          [
-            0.894,
-            "Bayer Leverkusen",
-            "Borussia M'gladbach"
-          ]
-        ]
-      },
-      {
-        "local": "CD Nacional",
-        "visitante": "Sport Lisboa e Benfica",
-        "posibles": [
-          [
-            0.714,
-            "Nacional",
-            "Benfica"
-          ]
-        ]
-      },
-      {
-        "local": "Vaduz",
-        "visitante": "Young Boys",
-        "posibles": [
-          [
-            0.917,
-            "FC Vaduz",
-            "Young Boys"
-          ]
-        ]
-      },
-      {
-        "local": "Frosinone Calcio",
-        "visitante": "FC Internazionale Milano",
-        "posibles": [
-          [
-            0.688,
-            "Frosinone",
-            "Inter Milan"
-          ]
-        ]
-      },
-      {
-        "local": "CD Santa Clara",
-        "visitante": "FC Porto",
-        "posibles": [
-          [
-            0.955,
-            "Santa Clara",
-            "FC Porto"
-          ]
-        ]
-      },
-      {
-        "local": "FC Barcelona",
-        "visitante": "RC Celta de Vigo",
-        "posibles": [
-          [
-            0.859,
-            "Barcelona",
-            "Celta Vigo"
-          ]
-        ]
-      },
-      {
-        "local": "Midtjylland",
-        "visitante": "Silkeborg",
-        "posibles": [
-          [
-            0.95,
-            "Midtjylland",
-            "Silkeborg IF"
-          ]
-        ]
-      },
-      {
-        "local": "AFC Ajax",
-        "visitante": "FC Utrecht",
-        "posibles": [
-          [
-            0.864,
-            "Ajax",
-            "FC Utrecht"
-          ]
-        ]
-      },
-      {
-        "local": "FC Schalke 04",
-        "visitante": "Borussia Dortmund",
-        "posibles": [
-          [
-            0.889,
-            "Schalke",
-            "Borussia Dortmund"
-          ]
-        ]
-      },
-      {
-        "local": "Tottenham Hotspur FC",
-        "visitante": "Arsenal FC",
-        "posibles": [
-          [
-            0.771,
-            "Tottenham",
-            "Arsenal"
-          ]
-        ]
-      },
-      {
-        "local": "Horsens",
-        "visitante": "Copenhagen",
-        "posibles": [
-          [
-            0.892,
-            "AC Horsens",
-            "FC Copenhagen"
-          ]
-        ]
-      },
-      {
-        "local": "AC Milan",
-        "visitante": "Parma Calcio 1913",
-        "posibles": [
-          [
-            0.75,
-            "AC Milan",
-            "Parma"
-          ]
-        ]
-      }
-    ],
-    "partidos_con_polled_at": 5,
-    "antiguedad_comprobacion_minima_minutos": 0.5,
-    "antiguedad_comprobacion_maxima_minutos": 0.6,
-    "antiguedad_1x2_minima_minutos": 35.9,
-    "antiguedad_1x2_maxima_minutos": 5928.1,
-    "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 10
-  }
+  "ultima_actualizacion_cuotas": "2026-12-02T21:59:57.350782+00:00"
 }
