@@ -1,7 +1,7 @@
 import unittest
 from datetime import datetime, timezone, timedelta
 from scripts.moviodds_validacion import mercado_1x2, emparejar_candidatos, atribucion_bet365
-from scripts.importar_moviodds import incorporar
+from scripts.importar_moviodds import incorporar, EQUIVALENCIAS
 
 class MoviOddsValidacionTests(unittest.TestCase):
     def setUp(self):
@@ -91,6 +91,19 @@ class MoviOddsValidacionTests(unittest.TestCase):
         self.assertEqual(emparejar_candidatos([candidato],[self.partido]),[])
         aprobadas={"Barcelona":"FC Barcelona","Sevilla":"Sevilla FC"}
         self.assertEqual(len(emparejar_candidatos([candidato],[self.partido],aprobadas)),1)
+
+    def test_equivalencias_observadas_en_diagnostico(self):
+        pares=[("FC Bayern München","SC Paderborn 07","Bayern Munich","Paderborn"),
+               ("Bayer 04 Leverkusen","Borussia Mönchengladbach","Bayer Leverkusen","Borussia M'gladbach"),
+               ("Tottenham Hotspur FC","Arsenal FC","Tottenham","Arsenal"),
+               ("Horsens","Copenhagen","AC Horsens","FC Copenhagen")]
+        for local,visitante,home,away in pares:
+            candidato=dict(local=local,visitante=visitante,fecha=self.partido["kickoff_utc"])
+            partido=dict(self.partido,home=home,away=away)
+            self.assertEqual(len(emparejar_candidatos([candidato],[partido],EQUIVALENCIAS)),1)
+            self.assertEqual(emparejar_candidatos([candidato],[partido,partido],EQUIVALENCIAS),[])
+            partido["kickoff_utc"]=(self.ahora+timedelta(days=2)).isoformat()
+            self.assertEqual(emparejar_candidatos([candidato],[partido],EQUIVALENCIAS),[])
 
     def test_atribucion_bet365_por_cuota(self):
         cuota=self.cuota()
