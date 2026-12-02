@@ -3,14 +3,10 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '37 4 * * 1'
-  push:
-    paths:
-      - 'scripts/historico_sportapi.py'
-      - '.github/workflows/historico-sportapi.yml'
 permissions:
   contents: write
 concurrency:
-  group: datos-deportivos
+  group: publicar-historico
   cancel-in-progress: false
 jobs:
   historico:

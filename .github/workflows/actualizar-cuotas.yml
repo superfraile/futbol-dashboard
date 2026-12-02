@@ -1,12 +1,10 @@
 name: Actualizar cuotas MoviOdds
 on:
-  schedule:
-    - cron: '13 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: datos-deportivos
+  group: publicar-datos-panel
   cancel-in-progress: false
 jobs:
   cuotas:

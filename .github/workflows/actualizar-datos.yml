@@ -2,6 +2,7 @@ name: Actualizar datos deportivos
 on:
   schedule:
     - cron: '17 5 * * *'
+    - cron: '13 0-4,6-23 * * *'
   workflow_dispatch:
   push:
     paths:
@@ -11,11 +12,13 @@ on:
       - 'scripts/construir_datos.py'
       - 'scripts/importar_moviodds.py'
       - 'equipos-favoritos.json'
-      - 'tests/test_*.py'
+      - 'scripts/moviodds_validacion.py'
+      - 'scripts/estadisticas.py'
+      - 'scripts/elo.py'
 permissions:
   contents: write
 concurrency:
-  group: datos-deportivos
+  group: publicar-datos-panel
   cancel-in-progress: false
 jobs:
   actualizar:
@@ -28,11 +31,13 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m unittest discover -s tests -v
-      - run: python -m scripts.proveedores
+      - if: github.event_name != 'schedule' || github.event.schedule == '17 5 * * *'
+        run: python -m scripts.proveedores
         env:
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
           SPORTAPI_API_KEY: ${{ secrets.SPORTAPI_API_KEY }}
-      - run: python -m scripts.construir_datos entrada.json datos.json
+      - if: github.event_name != 'schedule' || github.event.schedule == '17 5 * * *'
+        run: python -m scripts.construir_datos entrada.json datos.json
       - name: Importar cuotas MoviOdds sin bloquear datos deportivos
         env:
           MOVIODDS_API_KEY: ${{ secrets.MOVIODDS_API_KEY }}
@@ -44,7 +49,7 @@ jobs:
           fi
       - run: |
           python -c 'import json; d=json.load(open("datos.json")); assert any(len(v)>0 for v in d["ligas"].values()); assert d["favoritos_validados"] is True; assert len(d["equipos_top"])==38; assert "candidatos" in d and "dobles" in d'
-          mv entrada.json datos-origen.json
+          if [ -f entrada.json ]; then mv entrada.json datos-origen.json; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add datos.json datos-origen.json

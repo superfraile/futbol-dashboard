@@ -33,6 +33,8 @@ EQUIVALENCIAS={
     "Aris":"Aris Salonika",
     "Olympiakos":"Olympiacos",
     "PAOK":"PAOK Salonika",
+    "Brentford FC":"Brentford",
+    "Manchester City FC":"Man City",
     "Rizespor":"Caykur Rizespor",
     "SC Paderborn 07":"Paderborn",
     "Sporting Clube de Portugal":"Sporting",

@@ -1,17 +1,10 @@
 name: Reconstruir selección desde datos guardados
 on:
-  push:
-    paths:
-      - 'equipos-favoritos.json'
-      - 'scripts/construir_datos.py'
-      - 'scripts/estadisticas.py'
-      - 'scripts/elo.py'
-      - '.github/workflows/reconstruir-seleccion.yml'
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: datos-deportivos
+  group: publicar-datos-panel
   cancel-in-progress: false
 jobs:
   reconstruir:
