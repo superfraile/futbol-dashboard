@@ -225,7 +225,9 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "2",
           "consultada_en": "2026-12-01T17:59:42.528017+00:00",
-          "estado": "pendiente"
+          "estado": "acertado",
+          "marcador": "1-4",
+          "fuente_resultado": "SportAPI.ai"
         },
         {
           "liga": "SCO",
@@ -283,7 +285,7 @@
     }
   ],
   "version": 2,
-  "actualizado_en": "2026-12-05T09:36:44.389152+00:00",
+  "actualizado_en": "2026-12-06T09:35:24.934817+00:00",
   "stake_simulado": 5,
   "confirmaciones": {
     "2026-12-01": {
