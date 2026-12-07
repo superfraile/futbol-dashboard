@@ -17853,7 +17853,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.48,
-      "consultada_en": "2026-12-07T22:09:20.601223+00:00",
+      "consultada_en": "2026-12-07T23:16:52.295659+00:00",
       "ultimo_cambio": "2026-11-30T10:49:04.609941+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17948,9 +17948,9 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-07T22:09:35.449977+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-07T23:17:03.602403+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 738,
+    "partidos_proveedor": 746,
     "candidatos": 20,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 3,
@@ -18127,10 +18127,10 @@
       }
     ],
     "partidos_con_polled_at": 3,
-    "antiguedad_comprobacion_minima_minutos": 0.2,
+    "antiguedad_comprobacion_minima_minutos": 0.1,
     "antiguedad_comprobacion_maxima_minutos": 0.2,
-    "antiguedad_1x2_minima_minutos": 582.5,
-    "antiguedad_1x2_maxima_minutos": 11307.5,
+    "antiguedad_1x2_minima_minutos": 649.9,
+    "antiguedad_1x2_maxima_minutos": 11375.0,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 9
   }
