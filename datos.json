@@ -17642,9 +17642,9 @@
       "valoracion": 1.38,
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "cuota": 1.5333333333333332,
-      "consultada_en": "2026-12-07T09:37:04.036596+00:00",
-      "ultimo_cambio": "2026-12-07T08:32:39.350546+00:00",
+      "cuota": 1.5,
+      "consultada_en": "2026-12-07T11:18:02.716972+00:00",
+      "ultimo_cambio": "2026-12-07T11:02:46.822566+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
@@ -17860,7 +17860,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.48,
-      "consultada_en": "2026-12-07T09:37:06.027087+00:00",
+      "consultada_en": "2026-12-07T11:17:52.741471+00:00",
       "ultimo_cambio": "2026-11-30T10:49:04.609941+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17960,9 +17960,9 @@
           "valoracion": 1.38,
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "cuota": 1.5333333333333332,
-          "consultada_en": "2026-12-07T09:37:04.036596+00:00",
-          "ultimo_cambio": "2026-12-07T08:32:39.350546+00:00",
+          "cuota": 1.5,
+          "consultada_en": "2026-12-07T11:18:02.716972+00:00",
+          "ultimo_cambio": "2026-12-07T11:02:46.822566+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
@@ -17983,7 +17983,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.48,
-          "consultada_en": "2026-12-07T09:37:06.027087+00:00",
+          "consultada_en": "2026-12-07T11:17:52.741471+00:00",
           "ultimo_cambio": "2026-11-30T10:49:04.609941+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -17992,7 +17992,7 @@
           "url_fuente": "https://moviodds.com/odds?sport=soccer"
         }
       ],
-      "cuota_combinada": 2.269
+      "cuota_combinada": 2.22
     }
   ],
   "fecha_estadisticas_por_liga": {
@@ -18005,9 +18005,9 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-07T09:37:12.875053+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-07T11:18:14.601109+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 621,
+    "partidos_proveedor": 661,
     "candidatos": 20,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 3,
@@ -18151,11 +18151,11 @@
       }
     ],
     "partidos_con_polled_at": 3,
-    "antiguedad_comprobacion_minima_minutos": 0.1,
-    "antiguedad_comprobacion_maxima_minutos": 0.1,
-    "antiguedad_1x2_minima_minutos": 64.6,
-    "antiguedad_1x2_maxima_minutos": 10555.1,
+    "antiguedad_comprobacion_minima_minutos": 0.2,
+    "antiguedad_comprobacion_maxima_minutos": 0.4,
+    "antiguedad_1x2_minima_minutos": 15.5,
+    "antiguedad_1x2_maxima_minutos": 10656.1,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 9
+    "cotizaciones_1x2_mas_de_60_minutos": 6
   }
 }
