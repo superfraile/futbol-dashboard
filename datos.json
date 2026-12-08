@@ -17853,7 +17853,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.48,
-      "consultada_en": "2026-12-08T03:04:37.577394+00:00",
+      "consultada_en": "2026-12-08T04:13:27.652672+00:00",
       "ultimo_cambio": "2026-11-30T10:49:04.609941+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17948,9 +17948,9 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-08T03:05:09.991267+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-08T04:14:07.800182+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 766,
+    "partidos_proveedor": 777,
     "candidatos": 20,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 3,
@@ -17959,9 +17959,9 @@
     "emparejados_con_favorito_identificado": 3,
     "sin_cuota_vigente_del_favorito": 0,
     "cuotas_fuera_de_1_20_a_1_80": 2,
-    "candidatos_con_nombres_exactos_en_proveedor": 3,
-    "coincidencias_nombres_sin_horario_compatible": 1,
-    "nombres_coincidentes_con_horario_mas_de_3h": 1,
+    "candidatos_con_nombres_exactos_en_proveedor": 2,
+    "coincidencias_nombres_sin_horario_compatible": 0,
+    "nombres_coincidentes_con_horario_mas_de_3h": 0,
     "nombres_coincidentes_sin_hora_proveedor": 0,
     "detalle_mercado_1x2": {
       "con_grupo_1x2": 3,
@@ -18127,11 +18127,11 @@
       }
     ],
     "partidos_con_polled_at": 3,
-    "antiguedad_comprobacion_minima_minutos": 0.3,
-    "antiguedad_comprobacion_maxima_minutos": 0.5,
-    "antiguedad_1x2_minima_minutos": 878.1,
-    "antiguedad_1x2_maxima_minutos": 11603.1,
+    "antiguedad_comprobacion_minima_minutos": 0.4,
+    "antiguedad_comprobacion_maxima_minutos": 0.7,
+    "antiguedad_1x2_minima_minutos": 53.7,
+    "antiguedad_1x2_maxima_minutos": 11672.0,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 9
+    "cotizaciones_1x2_mas_de_60_minutos": 7
   }
 }
