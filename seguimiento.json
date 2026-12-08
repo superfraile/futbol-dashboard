@@ -211,8 +211,8 @@
       "registrada_en": "2026-12-01T19:41:00.048975+00:00",
       "stake": 5,
       "cuota": 1.9643,
-      "estado": "pendiente",
-      "beneficio": null,
+      "estado": "acertada",
+      "beneficio": 4.82,
       "partidos": [
         {
           "liga": "NOR",
@@ -240,9 +240,12 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "2",
           "consultada_en": "2026-12-01T17:59:16.612997+00:00",
-          "estado": "pendiente"
+          "estado": "acertado",
+          "marcador": "1-2",
+          "fuente_resultado": "SportAPI.ai"
         }
-      ]
+      ],
+      "liquidada_en": "2026-12-08T09:51:25.795565+00:00"
     },
     {
       "dia": "2026-12-01",
@@ -288,7 +291,7 @@
     }
   ],
   "version": 2,
-  "actualizado_en": "2026-12-07T09:57:26.265954+00:00",
+  "actualizado_en": "2026-12-08T09:51:25.795565+00:00",
   "stake_simulado": 5,
   "confirmaciones": {
     "2026-12-01": {
