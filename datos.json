@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-07T06:32:40.711096+00:00",
+  "ultima_actualizacion": "2026-12-08T06:14:02.916013+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -249,14 +249,14 @@
       {
         "equipo": "Viborg",
         "posicion": 3,
-        "pj": 16,
-        "g": 9,
+        "pj": 17,
+        "g": 10,
         "e": 3,
         "p": 4,
-        "gf": 26,
+        "gf": 28,
         "gc": 15,
-        "puntos": 30,
-        "ppp": 1.88
+        "puntos": 33,
+        "ppp": 1.94
       },
       {
         "equipo": "Nordsjælland",
@@ -357,20 +357,32 @@
       {
         "equipo": "Sønderjyske",
         "posicion": 12,
-        "pj": 16,
+        "pj": 17,
         "g": 2,
         "e": 4,
-        "p": 10,
+        "p": 11,
         "gf": 21,
-        "gc": 36,
+        "gc": 38,
         "puntos": 10,
-        "ppp": 0.62
+        "ppp": 0.59
       }
     ],
     "SCO": [
       {
-        "equipo": "Celtic",
+        "equipo": "Rangers",
         "posicion": 1,
+        "pj": 17,
+        "g": 13,
+        "e": 3,
+        "p": 1,
+        "gf": 33,
+        "gc": 14,
+        "puntos": 42,
+        "ppp": 2.47
+      },
+      {
+        "equipo": "Celtic",
+        "posicion": 2,
         "pj": 17,
         "g": 13,
         "e": 1,
@@ -379,18 +391,6 @@
         "gc": 16,
         "puntos": 40,
         "ppp": 2.35
-      },
-      {
-        "equipo": "Rangers",
-        "posicion": 2,
-        "pj": 16,
-        "g": 12,
-        "e": 3,
-        "p": 1,
-        "gf": 31,
-        "gc": 13,
-        "puntos": 39,
-        "ppp": 2.44
       },
       {
         "equipo": "Hearts",
@@ -479,14 +479,14 @@
       {
         "equipo": "Hibernian",
         "posicion": 10,
-        "pj": 16,
+        "pj": 17,
         "g": 5,
         "e": 2,
-        "p": 9,
-        "gf": 19,
-        "gc": 26,
+        "p": 10,
+        "gf": 20,
+        "gc": 28,
         "puntos": 17,
-        "ppp": 1.06
+        "ppp": 1.0
       },
       {
         "equipo": "St. Mirren",
@@ -564,15 +564,15 @@
       },
       {
         "equipo": "Sevilla FC",
-        "pj": 14,
-        "g": 6,
+        "pj": 15,
+        "g": 7,
         "e": 4,
         "p": 4,
-        "gf": 22,
-        "gc": 22,
-        "puntos": 22,
+        "gf": 28,
+        "gc": 23,
+        "puntos": 25,
         "posicion": 5,
-        "ppp": 1.57
+        "ppp": 1.67
       },
       {
         "equipo": "Real Sociedad de Fútbol",
@@ -744,15 +744,15 @@
       },
       {
         "equipo": "Málaga CF",
-        "pj": 14,
+        "pj": 15,
         "g": 0,
         "e": 5,
-        "p": 9,
-        "gf": 12,
-        "gc": 28,
+        "p": 10,
+        "gf": 13,
+        "gc": 34,
         "puntos": 5,
         "posicion": 20,
-        "ppp": 0.36
+        "ppp": 0.33
       }
     ],
     "FRA": [
@@ -1071,8 +1071,20 @@
         "ppp": 1.23
       },
       {
-        "equipo": "Iraklis 1908",
+        "equipo": "Panaitolikos",
         "posicion": 9,
+        "pj": 13,
+        "g": 5,
+        "e": 0,
+        "p": 8,
+        "gf": 11,
+        "gc": 24,
+        "puntos": 15,
+        "ppp": 1.15
+      },
+      {
+        "equipo": "Iraklis 1908",
+        "posicion": 10,
         "pj": 13,
         "g": 3,
         "e": 4,
@@ -1080,18 +1092,6 @@
         "gf": 16,
         "gc": 22,
         "puntos": 13,
-        "ppp": 1.0
-      },
-      {
-        "equipo": "Panaitolikos",
-        "posicion": 10,
-        "pj": 12,
-        "g": 4,
-        "e": 0,
-        "p": 8,
-        "gf": 9,
-        "gc": 23,
-        "puntos": 12,
         "ppp": 1.0
       },
       {
@@ -1109,14 +1109,14 @@
       {
         "equipo": "Atromitos",
         "posicion": 12,
-        "pj": 11,
+        "pj": 12,
         "g": 1,
         "e": 4,
-        "p": 6,
-        "gf": 10,
-        "gc": 17,
+        "p": 7,
+        "gf": 11,
+        "gc": 19,
         "puntos": 7,
-        "ppp": 0.64
+        "ppp": 0.58
       },
       {
         "equipo": "Levadiakos",
@@ -1520,15 +1520,15 @@
       },
       {
         "equipo": "Cagliari Calcio",
-        "pj": 13,
+        "pj": 14,
         "g": 5,
         "e": 1,
-        "p": 7,
-        "gf": 10,
-        "gc": 18,
+        "p": 8,
+        "gf": 11,
+        "gc": 21,
         "puntos": 16,
         "posicion": 12,
-        "ppp": 1.23
+        "ppp": 1.14
       },
       {
         "equipo": "Torino FC",
@@ -1568,27 +1568,39 @@
       },
       {
         "equipo": "ACF Fiorentina",
-        "pj": 13,
-        "g": 2,
+        "pj": 14,
+        "g": 3,
         "e": 3,
         "p": 8,
-        "gf": 17,
-        "gc": 29,
-        "puntos": 9,
+        "gf": 20,
+        "gc": 30,
+        "puntos": 12,
         "posicion": 16,
-        "ppp": 0.69
+        "ppp": 0.86
+      },
+      {
+        "equipo": "Venezia FC",
+        "pj": 14,
+        "g": 3,
+        "e": 1,
+        "p": 10,
+        "gf": 10,
+        "gc": 26,
+        "puntos": 10,
+        "posicion": 17,
+        "ppp": 0.71
       },
       {
         "equipo": "US Sassuolo Calcio",
-        "pj": 13,
+        "pj": 14,
         "g": 2,
         "e": 3,
-        "p": 8,
-        "gf": 16,
-        "gc": 31,
+        "p": 9,
+        "gf": 17,
+        "gc": 33,
         "puntos": 9,
-        "posicion": 17,
-        "ppp": 0.69
+        "posicion": 18,
+        "ppp": 0.64
       },
       {
         "equipo": "Udinese Calcio",
@@ -1599,7 +1611,7 @@
         "gf": 14,
         "gc": 30,
         "puntos": 9,
-        "posicion": 18,
+        "posicion": 19,
         "ppp": 0.64
       },
       {
@@ -1611,20 +1623,8 @@
         "gf": 10,
         "gc": 26,
         "puntos": 8,
-        "posicion": 19,
-        "ppp": 0.57
-      },
-      {
-        "equipo": "Venezia FC",
-        "pj": 13,
-        "g": 2,
-        "e": 1,
-        "p": 10,
-        "gf": 8,
-        "gc": 25,
-        "puntos": 7,
         "posicion": 20,
-        "ppp": 0.54
+        "ppp": 0.57
       }
     ],
     "NOR": [
@@ -2137,6 +2137,18 @@
         "ppp": 1.54
       },
       {
+        "equipo": "FC Alverca",
+        "pj": 13,
+        "g": 5,
+        "e": 3,
+        "p": 5,
+        "gf": 20,
+        "gc": 18,
+        "puntos": 18,
+        "posicion": 9,
+        "ppp": 1.38
+      },
+      {
         "equipo": "FC Famalicão",
         "pj": 13,
         "g": 4,
@@ -2145,20 +2157,8 @@
         "gf": 18,
         "gc": 19,
         "puntos": 16,
-        "posicion": 9,
-        "ppp": 1.23
-      },
-      {
-        "equipo": "FC Alverca",
-        "pj": 12,
-        "g": 4,
-        "e": 3,
-        "p": 5,
-        "gf": 16,
-        "gc": 16,
-        "puntos": 15,
         "posicion": 10,
-        "ppp": 1.25
+        "ppp": 1.23
       },
       {
         "equipo": "CF Estrela da Amadora",
@@ -2174,15 +2174,15 @@
       },
       {
         "equipo": "Moreirense FC",
-        "pj": 12,
+        "pj": 13,
         "g": 4,
         "e": 2,
-        "p": 6,
-        "gf": 13,
-        "gc": 20,
+        "p": 7,
+        "gf": 15,
+        "gc": 24,
         "puntos": 14,
         "posicion": 12,
-        "ppp": 1.17
+        "ppp": 1.08
       },
       {
         "equipo": "CD Nacional",
@@ -2671,8 +2671,20 @@
         "ppp": 1.71
       },
       {
-        "equipo": "Kocaelispor",
+        "equipo": "Kasımpaşa",
         "posicion": 7,
+        "pj": 14,
+        "g": 6,
+        "e": 6,
+        "p": 2,
+        "gf": 22,
+        "gc": 16,
+        "puntos": 24,
+        "ppp": 1.71
+      },
+      {
+        "equipo": "Kocaelispor",
+        "posicion": 8,
         "pj": 14,
         "g": 7,
         "e": 3,
@@ -2681,18 +2693,6 @@
         "gc": 13,
         "puntos": 24,
         "ppp": 1.71
-      },
-      {
-        "equipo": "Kasımpaşa",
-        "posicion": 8,
-        "pj": 13,
-        "g": 6,
-        "e": 5,
-        "p": 2,
-        "gf": 21,
-        "gc": 15,
-        "puntos": 23,
-        "ppp": 1.77
       },
       {
         "equipo": "Rizespor",
@@ -2709,14 +2709,14 @@
       {
         "equipo": "Göztepe",
         "posicion": 10,
-        "pj": 13,
+        "pj": 14,
         "g": 5,
-        "e": 3,
+        "e": 4,
         "p": 5,
-        "gf": 23,
-        "gc": 20,
-        "puntos": 18,
-        "ppp": 1.38
+        "gf": 24,
+        "gc": 21,
+        "puntos": 19,
+        "ppp": 1.36
       },
       {
         "equipo": "Çorum",
@@ -3047,54 +3047,6 @@
     }
   ],
   "partidos": [
-    {
-      "liga": "GRE",
-      "fecha": "2026-12-07T17:00:00+00:00",
-      "local": "Panaitolikos",
-      "visitante": "Atromitos"
-    },
-    {
-      "liga": "TUR",
-      "fecha": "2026-12-07T17:00:00+00:00",
-      "local": "Kasımpaşa",
-      "visitante": "Göztepe"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2026-12-07T17:30:00Z",
-      "local": "Venezia FC",
-      "visitante": "US Sassuolo Calcio"
-    },
-    {
-      "liga": "DEN",
-      "fecha": "2026-12-07T18:00:00+00:00",
-      "local": "Viborg",
-      "visitante": "Sønderjyske"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2026-12-07T19:45:00Z",
-      "local": "ACF Fiorentina",
-      "visitante": "Cagliari Calcio"
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-07T20:00:00+00:00",
-      "local": "Hibernian",
-      "visitante": "Rangers"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2026-12-07T20:00:00Z",
-      "local": "Sevilla FC",
-      "visitante": "Málaga CF"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2026-12-07T20:15:00Z",
-      "local": "FC Alverca",
-      "visitante": "Moreirense FC"
-    },
     {
       "liga": "ESP",
       "fecha": "2026-12-09T19:00:00Z",
@@ -3652,6 +3604,18 @@
       "fecha": "2026-12-13T20:30:00Z",
       "local": "FC Porto",
       "visitante": "CF Estrela da Amadora"
+    },
+    {
+      "liga": "GRE",
+      "fecha": "2026-12-14T17:00:00+00:00",
+      "local": "Kifisia",
+      "visitante": "OFI"
+    },
+    {
+      "liga": "TUR",
+      "fecha": "2026-12-14T17:00:00+00:00",
+      "local": "Gaziantep FK",
+      "visitante": "Beşiktaş"
     },
     {
       "liga": "ITA",
@@ -13096,15 +13060,15 @@
       },
       "Sevilla FC": {
         "local": {
-          "pj": 7,
-          "g": 3,
+          "pj": 8,
+          "g": 4,
           "e": 2,
           "p": 2,
-          "gf": 8,
-          "gc": 8,
-          "puntos": 11,
-          "ppp": 1.57,
-          "victorias_pct": 42.86
+          "gf": 14,
+          "gc": 9,
+          "puntos": 14,
+          "ppp": 1.75,
+          "victorias_pct": 50.0
         },
         "visitante": {
           "pj": 7,
@@ -13312,14 +13276,14 @@
       },
       "Málaga CF": {
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 0,
           "e": 2,
-          "p": 5,
-          "gf": 3,
-          "gc": 12,
+          "p": 6,
+          "gf": 4,
+          "gc": 18,
           "puntos": 2,
-          "ppp": 0.29,
+          "ppp": 0.25,
           "victorias_pct": 0.0
         },
         "local": {
@@ -14952,15 +14916,15 @@
       },
       "Cagliari Calcio": {
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 3,
           "e": 0,
-          "p": 4,
-          "gf": 7,
-          "gc": 13,
+          "p": 5,
+          "gf": 8,
+          "gc": 16,
           "puntos": 9,
-          "ppp": 1.29,
-          "victorias_pct": 42.86
+          "ppp": 1.12,
+          "victorias_pct": 37.5
         },
         "local": {
           "pj": 6,
@@ -15024,15 +14988,15 @@
       },
       "Venezia FC": {
         "local": {
-          "pj": 7,
-          "g": 2,
+          "pj": 8,
+          "g": 3,
           "e": 1,
           "p": 4,
-          "gf": 5,
-          "gc": 11,
-          "puntos": 7,
-          "ppp": 1.0,
-          "victorias_pct": 28.57
+          "gf": 7,
+          "gc": 12,
+          "puntos": 10,
+          "ppp": 1.25,
+          "victorias_pct": 37.5
         },
         "visitante": {
           "pj": 6,
@@ -15096,14 +15060,14 @@
       },
       "US Sassuolo Calcio": {
         "visitante": {
-          "pj": 6,
+          "pj": 7,
           "g": 0,
           "e": 1,
-          "p": 5,
-          "gf": 6,
-          "gc": 15,
+          "p": 6,
+          "gf": 7,
+          "gc": 17,
           "puntos": 1,
-          "ppp": 0.17,
+          "ppp": 0.14,
           "victorias_pct": 0.0
         },
         "local": {
@@ -15251,15 +15215,15 @@
           "victorias_pct": 28.57
         },
         "local": {
-          "pj": 6,
-          "g": 0,
+          "pj": 7,
+          "g": 1,
           "e": 3,
           "p": 3,
-          "gf": 7,
-          "gc": 13,
-          "puntos": 3,
-          "ppp": 0.5,
-          "victorias_pct": 0.0
+          "gf": 10,
+          "gc": 14,
+          "puntos": 6,
+          "ppp": 0.86,
+          "victorias_pct": 14.29
         }
       }
     },
@@ -16313,15 +16277,15 @@
           "victorias_pct": 50.0
         },
         "local": {
-          "pj": 6,
-          "g": 1,
+          "pj": 7,
+          "g": 2,
           "e": 3,
           "p": 2,
-          "gf": 6,
-          "gc": 7,
-          "puntos": 6,
-          "ppp": 1.0,
-          "victorias_pct": 16.67
+          "gf": 10,
+          "gc": 9,
+          "puntos": 9,
+          "ppp": 1.29,
+          "victorias_pct": 28.57
         }
       },
       "Moreirense FC": {
@@ -16337,15 +16301,15 @@
           "victorias_pct": 33.33
         },
         "visitante": {
-          "pj": 6,
+          "pj": 7,
           "g": 2,
           "e": 1,
-          "p": 3,
-          "gf": 6,
-          "gc": 9,
+          "p": 4,
+          "gf": 8,
+          "gc": 13,
           "puntos": 7,
-          "ppp": 1.17,
-          "victorias_pct": 33.33
+          "ppp": 1.0,
+          "victorias_pct": 28.57
         }
       },
       "Sporting Clube de Braga": {
@@ -17630,21 +17594,6 @@
   },
   "candidatos": [
     {
-      "liga": "SCO",
-      "fecha": "2026-12-07T20:00:00+00:00",
-      "local": "Hibernian",
-      "visitante": "Rangers",
-      "favorito": "Rangers",
-      "equipo_proveedor": "Rangers",
-      "ppp": 2.44,
-      "ppp_rival": 1.06,
-      "bonus_local": 0.0,
-      "valoracion": 1.38,
-      "estado": "Pendiente de cuota actualizada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds",
-      "cuota": null
-    },
-    {
       "liga": "GER",
       "fecha": "2026-12-12T14:30:00+00:00",
       "local": "Borussia Dortmund",
@@ -17697,9 +17646,9 @@
       "favorito": "Barcelona",
       "equipo_proveedor": "FC Barcelona",
       "ppp": 2.81,
-      "ppp_rival": 0.36,
+      "ppp_rival": 0.33,
       "bonus_local": 0.0,
-      "valoracion": 2.45,
+      "valoracion": 2.48,
       "cuota": null,
       "estado": "Pendiente de cuota verificada",
       "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
@@ -17817,9 +17766,9 @@
       "favorito": "Olympiacos Piraeus",
       "equipo_proveedor": "Olympiakos",
       "ppp": 2.42,
-      "ppp_rival": 0.64,
+      "ppp_rival": 0.58,
       "bonus_local": 0.0,
-      "valoracion": 1.78,
+      "valoracion": 1.84,
       "cuota": null,
       "estado": "Pendiente de cuota verificada",
       "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
@@ -17853,7 +17802,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.48,
-      "consultada_en": "2026-12-08T04:13:27.652672+00:00",
+      "consultada_en": "2026-12-08T06:13:39.245260+00:00",
       "ultimo_cambio": "2026-11-30T10:49:04.609941+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17948,10 +17897,10 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-08T04:14:07.800182+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-08T06:14:03.551179+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 777,
-    "candidatos": 20,
+    "partidos_proveedor": 799,
+    "candidatos": 19,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 3,
     "emparejados_con_mercado_1x2_vigente": 3,
@@ -18127,11 +18076,11 @@
       }
     ],
     "partidos_con_polled_at": 3,
-    "antiguedad_comprobacion_minima_minutos": 0.4,
-    "antiguedad_comprobacion_maxima_minutos": 0.7,
-    "antiguedad_1x2_minima_minutos": 53.7,
-    "antiguedad_1x2_maxima_minutos": 11672.0,
+    "antiguedad_comprobacion_minima_minutos": 0.2,
+    "antiguedad_comprobacion_maxima_minutos": 0.4,
+    "antiguedad_1x2_minima_minutos": 173.6,
+    "antiguedad_1x2_maxima_minutos": 11792.0,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 7
+    "cotizaciones_1x2_mas_de_60_minutos": 9
   }
 }
