@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-08T06:14:02.916013+00:00",
+  "ultima_actualizacion": "2026-12-09T06:52:49.572476+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -17802,7 +17802,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.6153846153846154,
-      "consultada_en": "2026-12-09T05:42:31.979708+00:00",
+      "consultada_en": "2026-12-09T06:52:43.948741+00:00",
       "ultimo_cambio": "2026-12-08T21:24:57.949929+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17897,9 +17897,9 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-09T05:42:38.980700+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-09T06:52:50.496057+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 953,
+    "partidos_proveedor": 976,
     "candidatos": 19,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 3,
@@ -18089,8 +18089,8 @@
     "partidos_con_polled_at": 3,
     "antiguedad_comprobacion_minima_minutos": 0.1,
     "antiguedad_comprobacion_maxima_minutos": 0.1,
-    "antiguedad_1x2_minima_minutos": 497.7,
-    "antiguedad_1x2_maxima_minutos": 13200.5,
+    "antiguedad_1x2_minima_minutos": 567.9,
+    "antiguedad_1x2_maxima_minutos": 13270.7,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 9
   }
