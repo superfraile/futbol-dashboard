@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-09T06:52:49.572476+00:00",
+  "ultima_actualizacion": "2026-12-10T07:00:00.651561+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -3048,12 +3048,6 @@
   ],
   "partidos": [
     {
-      "liga": "ESP",
-      "fecha": "2026-12-09T19:00:00Z",
-      "local": "Rayo Vallecano de Madrid",
-      "visitante": "Athletic Club"
-    },
-    {
       "liga": "TUR",
       "fecha": "2026-12-11T17:00:00+00:00",
       "local": "Çorum",
@@ -3646,6 +3640,12 @@
       "fecha": "2026-12-14T20:15:00Z",
       "local": "Sport Lisboa e Benfica",
       "visitante": "Sporting Clube de Braga"
+    },
+    {
+      "liga": "GRE",
+      "fecha": "2026-12-16T17:00:00+00:00",
+      "local": "Atromitos",
+      "visitante": "AEK Athens"
     },
     {
       "liga": "ITA",
@@ -17802,7 +17802,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.65,
-      "consultada_en": "2026-12-10T04:55:31.357864+00:00",
+      "consultada_en": "2026-12-10T06:59:58.275886+00:00",
       "ultimo_cambio": "2026-12-10T00:51:01.193043+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17884,6 +17884,21 @@
       "cuota": null,
       "estado": "Pendiente de cuota verificada",
       "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+    },
+    {
+      "liga": "GRE",
+      "fecha": "2026-12-16T17:00:00+00:00",
+      "local": "Atromitos",
+      "visitante": "AEK Athens",
+      "favorito": "AEK Athens",
+      "equipo_proveedor": "AEK Athens",
+      "ppp": 2.36,
+      "ppp_rival": 0.58,
+      "bonus_local": 0.0,
+      "valoracion": 1.78,
+      "cuota": null,
+      "estado": "Pendiente de cuota verificada",
+      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
     }
   ],
   "dobles": [],
@@ -17897,10 +17912,10 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-10T04:55:58.183131+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-10T07:00:02.005506+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 1130,
-    "candidatos": 19,
+    "partidos_proveedor": 1182,
+    "candidatos": 20,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 3,
     "emparejados_con_mercado_1x2_vigente": 3,
@@ -18084,13 +18099,24 @@
             "Estrela Amadora"
           ]
         ]
+      },
+      {
+        "local": "Atromitos",
+        "visitante": "AEK Athens",
+        "posibles": [
+          [
+            0.86,
+            "Atromitos Athinon",
+            "AEK Athens"
+          ]
+        ]
       }
     ],
     "partidos_con_polled_at": 3,
     "antiguedad_comprobacion_minima_minutos": 0.1,
-    "antiguedad_comprobacion_maxima_minutos": 0.4,
-    "antiguedad_1x2_minima_minutos": 231.4,
-    "antiguedad_1x2_maxima_minutos": 14593.9,
+    "antiguedad_comprobacion_maxima_minutos": 0.5,
+    "antiguedad_1x2_minima_minutos": 355.4,
+    "antiguedad_1x2_maxima_minutos": 14717.9,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 9
   }
