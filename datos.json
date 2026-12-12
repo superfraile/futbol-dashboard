@@ -17778,7 +17778,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.8,
-      "consultada_en": "2026-12-12T19:20:11.282719+00:00",
+      "consultada_en": "2026-12-12T22:28:08.157317+00:00",
       "ultimo_cambio": "2026-12-12T18:34:33.598338+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17918,9 +17918,9 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-12T19:20:11.877205+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-12T22:28:25.647933+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 1043,
+    "partidos_proveedor": 1055,
     "candidatos": 22,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 2,
@@ -17941,39 +17941,6 @@
       "ts:iso_con_zona": 6
     },
     "propuestas_equivalencias_no_validadas": [
-      {
-        "local": "Young Boys",
-        "visitante": "Lausanne-Sport",
-        "posibles": [
-          [
-            0.964,
-            "Young Boys",
-            "FC Lausanne-Sport"
-          ]
-        ]
-      },
-      {
-        "local": "Real Betis Balompié",
-        "visitante": "Real Racing Club de Santander",
-        "posibles": [
-          [
-            0.721,
-            "Real Betis",
-            "Racing Santander"
-          ]
-        ]
-      },
-      {
-        "local": "Gil Vicente FC",
-        "visitante": "Sporting Clube de Portugal",
-        "posibles": [
-          [
-            0.713,
-            "Gil Vicente",
-            "Sporting"
-          ]
-        ]
-      },
       {
         "local": "PSV",
         "visitante": "Telstar 1963",
@@ -18119,15 +18086,11 @@
       }
     ],
     "partidos_con_polled_at": 2,
-    "antiguedad_comprobacion_minima_minutos": 0.0,
-    "antiguedad_comprobacion_maxima_minutos": 0.0,
-    "antiguedad_1x2_minima_minutos": 45.6,
-    "antiguedad_1x2_maxima_minutos": 18338.1,
+    "antiguedad_comprobacion_minima_minutos": 0.3,
+    "antiguedad_comprobacion_maxima_minutos": 0.3,
+    "antiguedad_1x2_minima_minutos": 233.9,
+    "antiguedad_1x2_maxima_minutos": 18526.3,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 4
-  },
-  "error_actualizacion_cuotas": {
-    "fecha": "2026-12-12T21:12:57.623779+00:00",
-    "motivo": "HTTP 502"
+    "cotizaciones_1x2_mas_de_60_minutos": 6
   }
 }
