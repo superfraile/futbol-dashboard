@@ -18125,5 +18125,9 @@
     "antiguedad_1x2_maxima_minutos": 18338.1,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 4
+  },
+  "error_actualizacion_cuotas": {
+    "fecha": "2026-12-12T21:12:57.623779+00:00",
+    "motivo": "HTTP 502"
   }
 }
