@@ -17778,7 +17778,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.75,
-      "consultada_en": "2026-12-12T16:23:34.191628+00:00",
+      "consultada_en": "2026-12-12T18:08:16.813966+00:00",
       "ultimo_cambio": "2026-12-12T02:23:26.144457+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17918,9 +17918,9 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-12T16:23:35.063695+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-12T18:08:39.479418+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 1349,
+    "partidos_proveedor": 1098,
     "candidatos": 22,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 2,
@@ -17929,8 +17929,8 @@
     "emparejados_con_favorito_identificado": 2,
     "sin_cuota_vigente_del_favorito": 0,
     "cuotas_fuera_de_1_20_a_1_80": 1,
-    "candidatos_con_nombres_exactos_en_proveedor": 2,
-    "coincidencias_nombres_sin_horario_compatible": 1,
+    "candidatos_con_nombres_exactos_en_proveedor": 1,
+    "coincidencias_nombres_sin_horario_compatible": 0,
     "nombres_coincidentes_con_horario_mas_de_3h": 0,
     "nombres_coincidentes_sin_hora_proveedor": 0,
     "detalle_mercado_1x2": {
@@ -17941,17 +17941,6 @@
       "ts:iso_con_zona": 6
     },
     "propuestas_equivalencias_no_validadas": [
-      {
-        "local": "Málaga CF",
-        "visitante": "FC Barcelona",
-        "posibles": [
-          [
-            0.879,
-            "Malaga",
-            "Barcelona"
-          ]
-        ]
-      },
       {
         "local": "Young Boys",
         "visitante": "Lausanne-Sport",
@@ -18130,10 +18119,10 @@
       }
     ],
     "partidos_con_polled_at": 2,
-    "antiguedad_comprobacion_minima_minutos": 0.0,
-    "antiguedad_comprobacion_maxima_minutos": 0.7,
-    "antiguedad_1x2_minima_minutos": 840.1,
-    "antiguedad_1x2_maxima_minutos": 18161.5,
+    "antiguedad_comprobacion_minima_minutos": 0.3,
+    "antiguedad_comprobacion_maxima_minutos": 0.4,
+    "antiguedad_1x2_minima_minutos": 945.2,
+    "antiguedad_1x2_maxima_minutos": 18266.6,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 6
   }
