@@ -17597,7 +17597,7 @@
       "valoracion": 2.21,
       "cuota": null,
       "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
+      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
     },
     {
       "liga": "FRA",
@@ -17778,7 +17778,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.75,
-      "consultada_en": "2026-12-12T15:12:03.544617+00:00",
+      "consultada_en": "2026-12-12T16:23:34.191628+00:00",
       "ultimo_cambio": "2026-12-12T02:23:26.144457+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17918,27 +17918,27 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-12T15:12:27.538686+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-12T16:23:35.063695+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 1415,
+    "partidos_proveedor": 1349,
     "candidatos": 22,
     "candidatos_sin_hora": 0,
-    "emparejamientos_unicos": 3,
-    "emparejados_con_mercado_1x2_vigente": 3,
+    "emparejamientos_unicos": 2,
+    "emparejados_con_mercado_1x2_vigente": 2,
     "selecciones_en_rango": 1,
-    "emparejados_con_favorito_identificado": 3,
+    "emparejados_con_favorito_identificado": 2,
     "sin_cuota_vigente_del_favorito": 0,
-    "cuotas_fuera_de_1_20_a_1_80": 2,
+    "cuotas_fuera_de_1_20_a_1_80": 1,
     "candidatos_con_nombres_exactos_en_proveedor": 2,
-    "coincidencias_nombres_sin_horario_compatible": 0,
+    "coincidencias_nombres_sin_horario_compatible": 1,
     "nombres_coincidentes_con_horario_mas_de_3h": 0,
     "nombres_coincidentes_sin_hora_proveedor": 0,
     "detalle_mercado_1x2": {
-      "con_grupo_1x2": 3,
-      "grupo_1x2_con_cotizaciones_recientes": 3
+      "con_grupo_1x2": 2,
+      "grupo_1x2_con_cotizaciones_recientes": 2
     },
     "formatos_fechas_cuotas": {
-      "ts:iso_con_zona": 9
+      "ts:iso_con_zona": 6
     },
     "propuestas_equivalencias_no_validadas": [
       {
@@ -18129,11 +18129,11 @@
         ]
       }
     ],
-    "partidos_con_polled_at": 3,
-    "antiguedad_comprobacion_minima_minutos": 0.1,
-    "antiguedad_comprobacion_maxima_minutos": 0.4,
-    "antiguedad_1x2_minima_minutos": 2.1,
-    "antiguedad_1x2_maxima_minutos": 18090.4,
+    "partidos_con_polled_at": 2,
+    "antiguedad_comprobacion_minima_minutos": 0.0,
+    "antiguedad_comprobacion_maxima_minutos": 0.7,
+    "antiguedad_1x2_minima_minutos": 840.1,
+    "antiguedad_1x2_maxima_minutos": 18161.5,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 6
   }
