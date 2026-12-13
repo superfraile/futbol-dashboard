@@ -17775,16 +17775,9 @@
       "ppp_rival": 1.08,
       "bonus_local": 0.0,
       "valoracion": 1.09,
-      "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "cuota": 1.8,
-      "consultada_en": "2026-12-13T01:57:00.813133+00:00",
-      "ultimo_cambio": "2026-12-12T18:34:33.598338+00:00",
-      "cuota_verificada": true,
-      "casa_apuestas": "MoviOdds",
-      "mercado": "1X2",
-      "seleccion": "2",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+      "estado": "Pendiente de cuota actualizada",
+      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80",
+      "cuota": null
     },
     {
       "liga": "GRE",
@@ -17918,17 +17911,17 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-13T01:57:22.909011+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-13T03:51:17.474761+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 1060,
+    "partidos_proveedor": 1051,
     "candidatos": 22,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 2,
     "emparejados_con_mercado_1x2_vigente": 2,
-    "selecciones_en_rango": 1,
+    "selecciones_en_rango": 0,
     "emparejados_con_favorito_identificado": 2,
     "sin_cuota_vigente_del_favorito": 0,
-    "cuotas_fuera_de_1_20_a_1_80": 1,
+    "cuotas_fuera_de_1_20_a_1_80": 2,
     "candidatos_con_nombres_exactos_en_proveedor": 1,
     "coincidencias_nombres_sin_horario_compatible": 0,
     "nombres_coincidentes_con_horario_mas_de_3h": 0,
@@ -18086,11 +18079,11 @@
       }
     ],
     "partidos_con_polled_at": 2,
-    "antiguedad_comprobacion_minima_minutos": 0.4,
-    "antiguedad_comprobacion_maxima_minutos": 0.4,
-    "antiguedad_1x2_minima_minutos": 33.6,
-    "antiguedad_1x2_maxima_minutos": 18735.3,
+    "antiguedad_comprobacion_minima_minutos": 0.2,
+    "antiguedad_comprobacion_maxima_minutos": 0.2,
+    "antiguedad_1x2_minima_minutos": 15.4,
+    "antiguedad_1x2_maxima_minutos": 147.5,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 4
+    "cotizaciones_1x2_mas_de_60_minutos": 5
   }
 }
