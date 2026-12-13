@@ -17652,7 +17652,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5,
-      "consultada_en": "2026-12-13T17:16:34.714761+00:00",
+      "consultada_en": "2026-12-13T19:16:56.465781+00:00",
       "ultimo_cambio": "2026-12-13T09:22:22.044775+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17717,9 +17717,9 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-13T17:16:40.179162+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-13T19:17:18.037507+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 724,
+    "partidos_proveedor": 644,
     "candidatos": 19,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 1,
@@ -17728,8 +17728,8 @@
     "emparejados_con_favorito_identificado": 1,
     "sin_cuota_vigente_del_favorito": 0,
     "cuotas_fuera_de_1_20_a_1_80": 0,
-    "candidatos_con_nombres_exactos_en_proveedor": 1,
-    "coincidencias_nombres_sin_horario_compatible": 1,
+    "candidatos_con_nombres_exactos_en_proveedor": 0,
+    "coincidencias_nombres_sin_horario_compatible": 0,
     "nombres_coincidentes_con_horario_mas_de_3h": 0,
     "nombres_coincidentes_sin_hora_proveedor": 0,
     "detalle_mercado_1x2": {
@@ -17740,28 +17740,6 @@
       "ts:iso_con_zona": 3
     },
     "propuestas_equivalencias_no_validadas": [
-      {
-        "local": "SV Werder Bremen",
-        "visitante": "Bayer 04 Leverkusen",
-        "posibles": [
-          [
-            0.93,
-            "Werder Bremen",
-            "Bayer Leverkusen"
-          ]
-        ]
-      },
-      {
-        "local": "AFC Ajax",
-        "visitante": "SC Cambuur-Leeuwarden",
-        "posibles": [
-          [
-            0.836,
-            "Ajax",
-            "Cambuur Leeuwarden"
-          ]
-        ]
-      },
       {
         "local": "Real Madrid CF",
         "visitante": "CA Osasuna",
@@ -17841,10 +17819,10 @@
       }
     ],
     "partidos_con_polled_at": 1,
-    "antiguedad_comprobacion_minima_minutos": 0.1,
-    "antiguedad_comprobacion_maxima_minutos": 0.1,
-    "antiguedad_1x2_minima_minutos": 474.3,
-    "antiguedad_1x2_maxima_minutos": 9430.2,
+    "antiguedad_comprobacion_minima_minutos": 0.4,
+    "antiguedad_comprobacion_maxima_minutos": 0.4,
+    "antiguedad_1x2_minima_minutos": 594.9,
+    "antiguedad_1x2_maxima_minutos": 9550.8,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 3
   }
