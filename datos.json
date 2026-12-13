@@ -17652,7 +17652,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5,
-      "consultada_en": "2026-12-13T19:16:56.465781+00:00",
+      "consultada_en": "2026-12-13T21:05:59.396626+00:00",
       "ultimo_cambio": "2026-12-13T09:22:22.044775+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17717,9 +17717,9 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-13T19:17:18.037507+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-13T21:06:25.631225+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 644,
+    "partidos_proveedor": 624,
     "candidatos": 19,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 1,
@@ -17740,28 +17740,6 @@
       "ts:iso_con_zona": 3
     },
     "propuestas_equivalencias_no_validadas": [
-      {
-        "local": "Real Madrid CF",
-        "visitante": "CA Osasuna",
-        "posibles": [
-          [
-            0.892,
-            "Real Madrid",
-            "Osasuna"
-          ]
-        ]
-      },
-      {
-        "local": "FC Porto",
-        "visitante": "CF Estrela da Amadora",
-        "posibles": [
-          [
-            0.938,
-            "FC Porto",
-            "Estrela Amadora"
-          ]
-        ]
-      },
       {
         "local": "Atromitos",
         "visitante": "AEK Athens",
@@ -17821,8 +17799,8 @@
     "partidos_con_polled_at": 1,
     "antiguedad_comprobacion_minima_minutos": 0.4,
     "antiguedad_comprobacion_maxima_minutos": 0.4,
-    "antiguedad_1x2_minima_minutos": 594.9,
-    "antiguedad_1x2_maxima_minutos": 9550.8,
+    "antiguedad_1x2_minima_minutos": 704.1,
+    "antiguedad_1x2_maxima_minutos": 9660.0,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 3
   }
