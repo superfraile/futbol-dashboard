@@ -17911,7 +17911,7 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-13T03:51:17.474761+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-13T06:09:37.808669+00:00",
   "diagnostico_cuotas": {
     "partidos_proveedor": 1051,
     "candidatos": 22,
@@ -18081,9 +18081,9 @@
     "partidos_con_polled_at": 2,
     "antiguedad_comprobacion_minima_minutos": 0.2,
     "antiguedad_comprobacion_maxima_minutos": 0.2,
-    "antiguedad_1x2_minima_minutos": 15.4,
-    "antiguedad_1x2_maxima_minutos": 147.5,
+    "antiguedad_1x2_minima_minutos": 71.0,
+    "antiguedad_1x2_maxima_minutos": 203.8,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 5
+    "cotizaciones_1x2_mas_de_60_minutos": 6
   }
 }
