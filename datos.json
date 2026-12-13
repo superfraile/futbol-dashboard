@@ -17652,7 +17652,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5,
-      "consultada_en": "2026-12-13T13:30:10.630677+00:00",
+      "consultada_en": "2026-12-13T15:15:31.611295+00:00",
       "ultimo_cambio": "2026-12-13T09:22:22.044775+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17717,9 +17717,9 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-13T13:30:12.692067+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-13T15:15:59.401525+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 952,
+    "partidos_proveedor": 891,
     "candidatos": 19,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 3,
@@ -17740,39 +17740,6 @@
       "ts:iso_con_zona": 9
     },
     "propuestas_equivalencias_no_validadas": [
-      {
-        "local": "Arsenal FC",
-        "visitante": "AFC Bournemouth",
-        "posibles": [
-          [
-            0.877,
-            "Arsenal",
-            "Bournemouth"
-          ]
-        ]
-      },
-      {
-        "local": "FC Internazionale Milano",
-        "visitante": "Torino FC",
-        "posibles": [
-          [
-            0.741,
-            "Inter Milan",
-            "Torino"
-          ]
-        ]
-      },
-      {
-        "local": "Atromitos",
-        "visitante": "Olympiakos",
-        "posibles": [
-          [
-            0.81,
-            "Atromitos Athinon",
-            "Olympiacos"
-          ]
-        ]
-      },
       {
         "local": "Bodø / Glimt",
         "visitante": "Sarpsborg 08",
@@ -17885,10 +17852,10 @@
       }
     ],
     "partidos_con_polled_at": 3,
-    "antiguedad_comprobacion_minima_minutos": 0.0,
-    "antiguedad_comprobacion_maxima_minutos": 0.0,
-    "antiguedad_1x2_minima_minutos": 67.4,
-    "antiguedad_1x2_maxima_minutos": 9203.8,
+    "antiguedad_comprobacion_minima_minutos": 0.2,
+    "antiguedad_comprobacion_maxima_minutos": 0.5,
+    "antiguedad_1x2_minima_minutos": 173.2,
+    "antiguedad_1x2_maxima_minutos": 9309.5,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 9
   }
