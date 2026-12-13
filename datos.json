@@ -1,20 +1,20 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-12T06:40:11.975756+00:00",
+  "ultima_actualizacion": "2026-12-13T07:14:31.557289+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
       {
         "equipo": "Borussia Dortmund",
-        "pj": 12,
-        "g": 8,
+        "pj": 13,
+        "g": 9,
         "e": 3,
         "p": 1,
-        "gf": 19,
-        "gc": 9,
-        "puntos": 27,
+        "gf": 23,
+        "gc": 11,
+        "puntos": 30,
         "posicion": 1,
-        "ppp": 2.25
+        "ppp": 2.31
       },
       {
         "equipo": "FC Bayern München",
@@ -54,15 +54,27 @@
       },
       {
         "equipo": "RB Leipzig",
-        "pj": 12,
+        "pj": 13,
         "g": 7,
         "e": 1,
-        "p": 4,
-        "gf": 35,
-        "gc": 19,
+        "p": 5,
+        "gf": 36,
+        "gc": 23,
         "puntos": 22,
         "posicion": 5,
-        "ppp": 1.83
+        "ppp": 1.69
+      },
+      {
+        "equipo": "Eintracht Frankfurt",
+        "pj": 13,
+        "g": 5,
+        "e": 5,
+        "p": 3,
+        "gf": 22,
+        "gc": 25,
+        "puntos": 20,
+        "posicion": 6,
+        "ppp": 1.54
       },
       {
         "equipo": "SV Werder Bremen",
@@ -73,32 +85,56 @@
         "gf": 25,
         "gc": 20,
         "puntos": 19,
-        "posicion": 6,
-        "ppp": 1.58
-      },
-      {
-        "equipo": "Eintracht Frankfurt",
-        "pj": 12,
-        "g": 5,
-        "e": 4,
-        "p": 3,
-        "gf": 20,
-        "gc": 23,
-        "puntos": 19,
         "posicion": 7,
         "ppp": 1.58
       },
       {
+        "equipo": "SV 07 Elversberg",
+        "pj": 13,
+        "g": 6,
+        "e": 1,
+        "p": 6,
+        "gf": 26,
+        "gc": 27,
+        "puntos": 19,
+        "posicion": 8,
+        "ppp": 1.46
+      },
+      {
         "equipo": "FC Augsburg",
-        "pj": 12,
+        "pj": 13,
         "g": 5,
         "e": 3,
-        "p": 4,
-        "gf": 29,
-        "gc": 21,
+        "p": 5,
+        "gf": 31,
+        "gc": 25,
         "puntos": 18,
-        "posicion": 8,
-        "ppp": 1.5
+        "posicion": 9,
+        "ppp": 1.38
+      },
+      {
+        "equipo": "VfB Stuttgart",
+        "pj": 13,
+        "g": 5,
+        "e": 2,
+        "p": 6,
+        "gf": 21,
+        "gc": 23,
+        "puntos": 17,
+        "posicion": 10,
+        "ppp": 1.31
+      },
+      {
+        "equipo": "1. FC Köln",
+        "pj": 13,
+        "g": 4,
+        "e": 4,
+        "p": 5,
+        "gf": 20,
+        "gc": 18,
+        "puntos": 16,
+        "posicion": 11,
+        "ppp": 1.23
       },
       {
         "equipo": "1. FSV Mainz 05",
@@ -109,19 +145,7 @@
         "gf": 24,
         "gc": 24,
         "puntos": 16,
-        "posicion": 9,
-        "ppp": 1.33
-      },
-      {
-        "equipo": "SV 07 Elversberg",
-        "pj": 12,
-        "g": 5,
-        "e": 1,
-        "p": 6,
-        "gf": 22,
-        "gc": 26,
-        "puntos": 16,
-        "posicion": 10,
+        "posicion": 12,
         "ppp": 1.33
       },
       {
@@ -133,44 +157,20 @@
         "gf": 13,
         "gc": 28,
         "puntos": 16,
-        "posicion": 11,
+        "posicion": 13,
         "ppp": 1.23
       },
       {
-        "equipo": "VfB Stuttgart",
-        "pj": 12,
-        "g": 4,
-        "e": 2,
-        "p": 6,
-        "gf": 19,
-        "gc": 22,
-        "puntos": 14,
-        "posicion": 12,
-        "ppp": 1.17
-      },
-      {
-        "equipo": "1. FC Köln",
-        "pj": 12,
-        "g": 3,
-        "e": 4,
-        "p": 5,
-        "gf": 16,
-        "gc": 17,
-        "puntos": 13,
-        "posicion": 13,
-        "ppp": 1.08
-      },
-      {
         "equipo": "SC Paderborn 07",
-        "pj": 12,
+        "pj": 13,
         "g": 3,
         "e": 4,
-        "p": 5,
-        "gf": 16,
-        "gc": 17,
+        "p": 6,
+        "gf": 17,
+        "gc": 21,
         "puntos": 13,
         "posicion": 14,
-        "ppp": 1.08
+        "ppp": 1.0
       },
       {
         "equipo": "TSG Hoffenheim",
@@ -198,27 +198,27 @@
       },
       {
         "equipo": "1. FC Union Berlin",
-        "pj": 12,
+        "pj": 13,
         "g": 1,
         "e": 4,
-        "p": 7,
-        "gf": 10,
-        "gc": 30,
+        "p": 8,
+        "gf": 11,
+        "gc": 32,
         "puntos": 7,
         "posicion": 17,
-        "ppp": 0.58
+        "ppp": 0.54
       },
       {
         "equipo": "Borussia Mönchengladbach",
-        "pj": 12,
+        "pj": 13,
         "g": 1,
-        "e": 2,
+        "e": 3,
         "p": 9,
-        "gf": 16,
-        "gc": 32,
-        "puntos": 5,
+        "gf": 18,
+        "gc": 34,
+        "puntos": 6,
         "posicion": 18,
-        "ppp": 0.42
+        "ppp": 0.46
       }
     ],
     "DEN": [
@@ -407,26 +407,26 @@
       {
         "equipo": "Falkirk",
         "posicion": 4,
-        "pj": 17,
+        "pj": 18,
         "g": 7,
-        "e": 4,
+        "e": 5,
         "p": 6,
         "gf": 24,
         "gc": 19,
-        "puntos": 25,
-        "ppp": 1.47
+        "puntos": 26,
+        "ppp": 1.44
       },
       {
         "equipo": "Dundee United",
         "posicion": 5,
-        "pj": 16,
+        "pj": 17,
         "g": 6,
         "e": 5,
-        "p": 5,
+        "p": 6,
         "gf": 25,
-        "gc": 28,
+        "gc": 30,
         "puntos": 23,
-        "ppp": 1.44
+        "ppp": 1.35
       },
       {
         "equipo": "St. Johnstone",
@@ -443,18 +443,54 @@
       {
         "equipo": "Dundee",
         "posicion": 7,
-        "pj": 17,
+        "pj": 18,
         "g": 6,
         "e": 2,
-        "p": 9,
-        "gf": 21,
-        "gc": 30,
+        "p": 10,
+        "gf": 22,
+        "gc": 33,
         "puntos": 20,
-        "ppp": 1.18
+        "ppp": 1.11
+      },
+      {
+        "equipo": "St. Mirren",
+        "posicion": 8,
+        "pj": 18,
+        "g": 6,
+        "e": 2,
+        "p": 10,
+        "gf": 20,
+        "gc": 36,
+        "puntos": 20,
+        "ppp": 1.11
+      },
+      {
+        "equipo": "Aberdeen",
+        "posicion": 9,
+        "pj": 18,
+        "g": 5,
+        "e": 3,
+        "p": 10,
+        "gf": 22,
+        "gc": 29,
+        "puntos": 18,
+        "ppp": 1.0
+      },
+      {
+        "equipo": "Kilmarnock",
+        "posicion": 10,
+        "pj": 18,
+        "g": 5,
+        "e": 3,
+        "p": 10,
+        "gf": 24,
+        "gc": 37,
+        "puntos": 18,
+        "ppp": 1.0
       },
       {
         "equipo": "Motherwell",
-        "posicion": 8,
+        "posicion": 11,
         "pj": 17,
         "g": 4,
         "e": 5,
@@ -465,20 +501,8 @@
         "ppp": 1.0
       },
       {
-        "equipo": "Aberdeen",
-        "posicion": 9,
-        "pj": 17,
-        "g": 5,
-        "e": 2,
-        "p": 10,
-        "gf": 22,
-        "gc": 29,
-        "puntos": 17,
-        "ppp": 1.0
-      },
-      {
         "equipo": "Hibernian",
-        "posicion": 10,
+        "posicion": 12,
         "pj": 17,
         "g": 5,
         "e": 2,
@@ -487,44 +511,20 @@
         "gc": 28,
         "puntos": 17,
         "ppp": 1.0
-      },
-      {
-        "equipo": "St. Mirren",
-        "posicion": 11,
-        "pj": 17,
-        "g": 5,
-        "e": 2,
-        "p": 10,
-        "gf": 18,
-        "gc": 36,
-        "puntos": 17,
-        "ppp": 1.0
-      },
-      {
-        "equipo": "Kilmarnock",
-        "posicion": 12,
-        "pj": 17,
-        "g": 4,
-        "e": 3,
-        "p": 10,
-        "gf": 21,
-        "gc": 36,
-        "puntos": 15,
-        "ppp": 0.88
       }
     ],
     "ESP": [
       {
         "equipo": "FC Barcelona",
-        "pj": 16,
-        "g": 15,
+        "pj": 17,
+        "g": 16,
         "e": 0,
         "p": 1,
-        "gf": 62,
+        "gf": 68,
         "gc": 18,
-        "puntos": 45,
+        "puntos": 48,
         "posicion": 1,
-        "ppp": 2.81
+        "ppp": 2.82
       },
       {
         "equipo": "Real Madrid CF",
@@ -552,15 +552,15 @@
       },
       {
         "equipo": "Real Betis Balompié",
-        "pj": 15,
+        "pj": 16,
         "g": 9,
-        "e": 3,
+        "e": 4,
         "p": 3,
-        "gf": 27,
-        "gc": 22,
-        "puntos": 30,
+        "gf": 28,
+        "gc": 23,
+        "puntos": 31,
         "posicion": 4,
-        "ppp": 2.0
+        "ppp": 1.94
       },
       {
         "equipo": "Sevilla FC",
@@ -575,6 +575,18 @@
         "ppp": 1.62
       },
       {
+        "equipo": "Villarreal CF",
+        "pj": 16,
+        "g": 7,
+        "e": 3,
+        "p": 6,
+        "gf": 26,
+        "gc": 20,
+        "puntos": 24,
+        "posicion": 6,
+        "ppp": 1.5
+      },
+      {
         "equipo": "Athletic Club",
         "pj": 15,
         "g": 6,
@@ -583,7 +595,7 @@
         "gf": 25,
         "gc": 16,
         "puntos": 23,
-        "posicion": 6,
+        "posicion": 7,
         "ppp": 1.53
       },
       {
@@ -595,44 +607,32 @@
         "gf": 26,
         "gc": 34,
         "puntos": 22,
-        "posicion": 7,
+        "posicion": 8,
         "ppp": 1.38
       },
       {
-        "equipo": "Villarreal CF",
-        "pj": 15,
-        "g": 6,
-        "e": 3,
-        "p": 6,
-        "gf": 24,
-        "gc": 20,
-        "puntos": 21,
-        "posicion": 8,
-        "ppp": 1.4
-      },
-      {
         "equipo": "Deportivo Alavés",
-        "pj": 15,
+        "pj": 16,
         "g": 5,
-        "e": 5,
+        "e": 6,
         "p": 5,
-        "gf": 22,
-        "gc": 21,
-        "puntos": 20,
+        "gf": 25,
+        "gc": 24,
+        "puntos": 21,
         "posicion": 9,
-        "ppp": 1.33
+        "ppp": 1.31
       },
       {
         "equipo": "Real Racing Club de Santander",
-        "pj": 15,
+        "pj": 16,
         "g": 6,
-        "e": 2,
+        "e": 3,
         "p": 7,
-        "gf": 24,
-        "gc": 35,
-        "puntos": 20,
+        "gf": 25,
+        "gc": 36,
+        "puntos": 21,
         "posicion": 10,
-        "ppp": 1.33
+        "ppp": 1.31
       },
       {
         "equipo": "CA Osasuna",
@@ -660,15 +660,15 @@
       },
       {
         "equipo": "Rayo Vallecano de Madrid",
-        "pj": 15,
+        "pj": 16,
         "g": 5,
         "e": 3,
-        "p": 7,
+        "p": 8,
         "gf": 18,
-        "gc": 28,
+        "gc": 30,
         "puntos": 18,
         "posicion": 13,
-        "ppp": 1.2
+        "ppp": 1.12
       },
       {
         "equipo": "RCD Espanyol de Barcelona",
@@ -707,6 +707,18 @@
         "ppp": 0.87
       },
       {
+        "equipo": "Levante UD",
+        "pj": 16,
+        "g": 2,
+        "e": 7,
+        "p": 7,
+        "gf": 22,
+        "gc": 30,
+        "puntos": 13,
+        "posicion": 17,
+        "ppp": 0.81
+      },
+      {
         "equipo": "Getafe CF",
         "pj": 15,
         "g": 3,
@@ -715,20 +727,8 @@
         "gf": 8,
         "gc": 24,
         "puntos": 13,
-        "posicion": 17,
-        "ppp": 0.87
-      },
-      {
-        "equipo": "Levante UD",
-        "pj": 15,
-        "g": 2,
-        "e": 6,
-        "p": 7,
-        "gf": 19,
-        "gc": 27,
-        "puntos": 12,
         "posicion": 18,
-        "ppp": 0.8
+        "ppp": 0.87
       },
       {
         "equipo": "Elche CF",
@@ -744,29 +744,29 @@
       },
       {
         "equipo": "Málaga CF",
-        "pj": 15,
+        "pj": 16,
         "g": 0,
         "e": 5,
-        "p": 10,
+        "p": 11,
         "gf": 13,
-        "gc": 34,
+        "gc": 40,
         "puntos": 5,
         "posicion": 20,
-        "ppp": 0.33
+        "ppp": 0.31
       }
     ],
     "FRA": [
       {
         "equipo": "Paris Saint-Germain FC",
-        "pj": 13,
-        "g": 10,
+        "pj": 14,
+        "g": 11,
         "e": 2,
         "p": 1,
-        "gf": 29,
+        "gf": 31,
         "gc": 12,
-        "puntos": 32,
+        "puntos": 35,
         "posicion": 1,
-        "ppp": 2.46
+        "ppp": 2.5
       },
       {
         "equipo": "Olympique de Marseille",
@@ -782,15 +782,15 @@
       },
       {
         "equipo": "Paris FC",
-        "pj": 13,
+        "pj": 14,
         "g": 7,
         "e": 3,
-        "p": 3,
+        "p": 4,
         "gf": 21,
-        "gc": 11,
+        "gc": 13,
         "puntos": 24,
         "posicion": 3,
-        "ppp": 1.85
+        "ppp": 1.71
       },
       {
         "equipo": "Olympique Lyonnais",
@@ -830,27 +830,39 @@
       },
       {
         "equipo": "Stade Brestois 29",
-        "pj": 13,
+        "pj": 14,
         "g": 6,
         "e": 3,
-        "p": 4,
+        "p": 5,
         "gf": 23,
-        "gc": 16,
+        "gc": 17,
         "puntos": 21,
         "posicion": 7,
-        "ppp": 1.62
+        "ppp": 1.5
+      },
+      {
+        "equipo": "Racing Club de Lens",
+        "pj": 14,
+        "g": 6,
+        "e": 2,
+        "p": 6,
+        "gf": 25,
+        "gc": 20,
+        "puntos": 20,
+        "posicion": 8,
+        "ppp": 1.43
       },
       {
         "equipo": "OGC Nice",
-        "pj": 13,
+        "pj": 14,
         "g": 6,
         "e": 2,
-        "p": 5,
-        "gf": 21,
-        "gc": 17,
+        "p": 6,
+        "gf": 22,
+        "gc": 19,
         "puntos": 20,
-        "posicion": 8,
-        "ppp": 1.54
+        "posicion": 9,
+        "ppp": 1.43
       },
       {
         "equipo": "Stade Rennais FC 1901",
@@ -861,7 +873,7 @@
         "gf": 28,
         "gc": 28,
         "puntos": 20,
-        "posicion": 9,
+        "posicion": 10,
         "ppp": 1.54
       },
       {
@@ -873,104 +885,92 @@
         "gf": 12,
         "gc": 11,
         "puntos": 19,
-        "posicion": 10,
+        "posicion": 11,
         "ppp": 1.46
       },
       {
-        "equipo": "Racing Club de Lens",
-        "pj": 13,
-        "g": 5,
-        "e": 2,
-        "p": 6,
-        "gf": 23,
-        "gc": 19,
-        "puntos": 17,
-        "posicion": 11,
-        "ppp": 1.31
-      },
-      {
         "equipo": "Toulouse FC",
-        "pj": 13,
+        "pj": 14,
         "g": 4,
-        "e": 5,
+        "e": 6,
         "p": 4,
-        "gf": 19,
-        "gc": 19,
-        "puntos": 17,
+        "gf": 20,
+        "gc": 20,
+        "puntos": 18,
         "posicion": 12,
-        "ppp": 1.31
+        "ppp": 1.29
       },
       {
         "equipo": "Le Mans FC",
-        "pj": 13,
+        "pj": 14,
         "g": 3,
         "e": 6,
-        "p": 4,
+        "p": 5,
         "gf": 17,
-        "gc": 22,
+        "gc": 24,
         "puntos": 15,
         "posicion": 13,
-        "ppp": 1.15
+        "ppp": 1.07
       },
       {
-        "equipo": "RC Strasbourg Alsace",
-        "pj": 13,
+        "equipo": "ES Troyes AC",
+        "pj": 14,
         "g": 4,
-        "e": 1,
+        "e": 2,
         "p": 8,
-        "gf": 21,
-        "gc": 26,
-        "puntos": 13,
+        "gf": 13,
+        "gc": 24,
+        "puntos": 14,
         "posicion": 14,
         "ppp": 1.0
       },
       {
-        "equipo": "AJ Auxerre",
-        "pj": 13,
-        "g": 3,
-        "e": 3,
-        "p": 7,
-        "gf": 15,
-        "gc": 28,
-        "puntos": 12,
+        "equipo": "RC Strasbourg Alsace",
+        "pj": 14,
+        "g": 4,
+        "e": 1,
+        "p": 9,
+        "gf": 21,
+        "gc": 27,
+        "puntos": 13,
         "posicion": 15,
-        "ppp": 0.92
+        "ppp": 0.93
       },
       {
-        "equipo": "ES Troyes AC",
-        "pj": 13,
+        "equipo": "AJ Auxerre",
+        "pj": 14,
         "g": 3,
-        "e": 2,
-        "p": 8,
-        "gf": 12,
-        "gc": 24,
-        "puntos": 11,
+        "e": 4,
+        "p": 7,
+        "gf": 16,
+        "gc": 29,
+        "puntos": 13,
         "posicion": 16,
-        "ppp": 0.85
+        "ppp": 0.93
       },
       {
         "equipo": "Angers SCO",
-        "pj": 13,
-        "g": 2,
+        "pj": 14,
+        "g": 3,
         "e": 2,
         "p": 9,
-        "gf": 12,
+        "gf": 13,
         "gc": 30,
-        "puntos": 8,
+        "puntos": 11,
         "posicion": 17,
-        "ppp": 0.62
+        "ppp": 0.79
       },
       {
         "equipo": "Le Havre AC",
-        "pj": 13,
-        "g": 1,
+        "pj": 14,
+        "g": 2,
         "e": 2,
         "p": 10,
-        "gf": 12,
+        "gf": 14,
         "gc": 28,
-        "puntos": 5,
+        "puntos": 8,
         "posicion": 18,
-        "ppp": 0.38
+        "ppp": 0.57
       }
     ],
     "GRE": [
@@ -1023,8 +1023,20 @@
         "ppp": 1.92
       },
       {
-        "equipo": "OFI",
+        "equipo": "Aris",
         "posicion": 5,
+        "pj": 14,
+        "g": 8,
+        "e": 1,
+        "p": 5,
+        "gf": 19,
+        "gc": 22,
+        "puntos": 25,
+        "ppp": 1.79
+      },
+      {
+        "equipo": "OFI",
+        "posicion": 6,
         "pj": 13,
         "g": 7,
         "e": 2,
@@ -1035,20 +1047,20 @@
         "ppp": 1.77
       },
       {
-        "equipo": "Aris",
-        "posicion": 6,
-        "pj": 13,
-        "g": 7,
-        "e": 1,
+        "equipo": "Kalamata",
+        "posicion": 7,
+        "pj": 14,
+        "g": 5,
+        "e": 4,
         "p": 5,
-        "gf": 17,
-        "gc": 21,
-        "puntos": 22,
-        "ppp": 1.69
+        "gf": 22,
+        "gc": 24,
+        "puntos": 19,
+        "ppp": 1.36
       },
       {
         "equipo": "Kifisia",
-        "posicion": 7,
+        "posicion": 8,
         "pj": 13,
         "g": 5,
         "e": 3,
@@ -1059,56 +1071,56 @@
         "ppp": 1.38
       },
       {
-        "equipo": "Kalamata",
-        "posicion": 8,
-        "pj": 13,
-        "g": 4,
-        "e": 4,
-        "p": 5,
-        "gf": 20,
-        "gc": 23,
-        "puntos": 16,
-        "ppp": 1.23
-      },
-      {
         "equipo": "Panaitolikos",
         "posicion": 9,
-        "pj": 13,
+        "pj": 14,
         "g": 5,
         "e": 0,
-        "p": 8,
-        "gf": 11,
-        "gc": 24,
+        "p": 9,
+        "gf": 12,
+        "gc": 26,
         "puntos": 15,
-        "ppp": 1.15
+        "ppp": 1.07
       },
       {
         "equipo": "Iraklis 1908",
         "posicion": 10,
-        "pj": 13,
+        "pj": 14,
         "g": 3,
         "e": 4,
-        "p": 6,
-        "gf": 16,
-        "gc": 22,
+        "p": 7,
+        "gf": 17,
+        "gc": 24,
         "puntos": 13,
-        "ppp": 1.0
+        "ppp": 0.93
       },
       {
         "equipo": "Asteras Tripolis",
         "posicion": 11,
-        "pj": 13,
+        "pj": 14,
+        "g": 1,
+        "e": 6,
+        "p": 7,
+        "gf": 11,
+        "gc": 24,
+        "puntos": 9,
+        "ppp": 0.64
+      },
+      {
+        "equipo": "Levadiakos",
+        "posicion": 12,
+        "pj": 14,
         "g": 1,
         "e": 5,
-        "p": 7,
-        "gf": 10,
-        "gc": 23,
+        "p": 8,
+        "gf": 7,
+        "gc": 19,
         "puntos": 8,
-        "ppp": 0.62
+        "ppp": 0.57
       },
       {
         "equipo": "Atromitos",
-        "posicion": 12,
+        "posicion": 13,
         "pj": 12,
         "g": 1,
         "e": 4,
@@ -1117,18 +1129,6 @@
         "gc": 19,
         "puntos": 7,
         "ppp": 0.58
-      },
-      {
-        "equipo": "Levadiakos",
-        "posicion": 13,
-        "pj": 13,
-        "g": 1,
-        "e": 4,
-        "p": 8,
-        "gf": 6,
-        "gc": 18,
-        "puntos": 7,
-        "ppp": 0.54
       },
       {
         "equipo": "Volos NFC",
@@ -1158,27 +1158,39 @@
       },
       {
         "equipo": "Manchester City FC",
-        "pj": 14,
+        "pj": 15,
         "g": 8,
-        "e": 3,
+        "e": 4,
         "p": 3,
-        "gf": 27,
-        "gc": 17,
-        "puntos": 27,
+        "gf": 30,
+        "gc": 20,
+        "puntos": 28,
         "posicion": 2,
-        "ppp": 1.93
+        "ppp": 1.87
       },
       {
         "equipo": "Liverpool FC",
-        "pj": 14,
+        "pj": 15,
         "g": 7,
-        "e": 4,
+        "e": 5,
         "p": 3,
         "gf": 21,
         "gc": 15,
-        "puntos": 25,
+        "puntos": 26,
         "posicion": 3,
-        "ppp": 1.79
+        "ppp": 1.73
+      },
+      {
+        "equipo": "Brentford FC",
+        "pj": 15,
+        "g": 6,
+        "e": 7,
+        "p": 2,
+        "gf": 28,
+        "gc": 13,
+        "puntos": 25,
+        "posicion": 4,
+        "ppp": 1.67
       },
       {
         "equipo": "Brighton & Hove Albion FC",
@@ -1189,44 +1201,32 @@
         "gf": 26,
         "gc": 10,
         "puntos": 24,
-        "posicion": 4,
+        "posicion": 5,
         "ppp": 1.71
       },
       {
         "equipo": "Leeds United FC",
-        "pj": 14,
+        "pj": 15,
         "g": 6,
-        "e": 5,
+        "e": 6,
         "p": 3,
         "gf": 19,
         "gc": 12,
-        "puntos": 23,
-        "posicion": 5,
-        "ppp": 1.64
-      },
-      {
-        "equipo": "Brentford FC",
-        "pj": 14,
-        "g": 5,
-        "e": 7,
-        "p": 2,
-        "gf": 26,
-        "gc": 13,
-        "puntos": 22,
+        "puntos": 24,
         "posicion": 6,
-        "ppp": 1.57
+        "ppp": 1.6
       },
       {
         "equipo": "Chelsea FC",
-        "pj": 14,
+        "pj": 15,
         "g": 7,
-        "e": 1,
+        "e": 2,
         "p": 6,
-        "gf": 27,
-        "gc": 24,
-        "puntos": 22,
+        "gf": 30,
+        "gc": 27,
+        "puntos": 23,
         "posicion": 7,
-        "ppp": 1.57
+        "ppp": 1.53
       },
       {
         "equipo": "AFC Bournemouth",
@@ -1241,6 +1241,18 @@
         "ppp": 1.57
       },
       {
+        "equipo": "Newcastle United FC",
+        "pj": 15,
+        "g": 6,
+        "e": 4,
+        "p": 5,
+        "gf": 21,
+        "gc": 20,
+        "puntos": 22,
+        "posicion": 9,
+        "ppp": 1.47
+      },
+      {
         "equipo": "Hull City AFC",
         "pj": 14,
         "g": 5,
@@ -1249,7 +1261,7 @@
         "gf": 19,
         "gc": 14,
         "puntos": 21,
-        "posicion": 9,
+        "posicion": 10,
         "ppp": 1.5
       },
       {
@@ -1261,7 +1273,7 @@
         "gf": 16,
         "gc": 13,
         "puntos": 20,
-        "posicion": 10,
+        "posicion": 11,
         "ppp": 1.43
       },
       {
@@ -1272,18 +1284,6 @@
         "p": 3,
         "gf": 21,
         "gc": 23,
-        "puntos": 19,
-        "posicion": 11,
-        "ppp": 1.36
-      },
-      {
-        "equipo": "Newcastle United FC",
-        "pj": 14,
-        "g": 5,
-        "e": 4,
-        "p": 5,
-        "gf": 18,
-        "gc": 20,
         "puntos": 19,
         "posicion": 12,
         "ppp": 1.36
@@ -1326,27 +1326,15 @@
       },
       {
         "equipo": "Fulham FC",
-        "pj": 14,
+        "pj": 15,
         "g": 2,
         "e": 7,
-        "p": 5,
+        "p": 6,
         "gf": 15,
-        "gc": 18,
+        "gc": 20,
         "puntos": 13,
         "posicion": 16,
-        "ppp": 0.93
-      },
-      {
-        "equipo": "Ipswich Town FC",
-        "pj": 14,
-        "g": 3,
-        "e": 3,
-        "p": 8,
-        "gf": 18,
-        "gc": 28,
-        "puntos": 12,
-        "posicion": 17,
-        "ppp": 0.86
+        "ppp": 0.87
       },
       {
         "equipo": "Sunderland AFC",
@@ -1357,8 +1345,20 @@
         "gf": 10,
         "gc": 21,
         "puntos": 12,
-        "posicion": 18,
+        "posicion": 17,
         "ppp": 0.86
+      },
+      {
+        "equipo": "Ipswich Town FC",
+        "pj": 15,
+        "g": 3,
+        "e": 3,
+        "p": 9,
+        "gf": 18,
+        "gc": 31,
+        "puntos": 12,
+        "posicion": 18,
+        "ppp": 0.8
       },
       {
         "equipo": "Manchester United FC",
@@ -1436,27 +1436,27 @@
       },
       {
         "equipo": "Como 1907",
-        "pj": 14,
-        "g": 9,
+        "pj": 15,
+        "g": 10,
         "e": 2,
         "p": 3,
-        "gf": 23,
-        "gc": 12,
-        "puntos": 29,
+        "gf": 25,
+        "gc": 13,
+        "puntos": 32,
         "posicion": 5,
-        "ppp": 2.07
+        "ppp": 2.13
       },
       {
         "equipo": "Frosinone Calcio",
-        "pj": 14,
-        "g": 7,
+        "pj": 15,
+        "g": 8,
         "e": 3,
         "p": 4,
-        "gf": 32,
-        "gc": 24,
-        "puntos": 24,
+        "gf": 35,
+        "gc": 26,
+        "puntos": 27,
         "posicion": 6,
-        "ppp": 1.71
+        "ppp": 1.8
       },
       {
         "equipo": "Juventus FC",
@@ -1472,15 +1472,15 @@
       },
       {
         "equipo": "Bologna FC 1909",
-        "pj": 14,
+        "pj": 15,
         "g": 6,
         "e": 4,
-        "p": 4,
-        "gf": 18,
-        "gc": 15,
+        "p": 5,
+        "gf": 19,
+        "gc": 17,
         "puntos": 22,
         "posicion": 8,
-        "ppp": 1.57
+        "ppp": 1.47
       },
       {
         "equipo": "SSC Napoli",
@@ -1520,15 +1520,15 @@
       },
       {
         "equipo": "Cagliari Calcio",
-        "pj": 14,
+        "pj": 15,
         "g": 5,
-        "e": 1,
+        "e": 2,
         "p": 8,
         "gf": 11,
         "gc": 21,
-        "puntos": 16,
+        "puntos": 17,
         "posicion": 12,
-        "ppp": 1.14
+        "ppp": 1.13
       },
       {
         "equipo": "Torino FC",
@@ -1556,15 +1556,15 @@
       },
       {
         "equipo": "US Lecce",
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 1,
-        "p": 9,
+        "p": 10,
         "gf": 14,
-        "gc": 27,
+        "gc": 28,
         "puntos": 13,
         "posicion": 15,
-        "ppp": 0.93
+        "ppp": 0.87
       },
       {
         "equipo": "ACF Fiorentina",
@@ -1579,40 +1579,40 @@
         "ppp": 0.86
       },
       {
-        "equipo": "Venezia FC",
-        "pj": 14,
+        "equipo": "US Sassuolo Calcio",
+        "pj": 15,
         "g": 3,
-        "e": 1,
+        "e": 3,
+        "p": 9,
+        "gf": 18,
+        "gc": 33,
+        "puntos": 12,
+        "posicion": 17,
+        "ppp": 0.8
+      },
+      {
+        "equipo": "Venezia FC",
+        "pj": 15,
+        "g": 3,
+        "e": 2,
         "p": 10,
         "gf": 10,
         "gc": 26,
-        "puntos": 10,
-        "posicion": 17,
-        "ppp": 0.71
-      },
-      {
-        "equipo": "US Sassuolo Calcio",
-        "pj": 14,
-        "g": 2,
-        "e": 3,
-        "p": 9,
-        "gf": 17,
-        "gc": 33,
-        "puntos": 9,
+        "puntos": 11,
         "posicion": 18,
-        "ppp": 0.64
+        "ppp": 0.73
       },
       {
         "equipo": "Udinese Calcio",
-        "pj": 14,
+        "pj": 15,
         "g": 2,
         "e": 3,
-        "p": 9,
-        "gf": 14,
-        "gc": 30,
+        "p": 10,
+        "gf": 16,
+        "gc": 33,
         "puntos": 9,
         "posicion": 19,
-        "ppp": 0.64
+        "ppp": 0.6
       },
       {
         "equipo": "Parma Calcio 1913",
@@ -1835,6 +1835,18 @@
         "ppp": 2.33
       },
       {
+        "equipo": "SC Heerenveen",
+        "pj": 16,
+        "g": 10,
+        "e": 3,
+        "p": 3,
+        "gf": 34,
+        "gc": 19,
+        "puntos": 33,
+        "posicion": 2,
+        "ppp": 2.06
+      },
+      {
         "equipo": "AFC Ajax",
         "pj": 15,
         "g": 9,
@@ -1843,7 +1855,7 @@
         "gf": 40,
         "gc": 16,
         "puntos": 32,
-        "posicion": 2,
+        "posicion": 3,
         "ppp": 2.13
       },
       {
@@ -1854,18 +1866,6 @@
         "p": 3,
         "gf": 35,
         "gc": 16,
-        "puntos": 30,
-        "posicion": 3,
-        "ppp": 2.0
-      },
-      {
-        "equipo": "SC Heerenveen",
-        "pj": 15,
-        "g": 9,
-        "e": 3,
-        "p": 3,
-        "gf": 31,
-        "gc": 19,
         "puntos": 30,
         "posicion": 4,
         "ppp": 2.0
@@ -1896,27 +1896,39 @@
       },
       {
         "equipo": "Fortuna Sittard",
-        "pj": 15,
+        "pj": 16,
         "g": 6,
         "e": 6,
-        "p": 3,
+        "p": 4,
         "gf": 22,
-        "gc": 22,
+        "gc": 23,
         "puntos": 24,
         "posicion": 7,
-        "ppp": 1.6
+        "ppp": 1.5
       },
       {
-        "equipo": "Go Ahead Eagles",
+        "equipo": "SBV Excelsior",
         "pj": 15,
-        "g": 5,
-        "e": 5,
-        "p": 5,
-        "gf": 27,
-        "gc": 34,
+        "g": 6,
+        "e": 2,
+        "p": 7,
+        "gf": 22,
+        "gc": 31,
         "puntos": 20,
         "posicion": 8,
         "ppp": 1.33
+      },
+      {
+        "equipo": "Go Ahead Eagles",
+        "pj": 16,
+        "g": 5,
+        "e": 5,
+        "p": 6,
+        "gf": 27,
+        "gc": 37,
+        "puntos": 20,
+        "posicion": 9,
+        "ppp": 1.25
       },
       {
         "equipo": "SC Cambuur-Leeuwarden",
@@ -1927,8 +1939,20 @@
         "gf": 31,
         "gc": 33,
         "puntos": 19,
-        "posicion": 9,
+        "posicion": 10,
         "ppp": 1.27
+      },
+      {
+        "equipo": "FC Utrecht",
+        "pj": 16,
+        "g": 5,
+        "e": 3,
+        "p": 8,
+        "gf": 28,
+        "gc": 44,
+        "puntos": 18,
+        "posicion": 11,
+        "ppp": 1.12
       },
       {
         "equipo": "FC Groningen",
@@ -1939,7 +1963,7 @@
         "gf": 32,
         "gc": 33,
         "puntos": 17,
-        "posicion": 10,
+        "posicion": 12,
         "ppp": 1.13
       },
       {
@@ -1951,44 +1975,20 @@
         "gf": 24,
         "gc": 26,
         "puntos": 17,
-        "posicion": 11,
+        "posicion": 13,
         "ppp": 1.13
       },
       {
         "equipo": "PEC Zwolle",
-        "pj": 15,
+        "pj": 16,
         "g": 4,
         "e": 5,
-        "p": 6,
-        "gf": 17,
-        "gc": 26,
-        "puntos": 17,
-        "posicion": 12,
-        "ppp": 1.13
-      },
-      {
-        "equipo": "SBV Excelsior",
-        "pj": 14,
-        "g": 5,
-        "e": 2,
         "p": 7,
-        "gf": 20,
-        "gc": 31,
+        "gf": 17,
+        "gc": 28,
         "puntos": 17,
-        "posicion": 13,
-        "ppp": 1.21
-      },
-      {
-        "equipo": "FC Utrecht",
-        "pj": 15,
-        "g": 4,
-        "e": 3,
-        "p": 8,
-        "gf": 27,
-        "gc": 44,
-        "puntos": 15,
         "posicion": 14,
-        "ppp": 1.0
+        "ppp": 1.06
       },
       {
         "equipo": "Sparta Rotterdam",
@@ -2453,8 +2453,20 @@
     ],
     "SUI": [
       {
-        "equipo": "Lugano",
+        "equipo": "Young Boys",
         "posicion": 1,
+        "pj": 17,
+        "g": 12,
+        "e": 4,
+        "p": 1,
+        "gf": 51,
+        "gc": 28,
+        "puntos": 40,
+        "ppp": 2.35
+      },
+      {
+        "equipo": "Lugano",
+        "posicion": 2,
         "pj": 16,
         "g": 12,
         "e": 3,
@@ -2463,18 +2475,6 @@
         "gc": 19,
         "puntos": 39,
         "ppp": 2.44
-      },
-      {
-        "equipo": "Young Boys",
-        "posicion": 2,
-        "pj": 16,
-        "g": 11,
-        "e": 4,
-        "p": 1,
-        "gf": 46,
-        "gc": 27,
-        "puntos": 37,
-        "ppp": 2.31
       },
       {
         "equipo": "Sion",
@@ -2491,26 +2491,26 @@
       {
         "equipo": "St.Gallen",
         "posicion": 4,
-        "pj": 16,
+        "pj": 17,
         "g": 8,
         "e": 2,
-        "p": 6,
-        "gf": 29,
-        "gc": 27,
+        "p": 7,
+        "gf": 30,
+        "gc": 29,
         "puntos": 26,
-        "ppp": 1.62
+        "ppp": 1.53
       },
       {
         "equipo": "Zürich",
         "posicion": 5,
-        "pj": 16,
+        "pj": 17,
         "g": 6,
-        "e": 6,
+        "e": 7,
         "p": 4,
-        "gf": 30,
-        "gc": 31,
-        "puntos": 24,
-        "ppp": 1.5
+        "gf": 32,
+        "gc": 33,
+        "puntos": 25,
+        "ppp": 1.47
       },
       {
         "equipo": "Servette",
@@ -2561,54 +2561,54 @@
         "ppp": 1.0
       },
       {
-        "equipo": "Grasshoppers",
+        "equipo": "Vaduz",
         "posicion": 10,
-        "pj": 16,
-        "g": 3,
-        "e": 5,
-        "p": 8,
-        "gf": 20,
+        "pj": 17,
+        "g": 4,
+        "e": 3,
+        "p": 10,
+        "gf": 30,
         "gc": 35,
-        "puntos": 14,
+        "puntos": 15,
         "ppp": 0.88
       },
       {
-        "equipo": "Vaduz",
+        "equipo": "Grasshoppers",
         "posicion": 11,
-        "pj": 16,
+        "pj": 17,
         "g": 3,
-        "e": 3,
-        "p": 10,
-        "gf": 28,
-        "gc": 34,
-        "puntos": 12,
-        "ppp": 0.75
+        "e": 6,
+        "p": 8,
+        "gf": 22,
+        "gc": 37,
+        "puntos": 15,
+        "ppp": 0.88
       },
       {
         "equipo": "Lausanne-Sport",
         "posicion": 12,
-        "pj": 16,
+        "pj": 17,
         "g": 1,
         "e": 7,
-        "p": 8,
-        "gf": 16,
-        "gc": 27,
+        "p": 9,
+        "gf": 17,
+        "gc": 32,
         "puntos": 10,
-        "ppp": 0.62
+        "ppp": 0.59
       }
     ],
     "TUR": [
       {
         "equipo": "Galatasaray",
         "posicion": 1,
-        "pj": 14,
-        "g": 11,
+        "pj": 15,
+        "g": 12,
         "e": 2,
         "p": 1,
-        "gf": 33,
+        "gf": 37,
         "gc": 19,
-        "puntos": 35,
-        "ppp": 2.5
+        "puntos": 38,
+        "ppp": 2.53
       },
       {
         "equipo": "Trabzonspor",
@@ -2647,8 +2647,20 @@
         "ppp": 2.07
       },
       {
-        "equipo": "Fenerbahçe",
+        "equipo": "Kasımpaşa",
         "posicion": 5,
+        "pj": 15,
+        "g": 7,
+        "e": 6,
+        "p": 2,
+        "gf": 23,
+        "gc": 16,
+        "puntos": 27,
+        "ppp": 1.8
+      },
+      {
+        "equipo": "Fenerbahçe",
+        "posicion": 6,
         "pj": 14,
         "g": 7,
         "e": 3,
@@ -2660,25 +2672,13 @@
       },
       {
         "equipo": "İstanbul Başakşehir",
-        "posicion": 6,
+        "posicion": 7,
         "pj": 14,
         "g": 7,
         "e": 3,
         "p": 4,
         "gf": 30,
         "gc": 22,
-        "puntos": 24,
-        "ppp": 1.71
-      },
-      {
-        "equipo": "Kasımpaşa",
-        "posicion": 7,
-        "pj": 14,
-        "g": 6,
-        "e": 6,
-        "p": 2,
-        "gf": 22,
-        "gc": 16,
         "puntos": 24,
         "ppp": 1.71
       },
@@ -2745,14 +2745,14 @@
       {
         "equipo": "Erzurumspor FK",
         "posicion": 13,
-        "pj": 14,
+        "pj": 15,
         "g": 4,
         "e": 3,
-        "p": 7,
+        "p": 8,
         "gf": 12,
-        "gc": 23,
+        "gc": 24,
         "puntos": 15,
-        "ppp": 1.07
+        "ppp": 1.0
       },
       {
         "equipo": "Konyaspor",
@@ -2769,26 +2769,26 @@
       {
         "equipo": "Alanyaspor",
         "posicion": 15,
-        "pj": 14,
+        "pj": 15,
         "g": 3,
         "e": 4,
-        "p": 7,
-        "gf": 12,
-        "gc": 23,
+        "p": 8,
+        "gf": 13,
+        "gc": 25,
         "puntos": 13,
-        "ppp": 0.93
+        "ppp": 0.87
       },
       {
         "equipo": "Samsunspor",
         "posicion": 16,
-        "pj": 14,
-        "g": 3,
+        "pj": 15,
+        "g": 4,
         "e": 1,
         "p": 10,
-        "gf": 17,
-        "gc": 35,
-        "puntos": 10,
-        "ppp": 0.71
+        "gf": 19,
+        "gc": 36,
+        "puntos": 13,
+        "ppp": 0.87
       },
       {
         "equipo": "Gaziantep FK",
@@ -2805,14 +2805,14 @@
       {
         "equipo": "Eyüpspor",
         "posicion": 18,
-        "pj": 14,
+        "pj": 15,
         "g": 1,
         "e": 1,
-        "p": 12,
+        "p": 13,
         "gf": 4,
-        "gc": 36,
+        "gc": 40,
         "puntos": 4,
-        "ppp": 0.29
+        "ppp": 0.27
       }
     ]
   },
@@ -2826,13 +2826,13 @@
     {
       "liga": "GER",
       "equipo": "Dortmund",
-      "elo": 1557.1,
+      "elo": 1564.0,
       "equipo_proveedor": "Borussia Dortmund"
     },
     {
       "liga": "GER",
       "equipo": "RB Leipzig",
-      "elo": 1525.3,
+      "elo": 1515.7,
       "equipo_proveedor": "RB Leipzig"
     },
     {
@@ -2868,7 +2868,7 @@
     {
       "liga": "ESP",
       "equipo": "Barcelona",
-      "elo": 1615.0,
+      "elo": 1621.1,
       "equipo_proveedor": "FC Barcelona"
     },
     {
@@ -2880,7 +2880,7 @@
     {
       "liga": "ESP",
       "equipo": "Betis",
-      "elo": 1550.2,
+      "elo": 1546.9,
       "equipo_proveedor": "Real Betis Balompié"
     },
     {
@@ -2892,7 +2892,7 @@
     {
       "liga": "FRA",
       "equipo": "PSG",
-      "elo": 1584.7,
+      "elo": 1591.6,
       "equipo_proveedor": "Paris Saint-Germain FC"
     },
     {
@@ -2928,7 +2928,7 @@
     {
       "liga": "ENG",
       "equipo": "Manchester City",
-      "elo": 1539.1,
+      "elo": 1536.3,
       "equipo_proveedor": "Manchester City FC"
     },
     {
@@ -2940,7 +2940,7 @@
     {
       "liga": "ENG",
       "equipo": "Liverpool",
-      "elo": 1532.8,
+      "elo": 1530.9,
       "equipo_proveedor": "Liverpool FC"
     },
     {
@@ -3047,240 +3047,6 @@
     }
   ],
   "partidos": [
-    {
-      "liga": "TUR",
-      "fecha": "2026-12-12T10:30:00+00:00",
-      "local": "Erzurumspor FK",
-      "visitante": "Kasımpaşa"
-    },
-    {
-      "liga": "TUR",
-      "fecha": "2026-12-12T13:00:00+00:00",
-      "local": "Alanyaspor",
-      "visitante": "Samsunspor"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2026-12-12T13:00:00Z",
-      "local": "Levante UD",
-      "visitante": "Deportivo Alavés"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2026-12-12T14:00:00Z",
-      "local": "Cagliari Calcio",
-      "visitante": "Venezia FC"
-    },
-    {
-      "liga": "GER",
-      "fecha": "2026-12-12T14:30:00+00:00",
-      "local": "Borussia Dortmund",
-      "visitante": "FC Augsburg"
-    },
-    {
-      "liga": "GER",
-      "fecha": "2026-12-12T14:30:00+00:00",
-      "local": "VfB Stuttgart",
-      "visitante": "1. FC Union Berlin"
-    },
-    {
-      "liga": "GER",
-      "fecha": "2026-12-12T14:30:00+00:00",
-      "local": "1. FC Köln",
-      "visitante": "RB Leipzig"
-    },
-    {
-      "liga": "GER",
-      "fecha": "2026-12-12T14:30:00+00:00",
-      "local": "SC Paderborn 07",
-      "visitante": "SV 07 Elversberg"
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-12T15:00:00+00:00",
-      "local": "Dundee United",
-      "visitante": "St. Mirren"
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-12T15:00:00+00:00",
-      "local": "Falkirk",
-      "visitante": "Aberdeen"
-    },
-    {
-      "liga": "SCO",
-      "fecha": "2026-12-12T15:00:00+00:00",
-      "local": "Kilmarnock",
-      "visitante": "Dundee"
-    },
-    {
-      "liga": "GRE",
-      "fecha": "2026-12-12T15:00:00+00:00",
-      "local": "Kalamata",
-      "visitante": "Panaitolikos"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-12T15:00:00Z",
-      "local": "Ipswich Town FC",
-      "visitante": "Newcastle United FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-12T15:00:00Z",
-      "local": "Liverpool FC",
-      "visitante": "Leeds United FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-12T15:00:00Z",
-      "local": "Fulham FC",
-      "visitante": "Brentford FC"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2026-12-12T15:15:00Z",
-      "local": "Villarreal CF",
-      "visitante": "Rayo Vallecano de Madrid"
-    },
-    {
-      "liga": "GRE",
-      "fecha": "2026-12-12T15:30:00+00:00",
-      "local": "Iraklis 1908",
-      "visitante": "Aris"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2026-12-12T15:30:00Z",
-      "local": "FC Utrecht",
-      "visitante": "Fortuna Sittard"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2026-12-12T15:30:00Z",
-      "local": "GD Estoril Praia",
-      "visitante": "CD Santa Clara"
-    },
-    {
-      "liga": "TUR",
-      "fecha": "2026-12-12T16:00:00+00:00",
-      "local": "Eyüpspor",
-      "visitante": "Galatasaray"
-    },
-    {
-      "liga": "FRA",
-      "fecha": "2026-12-12T16:15:00Z",
-      "local": "Paris Saint-Germain FC",
-      "visitante": "Paris FC"
-    },
-    {
-      "liga": "GRE",
-      "fecha": "2026-12-12T16:30:00+00:00",
-      "local": "Levadiakos",
-      "visitante": "Asteras Tripolis"
-    },
-    {
-      "liga": "SUI",
-      "fecha": "2026-12-12T17:00:00+00:00",
-      "local": "St.Gallen",
-      "visitante": "Vaduz"
-    },
-    {
-      "liga": "SUI",
-      "fecha": "2026-12-12T17:00:00+00:00",
-      "local": "Zürich",
-      "visitante": "Grasshoppers"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2026-12-12T17:00:00Z",
-      "local": "US Lecce",
-      "visitante": "US Sassuolo Calcio"
-    },
-    {
-      "liga": "GER",
-      "fecha": "2026-12-12T17:30:00+00:00",
-      "local": "Borussia Mönchengladbach",
-      "visitante": "Eintracht Frankfurt"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2026-12-12T17:30:00Z",
-      "local": "Málaga CF",
-      "visitante": "FC Barcelona"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-12T17:30:00Z",
-      "local": "Manchester City FC",
-      "visitante": "Chelsea FC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2026-12-12T17:45:00Z",
-      "local": "SC Heerenveen",
-      "visitante": "Go Ahead Eagles"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2026-12-12T18:00:00Z",
-      "local": "CS Marítimo",
-      "visitante": "Rio Ave FC"
-    },
-    {
-      "liga": "SUI",
-      "fecha": "2026-12-12T19:30:00+00:00",
-      "local": "Young Boys",
-      "visitante": "Lausanne-Sport"
-    },
-    {
-      "liga": "FRA",
-      "fecha": "2026-12-12T19:45:00Z",
-      "local": "OGC Nice",
-      "visitante": "Racing Club de Lens"
-    },
-    {
-      "liga": "FRA",
-      "fecha": "2026-12-12T19:45:00Z",
-      "local": "Angers SCO",
-      "visitante": "RC Strasbourg Alsace"
-    },
-    {
-      "liga": "FRA",
-      "fecha": "2026-12-12T19:45:00Z",
-      "local": "Stade Brestois 29",
-      "visitante": "ES Troyes AC"
-    },
-    {
-      "liga": "FRA",
-      "fecha": "2026-12-12T19:45:00Z",
-      "local": "Le Havre AC",
-      "visitante": "Le Mans FC"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2026-12-12T19:45:00Z",
-      "local": "Como 1907",
-      "visitante": "Bologna FC 1909"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2026-12-12T20:00:00Z",
-      "local": "Real Betis Balompié",
-      "visitante": "Real Racing Club de Santander"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2026-12-12T20:00:00Z",
-      "local": "PEC Zwolle",
-      "visitante": "SBV Excelsior"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2026-12-12T20:30:00Z",
-      "local": "Gil Vicente FC",
-      "visitante": "Sporting Clube de Portugal"
-    },
     {
       "liga": "TUR",
       "fecha": "2026-12-13T10:30:00+00:00",
@@ -3648,10 +3414,22 @@
       "visitante": "FC Internazionale Milano"
     },
     {
+      "liga": "TUR",
+      "fecha": "2026-12-19T10:30:00+00:00",
+      "local": "Konyaspor",
+      "visitante": "Eyüpspor"
+    },
+    {
       "liga": "ENG",
       "fecha": "2026-12-19T12:30:00Z",
       "local": "Brentford FC",
       "visitante": "Newcastle United FC"
+    },
+    {
+      "liga": "TUR",
+      "fecha": "2026-12-19T13:00:00+00:00",
+      "local": "İstanbul Başakşehir",
+      "visitante": "Erzurumspor FK"
     },
     {
       "liga": "ESP",
@@ -3690,6 +3468,36 @@
       "visitante": "Hamburger SV"
     },
     {
+      "liga": "SCO",
+      "fecha": "2026-12-19T15:00:00+00:00",
+      "local": "Dundee United",
+      "visitante": "Kilmarnock"
+    },
+    {
+      "liga": "SCO",
+      "fecha": "2026-12-19T15:00:00+00:00",
+      "local": "Hibernian",
+      "visitante": "St. Johnstone"
+    },
+    {
+      "liga": "SCO",
+      "fecha": "2026-12-19T15:00:00+00:00",
+      "local": "Motherwell",
+      "visitante": "Dundee"
+    },
+    {
+      "liga": "SCO",
+      "fecha": "2026-12-19T15:00:00+00:00",
+      "local": "St. Mirren",
+      "visitante": "Falkirk"
+    },
+    {
+      "liga": "GRE",
+      "fecha": "2026-12-19T15:00:00+00:00",
+      "local": "Volos NFC",
+      "visitante": "Levadiakos"
+    },
+    {
       "liga": "ENG",
       "fecha": "2026-12-19T15:00:00Z",
       "local": "Leeds United FC",
@@ -3720,6 +3528,24 @@
       "visitante": "AZ"
     },
     {
+      "liga": "TUR",
+      "fecha": "2026-12-19T16:00:00+00:00",
+      "local": "Galatasaray",
+      "visitante": "Alanyaspor"
+    },
+    {
+      "liga": "SUI",
+      "fecha": "2026-12-19T17:00:00+00:00",
+      "local": "Grasshoppers",
+      "visitante": "Luzern"
+    },
+    {
+      "liga": "SUI",
+      "fecha": "2026-12-19T17:00:00+00:00",
+      "local": "Lausanne-Sport",
+      "visitante": "St.Gallen"
+    },
+    {
       "liga": "ITA",
       "fecha": "2026-12-19T17:00:00Z",
       "local": "AC Milan",
@@ -3730,6 +3556,12 @@
       "fecha": "2026-12-19T17:30:00+00:00",
       "local": "RB Leipzig",
       "visitante": "Borussia Dortmund"
+    },
+    {
+      "liga": "GRE",
+      "fecha": "2026-12-19T17:30:00+00:00",
+      "local": "Asteras Tripolis",
+      "visitante": "PAOK"
     },
     {
       "liga": "ESP",
@@ -3750,10 +3582,22 @@
       "visitante": "Sparta Rotterdam"
     },
     {
+      "liga": "GRE",
+      "fecha": "2026-12-19T18:00:00+00:00",
+      "local": "Kifisia",
+      "visitante": "Atromitos"
+    },
+    {
       "liga": "POR",
       "fecha": "2026-12-19T18:00:00Z",
       "local": "FC Alverca",
       "visitante": "Gil Vicente FC"
+    },
+    {
+      "liga": "SUI",
+      "fecha": "2026-12-19T19:30:00+00:00",
+      "local": "Basel",
+      "visitante": "Zürich"
     },
     {
       "liga": "ITA",
@@ -4831,7 +4675,7 @@
     },
     {
       "liga": "GER",
-      "fecha": "2027-01-13T19:30:00+00:00",
+      "fecha": "2027-01-14T19:30:00+00:00",
       "local": "FC Schalke 04",
       "visitante": "SV Werder Bremen"
     },
@@ -12009,15 +11853,15 @@
           "victorias_pct": 28.57
         },
         "local": {
-          "pj": 5,
-          "g": 2,
+          "pj": 6,
+          "g": 3,
           "e": 1,
           "p": 2,
-          "gf": 9,
-          "gc": 7,
-          "puntos": 7,
-          "ppp": 1.4,
-          "victorias_pct": 40.0
+          "gf": 11,
+          "gc": 8,
+          "puntos": 10,
+          "ppp": 1.67,
+          "victorias_pct": 50.0
         }
       },
       "RB Leipzig": {
@@ -12033,15 +11877,15 @@
           "victorias_pct": 83.33
         },
         "visitante": {
-          "pj": 6,
+          "pj": 7,
           "g": 2,
           "e": 1,
-          "p": 3,
-          "gf": 11,
-          "gc": 14,
+          "p": 4,
+          "gf": 12,
+          "gc": 18,
           "puntos": 7,
-          "ppp": 1.17,
-          "victorias_pct": 33.33
+          "ppp": 1.0,
+          "victorias_pct": 28.57
         }
       },
       "Borussia Mönchengladbach": {
@@ -12057,14 +11901,14 @@
           "victorias_pct": 14.29
         },
         "local": {
-          "pj": 5,
+          "pj": 6,
           "g": 0,
-          "e": 1,
+          "e": 2,
           "p": 4,
-          "gf": 7,
-          "gc": 11,
-          "puntos": 1,
-          "ppp": 0.2,
+          "gf": 9,
+          "gc": 13,
+          "puntos": 2,
+          "ppp": 0.33,
           "victorias_pct": 0.0
         }
       },
@@ -12105,15 +11949,15 @@
           "victorias_pct": 0.0
         },
         "local": {
-          "pj": 6,
+          "pj": 7,
           "g": 3,
           "e": 1,
-          "p": 2,
-          "gf": 14,
-          "gc": 7,
+          "p": 3,
+          "gf": 15,
+          "gc": 11,
           "puntos": 10,
-          "ppp": 1.67,
-          "victorias_pct": 50.0
+          "ppp": 1.43,
+          "victorias_pct": 42.86
         }
       },
       "1. FC Union Berlin": {
@@ -12129,28 +11973,28 @@
           "victorias_pct": 14.29
         },
         "visitante": {
-          "pj": 5,
+          "pj": 6,
           "g": 0,
           "e": 1,
-          "p": 4,
-          "gf": 2,
-          "gc": 16,
+          "p": 5,
+          "gf": 3,
+          "gc": 18,
           "puntos": 1,
-          "ppp": 0.2,
+          "ppp": 0.17,
           "victorias_pct": 0.0
         }
       },
       "Eintracht Frankfurt": {
         "visitante": {
-          "pj": 6,
+          "pj": 7,
           "g": 1,
-          "e": 3,
+          "e": 4,
           "p": 2,
-          "gf": 10,
-          "gc": 15,
-          "puntos": 6,
+          "gf": 12,
+          "gc": 17,
+          "puntos": 7,
           "ppp": 1.0,
-          "victorias_pct": 16.67
+          "victorias_pct": 14.29
         },
         "local": {
           "pj": 6,
@@ -12166,15 +12010,15 @@
       },
       "1. FC Köln": {
         "local": {
-          "pj": 6,
-          "g": 3,
+          "pj": 7,
+          "g": 4,
           "e": 2,
           "p": 1,
-          "gf": 12,
-          "gc": 6,
-          "puntos": 11,
-          "ppp": 1.83,
-          "victorias_pct": 50.0
+          "gf": 16,
+          "gc": 7,
+          "puntos": 14,
+          "ppp": 2.0,
+          "victorias_pct": 57.14
         },
         "visitante": {
           "pj": 6,
@@ -12225,15 +12069,15 @@
           "victorias_pct": 66.67
         },
         "visitante": {
-          "pj": 6,
-          "g": 1,
+          "pj": 7,
+          "g": 2,
           "e": 1,
           "p": 4,
-          "gf": 5,
-          "gc": 15,
-          "puntos": 4,
-          "ppp": 0.67,
-          "victorias_pct": 16.67
+          "gf": 9,
+          "gc": 16,
+          "puntos": 7,
+          "ppp": 1.0,
+          "victorias_pct": 28.57
         }
       },
       "Bayer 04 Leverkusen": {
@@ -12262,15 +12106,15 @@
       },
       "Borussia Dortmund": {
         "local": {
-          "pj": 6,
-          "g": 4,
+          "pj": 7,
+          "g": 5,
           "e": 1,
           "p": 1,
-          "gf": 11,
-          "gc": 5,
-          "puntos": 13,
-          "ppp": 2.17,
-          "victorias_pct": 66.67
+          "gf": 15,
+          "gc": 7,
+          "puntos": 16,
+          "ppp": 2.29,
+          "victorias_pct": 71.43
         },
         "visitante": {
           "pj": 6,
@@ -12369,15 +12213,15 @@
           "victorias_pct": 42.86
         },
         "visitante": {
-          "pj": 5,
+          "pj": 6,
           "g": 2,
           "e": 0,
-          "p": 3,
-          "gf": 15,
-          "gc": 13,
+          "p": 4,
+          "gf": 17,
+          "gc": 17,
           "puntos": 6,
-          "ppp": 1.2,
-          "victorias_pct": 40.0
+          "ppp": 1.0,
+          "victorias_pct": 33.33
         }
       },
       "FC Schalke 04": {
@@ -12999,15 +12843,15 @@
           "victorias_pct": 50.0
         },
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 1,
-          "e": 3,
+          "e": 4,
           "p": 3,
-          "gf": 6,
-          "gc": 12,
-          "puntos": 6,
-          "ppp": 0.86,
-          "victorias_pct": 14.29
+          "gf": 9,
+          "gc": 15,
+          "puntos": 7,
+          "ppp": 0.88,
+          "victorias_pct": 12.5
         }
       },
       "Getafe CF": {
@@ -13060,15 +12904,15 @@
       },
       "Rayo Vallecano de Madrid": {
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 1,
           "e": 2,
-          "p": 4,
+          "p": 5,
           "gf": 7,
-          "gc": 14,
+          "gc": 16,
           "puntos": 5,
-          "ppp": 0.71,
-          "victorias_pct": 14.29
+          "ppp": 0.62,
+          "victorias_pct": 12.5
         },
         "local": {
           "pj": 8,
@@ -13095,15 +12939,15 @@
           "victorias_pct": 50.0
         },
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 2,
-          "e": 0,
+          "e": 1,
           "p": 5,
-          "gf": 9,
-          "gc": 20,
-          "puntos": 6,
-          "ppp": 0.86,
-          "victorias_pct": 28.57
+          "gf": 10,
+          "gc": 21,
+          "puntos": 7,
+          "ppp": 0.88,
+          "victorias_pct": 25.0
         }
       },
       "Villarreal CF": {
@@ -13119,15 +12963,15 @@
           "victorias_pct": 37.5
         },
         "local": {
-          "pj": 7,
-          "g": 3,
+          "pj": 8,
+          "g": 4,
           "e": 1,
           "p": 3,
-          "gf": 11,
+          "gf": 13,
           "gc": 8,
-          "puntos": 10,
-          "ppp": 1.43,
-          "victorias_pct": 42.86
+          "puntos": 13,
+          "ppp": 1.62,
+          "victorias_pct": 50.0
         }
       },
       "RCD Espanyol de Barcelona": {
@@ -13167,15 +13011,15 @@
           "victorias_pct": 0.0
         },
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 2,
-          "e": 2,
+          "e": 3,
           "p": 3,
-          "gf": 15,
-          "gc": 16,
-          "puntos": 8,
-          "ppp": 1.14,
-          "victorias_pct": 28.57
+          "gf": 18,
+          "gc": 19,
+          "puntos": 9,
+          "ppp": 1.12,
+          "victorias_pct": 25.0
         }
       },
       "RC Deportivo La Coruña": {
@@ -13263,28 +13107,28 @@
           "victorias_pct": 0.0
         },
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 0,
           "e": 3,
-          "p": 4,
+          "p": 5,
           "gf": 9,
-          "gc": 16,
+          "gc": 22,
           "puntos": 3,
-          "ppp": 0.43,
+          "ppp": 0.38,
           "victorias_pct": 0.0
         }
       },
       "Real Betis Balompié": {
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 5,
-          "e": 0,
+          "e": 1,
           "p": 2,
-          "gf": 12,
-          "gc": 9,
-          "puntos": 15,
-          "ppp": 2.14,
-          "victorias_pct": 71.43
+          "gf": 13,
+          "gc": 10,
+          "puntos": 16,
+          "ppp": 2.0,
+          "victorias_pct": 62.5
         },
         "visitante": {
           "pj": 8,
@@ -13420,13 +13264,13 @@
       },
       "FC Barcelona": {
         "visitante": {
-          "pj": 7,
-          "g": 7,
+          "pj": 8,
+          "g": 8,
           "e": 0,
           "p": 0,
-          "gf": 29,
+          "gf": 35,
           "gc": 7,
-          "puntos": 21,
+          "puntos": 24,
           "ppp": 3.0,
           "victorias_pct": 100.0
         },
@@ -13494,15 +13338,15 @@
       },
       "RC Strasbourg Alsace": {
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 2,
           "e": 0,
-          "p": 5,
+          "p": 6,
           "gf": 12,
-          "gc": 17,
+          "gc": 18,
           "puntos": 6,
-          "ppp": 0.86,
-          "victorias_pct": 28.57
+          "ppp": 0.75,
+          "victorias_pct": 25.0
         },
         "local": {
           "pj": 6,
@@ -13529,15 +13373,15 @@
           "victorias_pct": 42.86
         },
         "visitante": {
-          "pj": 6,
-          "g": 2,
+          "pj": 7,
+          "g": 3,
           "e": 1,
           "p": 3,
-          "gf": 12,
-          "gc": 10,
-          "puntos": 7,
-          "ppp": 1.17,
-          "victorias_pct": 33.33
+          "gf": 14,
+          "gc": 11,
+          "puntos": 10,
+          "ppp": 1.43,
+          "victorias_pct": 42.86
         }
       },
       "AJ Auxerre": {
@@ -13553,15 +13397,15 @@
           "victorias_pct": 14.29
         },
         "local": {
-          "pj": 6,
+          "pj": 7,
           "g": 2,
-          "e": 1,
+          "e": 2,
           "p": 3,
-          "gf": 5,
-          "gc": 8,
-          "puntos": 7,
-          "ppp": 1.17,
-          "victorias_pct": 33.33
+          "gf": 6,
+          "gc": 9,
+          "puntos": 8,
+          "ppp": 1.14,
+          "victorias_pct": 28.57
         }
       },
       "Le Mans FC": {
@@ -13577,15 +13421,15 @@
           "victorias_pct": 33.33
         },
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 1,
           "e": 3,
-          "p": 3,
+          "p": 4,
           "gf": 8,
-          "gc": 12,
+          "gc": 14,
           "puntos": 6,
-          "ppp": 0.86,
-          "victorias_pct": 14.29
+          "ppp": 0.75,
+          "victorias_pct": 12.5
         }
       },
       "Stade Brestois 29": {
@@ -13601,15 +13445,15 @@
           "victorias_pct": 42.86
         },
         "local": {
-          "pj": 6,
+          "pj": 7,
           "g": 3,
           "e": 1,
-          "p": 2,
+          "p": 3,
           "gf": 11,
-          "gc": 6,
+          "gc": 7,
           "puntos": 10,
-          "ppp": 1.67,
-          "victorias_pct": 50.0
+          "ppp": 1.43,
+          "victorias_pct": 42.86
         }
       },
       "ES Troyes AC": {
@@ -13625,28 +13469,28 @@
           "victorias_pct": 28.57
         },
         "visitante": {
-          "pj": 6,
-          "g": 1,
+          "pj": 7,
+          "g": 2,
           "e": 1,
           "p": 4,
-          "gf": 3,
+          "gf": 4,
           "gc": 10,
-          "puntos": 4,
-          "ppp": 0.67,
-          "victorias_pct": 16.67
+          "puntos": 7,
+          "ppp": 1.0,
+          "victorias_pct": 28.57
         }
       },
       "Paris FC": {
         "visitante": {
-          "pj": 6,
+          "pj": 7,
           "g": 2,
           "e": 1,
-          "p": 3,
+          "p": 4,
           "gf": 5,
-          "gc": 6,
+          "gc": 8,
           "puntos": 7,
-          "ppp": 1.17,
-          "victorias_pct": 33.33
+          "ppp": 1.0,
+          "victorias_pct": 28.57
         },
         "local": {
           "pj": 7,
@@ -13662,15 +13506,15 @@
       },
       "OGC Nice": {
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 4,
           "e": 2,
-          "p": 1,
-          "gf": 16,
-          "gc": 9,
+          "p": 2,
+          "gf": 17,
+          "gc": 11,
           "puntos": 14,
-          "ppp": 2.0,
-          "victorias_pct": 57.14
+          "ppp": 1.75,
+          "victorias_pct": 50.0
         },
         "visitante": {
           "pj": 6,
@@ -13721,15 +13565,15 @@
           "victorias_pct": 42.86
         },
         "visitante": {
-          "pj": 6,
+          "pj": 7,
           "g": 1,
-          "e": 4,
+          "e": 5,
           "p": 1,
-          "gf": 10,
-          "gc": 9,
-          "puntos": 7,
-          "ppp": 1.17,
-          "victorias_pct": 16.67
+          "gf": 11,
+          "gc": 10,
+          "puntos": 8,
+          "ppp": 1.14,
+          "victorias_pct": 14.29
         }
       },
       "Olympique Lyonnais": {
@@ -13758,15 +13602,15 @@
       },
       "Angers SCO": {
         "local": {
-          "pj": 7,
-          "g": 1,
+          "pj": 8,
+          "g": 2,
           "e": 1,
           "p": 5,
-          "gf": 7,
+          "gf": 8,
           "gc": 16,
-          "puntos": 4,
-          "ppp": 0.57,
-          "victorias_pct": 14.29
+          "puntos": 7,
+          "ppp": 0.88,
+          "victorias_pct": 25.0
         },
         "visitante": {
           "pj": 6,
@@ -13806,15 +13650,15 @@
       },
       "Le Havre AC": {
         "local": {
-          "pj": 7,
-          "g": 0,
+          "pj": 8,
+          "g": 1,
           "e": 1,
           "p": 6,
-          "gf": 4,
+          "gf": 6,
           "gc": 16,
-          "puntos": 1,
-          "ppp": 0.14,
-          "victorias_pct": 0.0
+          "puntos": 4,
+          "ppp": 0.5,
+          "victorias_pct": 12.5
         },
         "visitante": {
           "pj": 6,
@@ -13889,15 +13733,15 @@
           "victorias_pct": 75.0
         },
         "local": {
-          "pj": 5,
-          "g": 4,
+          "pj": 6,
+          "g": 5,
           "e": 0,
           "p": 1,
-          "gf": 9,
+          "gf": 11,
           "gc": 3,
-          "puntos": 12,
-          "ppp": 2.4,
-          "victorias_pct": 80.0
+          "puntos": 15,
+          "ppp": 2.5,
+          "victorias_pct": 83.33
         }
       }
     },
@@ -14338,15 +14182,15 @@
       },
       "Ipswich Town FC": {
         "local": {
-          "pj": 6,
+          "pj": 7,
           "g": 2,
           "e": 2,
-          "p": 2,
+          "p": 3,
           "gf": 8,
-          "gc": 9,
+          "gc": 12,
           "puntos": 8,
-          "ppp": 1.33,
-          "victorias_pct": 33.33
+          "ppp": 1.14,
+          "victorias_pct": 28.57
         },
         "visitante": {
           "pj": 8,
@@ -14410,15 +14254,15 @@
       },
       "Leeds United FC": {
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 2,
-          "e": 2,
+          "e": 3,
           "p": 3,
           "gf": 7,
           "gc": 8,
-          "puntos": 8,
-          "ppp": 1.14,
-          "victorias_pct": 28.57
+          "puntos": 9,
+          "ppp": 1.12,
+          "victorias_pct": 25.0
         },
         "local": {
           "pj": 7,
@@ -14493,15 +14337,15 @@
           "victorias_pct": 50.0
         },
         "visitante": {
-          "pj": 6,
-          "g": 1,
+          "pj": 7,
+          "g": 2,
           "e": 4,
           "p": 1,
-          "gf": 10,
+          "gf": 12,
           "gc": 8,
-          "puntos": 7,
-          "ppp": 1.17,
-          "victorias_pct": 16.67
+          "puntos": 10,
+          "ppp": 1.43,
+          "victorias_pct": 28.57
         }
       },
       "Tottenham Hotspur FC": {
@@ -14530,15 +14374,15 @@
       },
       "Manchester City FC": {
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 5,
-          "e": 1,
+          "e": 2,
           "p": 1,
-          "gf": 14,
-          "gc": 8,
-          "puntos": 16,
-          "ppp": 2.29,
-          "victorias_pct": 71.43
+          "gf": 17,
+          "gc": 11,
+          "puntos": 17,
+          "ppp": 2.12,
+          "victorias_pct": 62.5
         },
         "visitante": {
           "pj": 7,
@@ -14637,15 +14481,15 @@
           "victorias_pct": 25.0
         },
         "visitante": {
-          "pj": 6,
-          "g": 3,
+          "pj": 7,
+          "g": 4,
           "e": 1,
           "p": 2,
-          "gf": 8,
+          "gf": 11,
           "gc": 9,
-          "puntos": 10,
-          "ppp": 1.67,
-          "victorias_pct": 50.0
+          "puntos": 13,
+          "ppp": 1.86,
+          "victorias_pct": 57.14
         }
       },
       "Liverpool FC": {
@@ -14661,28 +14505,28 @@
           "victorias_pct": 57.14
         },
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 3,
-          "e": 2,
+          "e": 3,
           "p": 2,
           "gf": 10,
           "gc": 7,
-          "puntos": 11,
-          "ppp": 1.57,
-          "victorias_pct": 42.86
+          "puntos": 12,
+          "ppp": 1.5,
+          "victorias_pct": 37.5
         }
       },
       "Fulham FC": {
         "local": {
-          "pj": 6,
+          "pj": 7,
           "g": 1,
           "e": 2,
-          "p": 3,
+          "p": 4,
           "gf": 8,
-          "gc": 10,
+          "gc": 12,
           "puntos": 5,
-          "ppp": 0.83,
-          "victorias_pct": 16.67
+          "ppp": 0.71,
+          "victorias_pct": 14.29
         },
         "visitante": {
           "pj": 8,
@@ -14698,15 +14542,15 @@
       },
       "Chelsea FC": {
         "visitante": {
-          "pj": 6,
+          "pj": 7,
           "g": 2,
-          "e": 0,
+          "e": 1,
           "p": 4,
-          "gf": 8,
-          "gc": 11,
-          "puntos": 6,
+          "gf": 11,
+          "gc": 14,
+          "puntos": 7,
           "ppp": 1.0,
-          "victorias_pct": 33.33
+          "victorias_pct": 28.57
         },
         "local": {
           "pj": 8,
@@ -14724,15 +14568,15 @@
     "ITA": {
       "Udinese Calcio": {
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 1,
           "e": 1,
-          "p": 5,
-          "gf": 5,
-          "gc": 14,
+          "p": 6,
+          "gf": 7,
+          "gc": 17,
           "puntos": 4,
-          "ppp": 0.57,
-          "victorias_pct": 14.29
+          "ppp": 0.5,
+          "victorias_pct": 12.5
         },
         "visitante": {
           "pj": 7,
@@ -14759,15 +14603,15 @@
           "victorias_pct": 50.0
         },
         "local": {
-          "pj": 6,
-          "g": 5,
+          "pj": 7,
+          "g": 6,
           "e": 1,
           "p": 0,
-          "gf": 10,
-          "gc": 1,
-          "puntos": 16,
-          "ppp": 2.67,
-          "victorias_pct": 83.33
+          "gf": 12,
+          "gc": 2,
+          "puntos": 19,
+          "ppp": 2.71,
+          "victorias_pct": 85.71
         }
       },
       "FC Internazionale Milano": {
@@ -14903,15 +14747,15 @@
           "victorias_pct": 37.5
         },
         "local": {
-          "pj": 6,
+          "pj": 7,
           "g": 2,
-          "e": 1,
+          "e": 2,
           "p": 3,
           "gf": 3,
           "gc": 5,
-          "puntos": 7,
-          "ppp": 1.17,
-          "victorias_pct": 33.33
+          "puntos": 8,
+          "ppp": 1.14,
+          "victorias_pct": 28.57
         }
       },
       "Frosinone Calcio": {
@@ -14927,15 +14771,15 @@
           "victorias_pct": 75.0
         },
         "visitante": {
-          "pj": 6,
-          "g": 1,
+          "pj": 7,
+          "g": 2,
           "e": 2,
           "p": 3,
-          "gf": 9,
-          "gc": 14,
-          "puntos": 5,
-          "ppp": 0.83,
-          "victorias_pct": 16.67
+          "gf": 12,
+          "gc": 16,
+          "puntos": 8,
+          "ppp": 1.14,
+          "victorias_pct": 28.57
         }
       },
       "Juventus FC": {
@@ -14975,14 +14819,14 @@
           "victorias_pct": 37.5
         },
         "visitante": {
-          "pj": 6,
+          "pj": 7,
           "g": 0,
-          "e": 0,
+          "e": 1,
           "p": 6,
           "gf": 3,
           "gc": 14,
-          "puntos": 0,
-          "ppp": 0.0,
+          "puntos": 1,
+          "ppp": 0.14,
           "victorias_pct": 0.0
         }
       },
@@ -14999,15 +14843,15 @@
           "victorias_pct": 37.5
         },
         "local": {
-          "pj": 6,
+          "pj": 7,
           "g": 1,
           "e": 0,
-          "p": 5,
+          "p": 6,
           "gf": 6,
-          "gc": 14,
+          "gc": 15,
           "puntos": 3,
-          "ppp": 0.5,
-          "victorias_pct": 16.67
+          "ppp": 0.43,
+          "victorias_pct": 14.29
         }
       },
       "Atalanta BC": {
@@ -15036,15 +14880,15 @@
       },
       "US Sassuolo Calcio": {
         "visitante": {
-          "pj": 7,
-          "g": 0,
+          "pj": 8,
+          "g": 1,
           "e": 1,
           "p": 6,
-          "gf": 7,
+          "gf": 8,
           "gc": 17,
-          "puntos": 1,
-          "ppp": 0.14,
-          "victorias_pct": 0.0
+          "puntos": 4,
+          "ppp": 0.5,
+          "victorias_pct": 12.5
         },
         "local": {
           "pj": 7,
@@ -15119,15 +14963,15 @@
           "victorias_pct": 28.57
         },
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 4,
           "e": 1,
-          "p": 2,
-          "gf": 10,
-          "gc": 6,
+          "p": 3,
+          "gf": 11,
+          "gc": 8,
           "puntos": 13,
-          "ppp": 1.86,
-          "victorias_pct": 57.14
+          "ppp": 1.62,
+          "victorias_pct": 50.0
         }
       },
       "SS Lazio": {
@@ -15616,15 +15460,15 @@
       },
       "SBV Excelsior": {
         "visitante": {
-          "pj": 7,
-          "g": 3,
+          "pj": 8,
+          "g": 4,
           "e": 2,
           "p": 2,
-          "gf": 14,
+          "gf": 16,
           "gc": 11,
-          "puntos": 11,
-          "ppp": 1.57,
-          "victorias_pct": 42.86
+          "puntos": 14,
+          "ppp": 1.75,
+          "victorias_pct": 50.0
         },
         "local": {
           "pj": 7,
@@ -15699,15 +15543,15 @@
           "victorias_pct": 57.14
         },
         "visitante": {
-          "pj": 8,
+          "pj": 9,
           "g": 1,
           "e": 3,
-          "p": 4,
+          "p": 5,
           "gf": 10,
-          "gc": 23,
+          "gc": 26,
           "puntos": 6,
-          "ppp": 0.75,
-          "victorias_pct": 12.5
+          "ppp": 0.67,
+          "victorias_pct": 11.11
         }
       },
       "Willem II Tilburg": {
@@ -15760,15 +15604,15 @@
       },
       "Fortuna Sittard": {
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 4,
           "e": 3,
-          "p": 0,
+          "p": 1,
           "gf": 13,
-          "gc": 9,
+          "gc": 10,
           "puntos": 15,
-          "ppp": 2.14,
-          "victorias_pct": 57.14
+          "ppp": 1.88,
+          "victorias_pct": 50.0
         },
         "local": {
           "pj": 8,
@@ -15915,28 +15759,28 @@
           "victorias_pct": 37.5
         },
         "local": {
-          "pj": 7,
-          "g": 1,
+          "pj": 8,
+          "g": 2,
           "e": 2,
           "p": 4,
-          "gf": 13,
+          "gf": 14,
           "gc": 21,
-          "puntos": 5,
-          "ppp": 0.71,
-          "victorias_pct": 14.29
+          "puntos": 8,
+          "ppp": 1.0,
+          "victorias_pct": 25.0
         }
       },
       "PEC Zwolle": {
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 2,
           "e": 1,
-          "p": 4,
+          "p": 5,
           "gf": 7,
-          "gc": 15,
+          "gc": 17,
           "puntos": 7,
-          "ppp": 1.0,
-          "victorias_pct": 28.57
+          "ppp": 0.88,
+          "victorias_pct": 25.0
         },
         "visitante": {
           "pj": 8,
@@ -15976,15 +15820,15 @@
       },
       "SC Heerenveen": {
         "local": {
-          "pj": 8,
-          "g": 5,
+          "pj": 9,
+          "g": 6,
           "e": 1,
           "p": 2,
-          "gf": 15,
+          "gf": 18,
           "gc": 9,
-          "puntos": 16,
-          "ppp": 2.0,
-          "victorias_pct": 62.5
+          "puntos": 19,
+          "ppp": 2.11,
+          "victorias_pct": 66.67
         },
         "visitante": {
           "pj": 7,
@@ -17570,111 +17414,6 @@
   },
   "candidatos": [
     {
-      "liga": "GER",
-      "fecha": "2026-12-12T14:30:00+00:00",
-      "local": "Borussia Dortmund",
-      "visitante": "FC Augsburg",
-      "favorito": "Dortmund",
-      "equipo_proveedor": "Borussia Dortmund",
-      "ppp": 2.25,
-      "ppp_rival": 1.5,
-      "bonus_local": 0.2,
-      "valoracion": 0.95,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
-      "liga": "TUR",
-      "fecha": "2026-12-12T16:00:00+00:00",
-      "local": "Eyüpspor",
-      "visitante": "Galatasaray",
-      "favorito": "Galatasaray",
-      "equipo_proveedor": "Galatasaray",
-      "ppp": 2.5,
-      "ppp_rival": 0.29,
-      "bonus_local": 0.0,
-      "valoracion": 2.21,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
-      "liga": "FRA",
-      "fecha": "2026-12-12T16:15:00Z",
-      "local": "Paris Saint-Germain FC",
-      "visitante": "Paris FC",
-      "favorito": "PSG",
-      "equipo_proveedor": "Paris Saint-Germain FC",
-      "ppp": 2.46,
-      "ppp_rival": 1.85,
-      "bonus_local": 0.2,
-      "valoracion": 0.81,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2026-12-12T17:30:00Z",
-      "local": "Málaga CF",
-      "visitante": "FC Barcelona",
-      "favorito": "Barcelona",
-      "equipo_proveedor": "FC Barcelona",
-      "ppp": 2.81,
-      "ppp_rival": 0.33,
-      "bonus_local": 0.0,
-      "valoracion": 2.48,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
-      "liga": "SUI",
-      "fecha": "2026-12-12T19:30:00+00:00",
-      "local": "Young Boys",
-      "visitante": "Lausanne-Sport",
-      "favorito": "Young Boys",
-      "equipo_proveedor": "Young Boys",
-      "ppp": 2.31,
-      "ppp_rival": 0.62,
-      "bonus_local": 0.2,
-      "valoracion": 1.89,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2026-12-12T20:00:00Z",
-      "local": "Real Betis Balompié",
-      "visitante": "Real Racing Club de Santander",
-      "favorito": "Betis",
-      "equipo_proveedor": "Real Betis Balompié",
-      "ppp": 2.0,
-      "ppp_rival": 1.33,
-      "bonus_local": 0.2,
-      "valoracion": 0.87,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2026-12-12T20:30:00Z",
-      "local": "Gil Vicente FC",
-      "visitante": "Sporting Clube de Portugal",
-      "favorito": "Sporting CP",
-      "equipo_proveedor": "Sporting Clube de Portugal",
-      "ppp": 2.08,
-      "ppp_rival": 1.62,
-      "bonus_local": 0.0,
-      "valoracion": 0.46,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
       "liga": "NED",
       "fecha": "2026-12-13T11:15:00Z",
       "local": "PSV",
@@ -17775,9 +17514,9 @@
       "ppp_rival": 1.08,
       "bonus_local": 0.0,
       "valoracion": 1.09,
-      "estado": "Pendiente de cuota actualizada",
-      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80",
-      "cuota": null
+      "cuota": null,
+      "estado": "Pendiente de cuota verificada",
+      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
     },
     {
       "liga": "GRE",
@@ -17892,9 +17631,76 @@
       "favorito": "Inter",
       "equipo_proveedor": "FC Internazionale Milano",
       "ppp": 2.36,
-      "ppp_rival": 0.93,
+      "ppp_rival": 0.87,
       "bonus_local": 0.0,
-      "valoracion": 1.43,
+      "valoracion": 1.49,
+      "cuota": null,
+      "estado": "Pendiente de cuota verificada",
+      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+    },
+    {
+      "liga": "GER",
+      "fecha": "2026-12-19T14:30:00+00:00",
+      "local": "Bayer 04 Leverkusen",
+      "visitante": "Eintracht Frankfurt",
+      "favorito": "Bayer Leverkusen",
+      "equipo_proveedor": "Bayer 04 Leverkusen",
+      "ppp": 2.08,
+      "ppp_rival": 1.54,
+      "bonus_local": 0.2,
+      "valoracion": 0.74,
+      "cuota": 1.48,
+      "estado": "Cuota MoviOdds; no verificada en bet365",
+      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
+      "consultada_en": "2026-12-13T07:14:12.422212+00:00",
+      "ultimo_cambio": "2026-12-07T04:06:27.292733+00:00",
+      "cuota_verificada": true,
+      "casa_apuestas": "MoviOdds",
+      "mercado": "1X2",
+      "seleccion": "1",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer"
+    },
+    {
+      "liga": "TUR",
+      "fecha": "2026-12-19T16:00:00+00:00",
+      "local": "Galatasaray",
+      "visitante": "Alanyaspor",
+      "favorito": "Galatasaray",
+      "equipo_proveedor": "Galatasaray",
+      "ppp": 2.53,
+      "ppp_rival": 0.87,
+      "bonus_local": 0.2,
+      "valoracion": 1.86,
+      "cuota": null,
+      "estado": "Pendiente de cuota verificada",
+      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2026-12-19T17:00:00Z",
+      "local": "AC Milan",
+      "visitante": "Como 1907",
+      "favorito": "AC Milan",
+      "equipo_proveedor": "AC Milan",
+      "ppp": 2.36,
+      "ppp_rival": 2.13,
+      "bonus_local": 0.2,
+      "valoracion": 0.43,
+      "cuota": null,
+      "estado": "Pendiente de cuota verificada",
+      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+    },
+    {
+      "liga": "ESP",
+      "fecha": "2026-12-19T20:00:00Z",
+      "local": "FC Barcelona",
+      "visitante": "Real Sociedad de Fútbol",
+      "favorito": "Barcelona",
+      "equipo_proveedor": "FC Barcelona",
+      "ppp": 2.82,
+      "ppp_rival": 1.38,
+      "bonus_local": 0.2,
+      "valoracion": 1.64,
       "cuota": null,
       "estado": "Pendiente de cuota verificada",
       "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
@@ -17911,15 +17717,15 @@
     "TUR": "2026-12-07T05:54:30.305197+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-13T06:09:37.808669+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-13T07:14:31.947561+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 1051,
-    "candidatos": 22,
+    "partidos_proveedor": 1050,
+    "candidatos": 19,
     "candidatos_sin_hora": 0,
-    "emparejamientos_unicos": 2,
-    "emparejados_con_mercado_1x2_vigente": 2,
-    "selecciones_en_rango": 0,
-    "emparejados_con_favorito_identificado": 2,
+    "emparejamientos_unicos": 3,
+    "emparejados_con_mercado_1x2_vigente": 3,
+    "selecciones_en_rango": 1,
+    "emparejados_con_favorito_identificado": 3,
     "sin_cuota_vigente_del_favorito": 0,
     "cuotas_fuera_de_1_20_a_1_80": 2,
     "candidatos_con_nombres_exactos_en_proveedor": 1,
@@ -17927,11 +17733,11 @@
     "nombres_coincidentes_con_horario_mas_de_3h": 0,
     "nombres_coincidentes_sin_hora_proveedor": 0,
     "detalle_mercado_1x2": {
-      "con_grupo_1x2": 2,
-      "grupo_1x2_con_cotizaciones_recientes": 2
+      "con_grupo_1x2": 3,
+      "grupo_1x2_con_cotizaciones_recientes": 3
     },
     "formatos_fechas_cuotas": {
-      "ts:iso_con_zona": 6
+      "ts:iso_con_zona": 9
     },
     "propuestas_equivalencias_no_validadas": [
       {
@@ -18076,14 +17882,36 @@
             "Inter Milan"
           ]
         ]
+      },
+      {
+        "local": "AC Milan",
+        "visitante": "Como 1907",
+        "posibles": [
+          [
+            0.833,
+            "AC Milan",
+            "Como"
+          ]
+        ]
+      },
+      {
+        "local": "FC Barcelona",
+        "visitante": "Real Sociedad de Fútbol",
+        "posibles": [
+          [
+            0.825,
+            "Barcelona",
+            "Real Sociedad"
+          ]
+        ]
       }
     ],
-    "partidos_con_polled_at": 2,
-    "antiguedad_comprobacion_minima_minutos": 0.2,
-    "antiguedad_comprobacion_maxima_minutos": 0.2,
-    "antiguedad_1x2_minima_minutos": 71.0,
-    "antiguedad_1x2_maxima_minutos": 203.8,
+    "partidos_con_polled_at": 3,
+    "antiguedad_comprobacion_minima_minutos": 0.1,
+    "antiguedad_comprobacion_maxima_minutos": 0.3,
+    "antiguedad_1x2_minima_minutos": 135.9,
+    "antiguedad_1x2_maxima_minutos": 8828.1,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 6
+    "cotizaciones_1x2_mas_de_60_minutos": 9
   }
 }
