@@ -288,10 +288,158 @@
         }
       ],
       "liquidada_en": "2026-12-07T09:57:26.265954+00:00"
+    },
+    {
+      "dia": "2026-12-15",
+      "semana_confirmada": "2026-12-15",
+      "registrada_en": "2026-12-15T19:02:27.200868+00:00",
+      "stake": 5,
+      "cuota": 1.74,
+      "estado": "pendiente",
+      "beneficio": null,
+      "partidos": [
+        {
+          "liga": "TUR",
+          "fecha": "2026-12-19T16:00:00+00:00",
+          "local": "Galatasaray",
+          "visitante": "Alanyaspor",
+          "favorito": "Galatasaray",
+          "equipo_proveedor": "Galatasaray",
+          "cuota": 1.2,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "1",
+          "consultada_en": "2026-12-15T17:35:39.446341+00:00",
+          "estado": "pendiente"
+        },
+        {
+          "liga": "POR",
+          "fecha": "2026-12-21T20:45:00Z",
+          "local": "FC Famalicão",
+          "visitante": "FC Porto",
+          "favorito": "FC Porto",
+          "equipo_proveedor": "FC Porto",
+          "cuota": 1.45,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "2",
+          "consultada_en": "2026-12-15T17:35:31.804726+00:00",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "dia": "2026-12-15",
+      "semana_confirmada": "2026-12-15",
+      "registrada_en": "2026-12-15T19:02:27.200868+00:00",
+      "stake": 5,
+      "cuota": 2.664,
+      "estado": "pendiente",
+      "beneficio": null,
+      "partidos": [
+        {
+          "liga": "SCO",
+          "fecha": "2026-12-20T12:00:00+00:00",
+          "local": "Aberdeen",
+          "visitante": "Celtic",
+          "favorito": "Celtic",
+          "equipo_proveedor": "Celtic",
+          "cuota": 1.48,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "2",
+          "consultada_en": "2026-12-15T17:35:11.794657+00:00",
+          "estado": "pendiente"
+        },
+        {
+          "liga": "SUI",
+          "fecha": "2026-12-20T15:30:00+00:00",
+          "local": "Servette",
+          "visitante": "Young Boys",
+          "favorito": "Young Boys",
+          "equipo_proveedor": "Young Boys",
+          "cuota": 1.8,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "2",
+          "consultada_en": "2026-12-15T17:35:38.390775+00:00",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "dia": "2026-12-15",
+      "semana_confirmada": "2026-12-15",
+      "registrada_en": "2026-12-15T19:02:27.200868+00:00",
+      "stake": 5,
+      "cuota": 2.032,
+      "estado": "pendiente",
+      "beneficio": null,
+      "partidos": [
+        {
+          "liga": "NED",
+          "fecha": "2026-12-20T15:45:00Z",
+          "local": "Go Ahead Eagles",
+          "visitante": "AFC Ajax",
+          "favorito": "Ajax",
+          "equipo_proveedor": "AFC Ajax",
+          "cuota": 1.6,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "2",
+          "consultada_en": "2026-12-15T17:35:06.692520+00:00",
+          "estado": "pendiente"
+        },
+        {
+          "liga": "ESP",
+          "fecha": "2026-12-20T20:00:00Z",
+          "local": "RC Deportivo La Coruña",
+          "visitante": "Real Madrid CF",
+          "favorito": "Real Madrid",
+          "equipo_proveedor": "Real Madrid CF",
+          "cuota": 1.27,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "2",
+          "consultada_en": "2026-12-15T17:35:11.796476+00:00",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "dia": "2026-12-15",
+      "semana_confirmada": "2026-12-15",
+      "registrada_en": "2026-12-15T19:02:27.200868+00:00",
+      "stake": 5,
+      "cuota": 2.4074,
+      "estado": "pendiente",
+      "beneficio": null,
+      "partidos": [
+        {
+          "liga": "GER",
+          "fecha": "2026-12-19T14:30:00+00:00",
+          "local": "Bayer 04 Leverkusen",
+          "visitante": "Eintracht Frankfurt",
+          "favorito": "Bayer Leverkusen",
+          "equipo_proveedor": "Bayer 04 Leverkusen",
+          "cuota": 1.4444444444444444,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "1",
+          "consultada_en": "2026-12-15T17:35:06.669034+00:00",
+          "estado": "pendiente"
+        },
+        {
+          "liga": "GRE",
+          "fecha": "2026-12-20T17:30:00+00:00",
+          "local": "Aris",
+          "visitante": "AEK Athens",
+          "favorito": "AEK Athens",
+          "equipo_proveedor": "AEK Athens",
+          "cuota": 1.6666666666666665,
+          "casa_apuestas": "MoviOdds",
+          "seleccion": "2",
+          "consultada_en": "2026-12-15T17:35:06.683090+00:00",
+          "estado": "pendiente"
+        }
+      ]
     }
   ],
   "version": 2,
-  "actualizado_en": "2026-12-15T10:24:33.755327+00:00",
+  "actualizado_en": "2026-12-15T19:02:27.200868+00:00",
   "stake_simulado": 5,
   "confirmaciones": {
     "2026-12-01": {
@@ -301,6 +449,10 @@
     "2026-12-08": {
       "confirmada_en": "2026-12-08T19:55:10.317497+00:00",
       "cantidad": 0
+    },
+    "2026-12-15": {
+      "confirmada_en": "2026-12-15T19:02:27.200868+00:00",
+      "cantidad": 4
     }
   }
 }
