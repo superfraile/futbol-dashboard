@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-16T05:52:11.330664+00:00",
+  "ultima_actualizacion": "2026-12-17T05:53:10.695700+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -987,8 +987,20 @@
         "ppp": 2.79
       },
       {
-        "equipo": "Olympiakos",
+        "equipo": "AEK Athens",
         "posicion": 2,
+        "pj": 13,
+        "g": 10,
+        "e": 2,
+        "p": 1,
+        "gf": 34,
+        "gc": 8,
+        "puntos": 32,
+        "ppp": 2.46
+      },
+      {
+        "equipo": "Olympiakos",
+        "posicion": 3,
         "pj": 13,
         "g": 10,
         "e": 2,
@@ -997,18 +1009,6 @@
         "gc": 8,
         "puntos": 32,
         "ppp": 2.46
-      },
-      {
-        "equipo": "AEK Athens",
-        "posicion": 3,
-        "pj": 12,
-        "g": 9,
-        "e": 2,
-        "p": 1,
-        "gf": 31,
-        "gc": 8,
-        "puntos": 29,
-        "ppp": 2.42
       },
       {
         "equipo": "PAOK",
@@ -1121,14 +1121,14 @@
       {
         "equipo": "Atromitos",
         "posicion": 13,
-        "pj": 13,
+        "pj": 14,
         "g": 1,
         "e": 4,
-        "p": 8,
+        "p": 9,
         "gf": 12,
-        "gc": 21,
+        "gc": 24,
         "puntos": 7,
-        "ppp": 0.54
+        "ppp": 0.5
       },
       {
         "equipo": "Volos NFC",
@@ -3048,12 +3048,6 @@
   ],
   "partidos": [
     {
-      "liga": "GRE",
-      "fecha": "2026-12-16T17:00:00+00:00",
-      "local": "Atromitos",
-      "visitante": "AEK Athens"
-    },
-    {
       "liga": "TUR",
       "fecha": "2026-12-18T17:00:00+00:00",
       "local": "Amed",
@@ -3562,6 +3556,12 @@
       "fecha": "2026-12-22T20:45:00Z",
       "local": "Sporting Clube de Portugal",
       "visitante": "GD Estoril Praia"
+    },
+    {
+      "liga": "GRE",
+      "fecha": "2026-12-23T18:00:00+00:00",
+      "local": "Olympiakos",
+      "visitante": "AEK Athens"
     },
     {
       "liga": "ENG",
@@ -4116,6 +4116,18 @@
       "visitante": "1. FSV Mainz 05"
     },
     {
+      "liga": "ESP",
+      "fecha": "2027-01-08T20:00:00Z",
+      "local": "Elche CF",
+      "visitante": "Getafe CF"
+    },
+    {
+      "liga": "ESP",
+      "fecha": "2027-01-09T13:00:00Z",
+      "local": "Club Atlético de Madrid",
+      "visitante": "Real Racing Club de Santander"
+    },
+    {
       "liga": "ITA",
       "fecha": "2027-01-09T14:00:00Z",
       "local": "AC Monza",
@@ -4152,6 +4164,12 @@
       "visitante": "RB Leipzig"
     },
     {
+      "liga": "ESP",
+      "fecha": "2027-01-09T15:15:00Z",
+      "local": "RC Deportivo La Coruña",
+      "visitante": "Rayo Vallecano de Madrid"
+    },
+    {
       "liga": "NED",
       "fecha": "2027-01-09T15:30:00Z",
       "local": "Sparta Rotterdam",
@@ -4168,6 +4186,12 @@
       "fecha": "2027-01-09T17:30:00+00:00",
       "local": "Borussia Mönchengladbach",
       "visitante": "FC Bayern München"
+    },
+    {
+      "liga": "ESP",
+      "fecha": "2027-01-09T17:30:00Z",
+      "local": "Valencia CF",
+      "visitante": "Málaga CF"
     },
     {
       "liga": "NED",
@@ -4188,70 +4212,16 @@
       "visitante": "Genoa CFC"
     },
     {
-      "liga": "NED",
+      "liga": "ESP",
       "fecha": "2027-01-09T20:00:00Z",
-      "local": "AZ",
-      "visitante": "SC Heerenveen"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "Athletic Club",
-      "visitante": "Villarreal CF"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "Elche CF",
-      "visitante": "Getafe CF"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-10T00:00:00Z",
       "local": "Real Madrid CF",
       "visitante": "Levante UD"
     },
     {
-      "liga": "ESP",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "CA Osasuna",
-      "visitante": "FC Barcelona"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "RC Deportivo La Coruña",
-      "visitante": "Rayo Vallecano de Madrid"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "Club Atlético de Madrid",
-      "visitante": "Real Racing Club de Santander"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "Deportivo Alavés",
-      "visitante": "Real Sociedad de Fútbol"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "Sevilla FC",
-      "visitante": "RC Celta de Vigo"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "RCD Espanyol de Barcelona",
-      "visitante": "Real Betis Balompié"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "Valencia CF",
-      "visitante": "Málaga CF"
+      "liga": "NED",
+      "fecha": "2027-01-09T20:00:00Z",
+      "local": "AZ",
+      "visitante": "SC Heerenveen"
     },
     {
       "liga": "POR",
@@ -4290,6 +4260,12 @@
       "visitante": "SS Lazio"
     },
     {
+      "liga": "ESP",
+      "fecha": "2027-01-10T13:00:00Z",
+      "local": "Deportivo Alavés",
+      "visitante": "Real Sociedad de Fútbol"
+    },
+    {
       "liga": "NED",
       "fecha": "2027-01-10T13:30:00Z",
       "local": "Feyenoord Rotterdam",
@@ -4318,6 +4294,12 @@
       "fecha": "2027-01-10T14:30:00+00:00",
       "local": "SV Werder Bremen",
       "visitante": "1. FC Union Berlin"
+    },
+    {
+      "liga": "ESP",
+      "fecha": "2027-01-10T15:15:00Z",
+      "local": "RCD Espanyol de Barcelona",
+      "visitante": "Real Betis Balompié"
     },
     {
       "liga": "POR",
@@ -4350,10 +4332,22 @@
       "visitante": "Atalanta BC"
     },
     {
+      "liga": "ESP",
+      "fecha": "2027-01-10T17:30:00Z",
+      "local": "Athletic Club",
+      "visitante": "Villarreal CF"
+    },
+    {
       "liga": "ITA",
       "fecha": "2027-01-10T19:45:00Z",
       "local": "FC Internazionale Milano",
       "visitante": "Juventus FC"
+    },
+    {
+      "liga": "ESP",
+      "fecha": "2027-01-10T20:00:00Z",
+      "local": "CA Osasuna",
+      "visitante": "FC Barcelona"
     },
     {
       "liga": "POR",
@@ -4378,6 +4372,12 @@
       "fecha": "2027-01-11T19:45:00Z",
       "local": "Udinese Calcio",
       "visitante": "SSC Napoli"
+    },
+    {
+      "liga": "ESP",
+      "fecha": "2027-01-11T20:00:00Z",
+      "local": "Sevilla FC",
+      "visitante": "RC Celta de Vigo"
     },
     {
       "liga": "GER",
@@ -4434,6 +4434,12 @@
       "visitante": "SV Werder Bremen"
     },
     {
+      "liga": "ITA",
+      "fecha": "2027-01-15T17:30:00Z",
+      "local": "Parma Calcio 1913",
+      "visitante": "FC Internazionale Milano"
+    },
+    {
       "liga": "NED",
       "fecha": "2027-01-15T19:00:00Z",
       "local": "SC Heerenveen",
@@ -4452,6 +4458,12 @@
       "visitante": "Lille OSC"
     },
     {
+      "liga": "ITA",
+      "fecha": "2027-01-15T19:45:00Z",
+      "local": "Atalanta BC",
+      "visitante": "AS Roma"
+    },
+    {
       "liga": "POR",
       "fecha": "2027-01-15T20:15:00Z",
       "local": "FC Alverca",
@@ -4468,6 +4480,12 @@
       "fecha": "2027-01-16T12:30:00Z",
       "local": "Coventry City FC",
       "visitante": "Everton FC"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-16T14:00:00Z",
+      "local": "Cagliari Calcio",
+      "visitante": "Como 1907"
     },
     {
       "liga": "GER",
@@ -4548,6 +4566,12 @@
       "visitante": "Paris Saint-Germain FC"
     },
     {
+      "liga": "ITA",
+      "fecha": "2027-01-16T17:00:00Z",
+      "local": "SS Lazio",
+      "visitante": "Bologna FC 1909"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-01-16T17:30:00+00:00",
       "local": "Eintracht Frankfurt",
@@ -4594,6 +4618,12 @@
       "fecha": "2027-01-16T19:45:00Z",
       "local": "RC Strasbourg Alsace",
       "visitante": "Le Mans FC"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-16T19:45:00Z",
+      "local": "SSC Napoli",
+      "visitante": "ACF Fiorentina"
     },
     {
       "liga": "NED",
@@ -4668,70 +4698,16 @@
       "visitante": "Real Sociedad de Fútbol"
     },
     {
-      "liga": "ITA",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "AC Milan",
-      "visitante": "Torino FC"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Parma Calcio 1913",
-      "visitante": "FC Internazionale Milano"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Juventus FC",
-      "visitante": "Genoa CFC"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "US Lecce",
-      "visitante": "Udinese Calcio"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Cagliari Calcio",
-      "visitante": "Como 1907"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "US Sassuolo Calcio",
-      "visitante": "AC Monza"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "SSC Napoli",
-      "visitante": "ACF Fiorentina"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "SS Lazio",
-      "visitante": "Bologna FC 1909"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Venezia FC",
-      "visitante": "Frosinone Calcio"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Atalanta BC",
-      "visitante": "AS Roma"
-    },
-    {
       "liga": "NED",
       "fecha": "2027-01-17T11:15:00Z",
       "local": "FC Utrecht",
       "visitante": "FC Twente '65"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-17T11:30:00Z",
+      "local": "US Lecce",
+      "visitante": "Udinese Calcio"
     },
     {
       "liga": "NED",
@@ -4756,6 +4732,12 @@
       "fecha": "2027-01-17T14:00:00Z",
       "local": "AFC Bournemouth",
       "visitante": "Ipswich Town FC"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-17T14:00:00Z",
+      "local": "US Sassuolo Calcio",
+      "visitante": "AC Monza"
     },
     {
       "liga": "GER",
@@ -4794,6 +4776,12 @@
       "visitante": "Leeds United FC"
     },
     {
+      "liga": "ITA",
+      "fecha": "2027-01-17T17:00:00Z",
+      "local": "AC Milan",
+      "visitante": "Torino FC"
+    },
+    {
       "liga": "POR",
       "fecha": "2027-01-17T18:00:00Z",
       "local": "Académico de Viseu FC",
@@ -4806,6 +4794,12 @@
       "visitante": "FC Lorient"
     },
     {
+      "liga": "ITA",
+      "fecha": "2027-01-17T19:45:00Z",
+      "local": "Juventus FC",
+      "visitante": "Genoa CFC"
+    },
+    {
       "liga": "POR",
       "fecha": "2027-01-17T20:30:00Z",
       "local": "Rio Ave FC",
@@ -4816,6 +4810,12 @@
       "fecha": "2027-01-18T18:45:00Z",
       "local": "FC Famalicão",
       "visitante": "GD Estoril Praia"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-18T19:45:00Z",
+      "local": "Venezia FC",
+      "visitante": "Frosinone Calcio"
     },
     {
       "liga": "ENG",
@@ -4846,6 +4846,24 @@
       "fecha": "2027-01-22T19:45:00Z",
       "local": "ES Troyes AC",
       "visitante": "AS Monaco FC"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-22T19:45:00Z",
+      "local": "Bologna FC 1909",
+      "visitante": "Atalanta BC"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-23T14:00:00Z",
+      "local": "US Lecce",
+      "visitante": "Torino FC"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-23T14:00:00Z",
+      "local": "Genoa CFC",
+      "visitante": "Parma Calcio 1913"
     },
     {
       "liga": "GER",
@@ -4896,6 +4914,12 @@
       "visitante": "Paris FC"
     },
     {
+      "liga": "ITA",
+      "fecha": "2027-01-23T17:00:00Z",
+      "local": "FC Internazionale Milano",
+      "visitante": "Venezia FC"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-01-23T17:30:00+00:00",
       "local": "Hamburger SV",
@@ -4942,6 +4966,12 @@
       "fecha": "2027-01-23T19:45:00Z",
       "local": "Toulouse FC",
       "visitante": "OGC Nice"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-23T19:45:00Z",
+      "local": "AS Roma",
+      "visitante": "Udinese Calcio"
     },
     {
       "liga": "ENG",
@@ -5016,66 +5046,6 @@
       "visitante": "Club Atlético de Madrid"
     },
     {
-      "liga": "ITA",
-      "fecha": "2027-01-24T00:00:00Z",
-      "local": "US Lecce",
-      "visitante": "Torino FC"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-24T00:00:00Z",
-      "local": "Juventus FC",
-      "visitante": "Cagliari Calcio"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-24T00:00:00Z",
-      "local": "FC Internazionale Milano",
-      "visitante": "Venezia FC"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-24T00:00:00Z",
-      "local": "ACF Fiorentina",
-      "visitante": "US Sassuolo Calcio"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-24T00:00:00Z",
-      "local": "Frosinone Calcio",
-      "visitante": "AC Milan"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-24T00:00:00Z",
-      "local": "AS Roma",
-      "visitante": "Udinese Calcio"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-24T00:00:00Z",
-      "local": "Bologna FC 1909",
-      "visitante": "Atalanta BC"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-24T00:00:00Z",
-      "local": "Genoa CFC",
-      "visitante": "Parma Calcio 1913"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-24T00:00:00Z",
-      "local": "Como 1907",
-      "visitante": "SSC Napoli"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-24T00:00:00Z",
-      "local": "AC Monza",
-      "visitante": "SS Lazio"
-    },
-    {
       "liga": "POR",
       "fecha": "2027-01-24T00:00:00Z",
       "local": "CF Estrela da Amadora",
@@ -5136,6 +5106,12 @@
       "visitante": "SC Cambuur-Leeuwarden"
     },
     {
+      "liga": "ITA",
+      "fecha": "2027-01-24T11:30:00Z",
+      "local": "ACF Fiorentina",
+      "visitante": "US Sassuolo Calcio"
+    },
+    {
       "liga": "NED",
       "fecha": "2027-01-24T13:30:00Z",
       "local": "NEC",
@@ -5178,6 +5154,12 @@
       "visitante": "Tottenham Hotspur FC"
     },
     {
+      "liga": "ITA",
+      "fecha": "2027-01-24T14:00:00Z",
+      "local": "Como 1907",
+      "visitante": "SSC Napoli"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-01-24T14:30:00+00:00",
       "local": "Eintracht Frankfurt",
@@ -5208,6 +5190,12 @@
       "visitante": "Liverpool FC"
     },
     {
+      "liga": "ITA",
+      "fecha": "2027-01-24T17:00:00Z",
+      "local": "Frosinone Calcio",
+      "visitante": "AC Milan"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-01-24T18:30:00+00:00",
       "local": "TSG Hoffenheim",
@@ -5218,6 +5206,18 @@
       "fecha": "2027-01-24T19:45:00Z",
       "local": "RC Strasbourg Alsace",
       "visitante": "Olympique Lyonnais"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-24T19:45:00Z",
+      "local": "Juventus FC",
+      "visitante": "Cagliari Calcio"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-25T19:45:00Z",
+      "local": "AC Monza",
+      "visitante": "SS Lazio"
     },
     {
       "liga": "ENG",
@@ -17168,21 +17168,6 @@
   },
   "candidatos": [
     {
-      "liga": "GRE",
-      "fecha": "2026-12-16T17:00:00+00:00",
-      "local": "Atromitos",
-      "visitante": "AEK Athens",
-      "favorito": "AEK Athens",
-      "equipo_proveedor": "AEK Athens",
-      "ppp": 2.42,
-      "ppp_rival": 0.54,
-      "bonus_local": 0.0,
-      "valoracion": 1.88,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
       "liga": "GER",
       "fecha": "2026-12-18T19:30:00+00:00",
       "local": "FC Bayern München",
@@ -17226,7 +17211,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.48,
-      "consultada_en": "2026-12-17T04:53:02.473583+00:00",
+      "consultada_en": "2026-12-17T05:52:52.994154+00:00",
       "ultimo_cambio": "2026-12-16T09:25:16.747523+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17248,7 +17233,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.2,
-      "consultada_en": "2026-12-17T04:51:34.326158+00:00",
+      "consultada_en": "2026-12-17T05:52:38.946719+00:00",
       "ultimo_cambio": "2026-12-14T19:57:40.227031+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17300,7 +17285,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5,
-      "consultada_en": "2026-12-17T04:52:46.815805+00:00",
+      "consultada_en": "2026-12-17T05:51:33.479353+00:00",
       "ultimo_cambio": "2026-12-16T12:07:12.201831+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17322,7 +17307,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5333333333333332,
-      "consultada_en": "2026-12-17T04:52:46.808771+00:00",
+      "consultada_en": "2026-12-17T05:51:33.481831+00:00",
       "ultimo_cambio": "2026-12-16T11:13:25.143166+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17374,7 +17359,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.8,
-      "consultada_en": "2026-12-17T04:51:34.322164+00:00",
+      "consultada_en": "2026-12-17T05:52:37.924395+00:00",
       "ultimo_cambio": "2026-12-15T00:12:09.261139+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17396,7 +17381,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.6,
-      "consultada_en": "2026-12-17T04:51:32.926943+00:00",
+      "consultada_en": "2026-12-17T05:52:36.061470+00:00",
       "ultimo_cambio": "2026-12-14T19:57:40.975377+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17411,13 +17396,13 @@
       "visitante": "AEK Athens",
       "favorito": "AEK Athens",
       "equipo_proveedor": "AEK Athens",
-      "ppp": 2.42,
+      "ppp": 2.46,
       "ppp_rival": 1.79,
       "bonus_local": 0.0,
-      "valoracion": 0.63,
-      "estado": "Pendiente de cuota actualizada",
-      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80",
-      "cuota": null
+      "valoracion": 0.67,
+      "cuota": null,
+      "estado": "Pendiente de cuota verificada",
+      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
     },
     {
       "liga": "NED",
@@ -17448,7 +17433,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.25,
-      "consultada_en": "2026-12-17T04:52:46.822207+00:00",
+      "consultada_en": "2026-12-17T05:51:33.483193+00:00",
       "ultimo_cambio": "2026-12-16T15:14:35.915808+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17485,7 +17470,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.48,
-      "consultada_en": "2026-12-17T04:51:56.088908+00:00",
+      "consultada_en": "2026-12-17T05:52:38.488376+00:00",
       "ultimo_cambio": "2026-12-16T00:23:33.310918+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -17526,7 +17511,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.2,
-          "consultada_en": "2026-12-17T04:51:34.326158+00:00",
+          "consultada_en": "2026-12-17T05:52:38.946719+00:00",
           "ultimo_cambio": "2026-12-14T19:57:40.227031+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -17548,7 +17533,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.48,
-          "consultada_en": "2026-12-17T04:51:56.088908+00:00",
+          "consultada_en": "2026-12-17T05:52:38.488376+00:00",
           "ultimo_cambio": "2026-12-16T00:23:33.310918+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -17575,7 +17560,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.5,
-          "consultada_en": "2026-12-17T04:52:46.815805+00:00",
+          "consultada_en": "2026-12-17T05:51:33.479353+00:00",
           "ultimo_cambio": "2026-12-16T12:07:12.201831+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -17597,7 +17582,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.8,
-          "consultada_en": "2026-12-17T04:51:34.322164+00:00",
+          "consultada_en": "2026-12-17T05:52:37.924395+00:00",
           "ultimo_cambio": "2026-12-15T00:12:09.261139+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -17624,7 +17609,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.6,
-          "consultada_en": "2026-12-17T04:51:32.926943+00:00",
+          "consultada_en": "2026-12-17T05:52:36.061470+00:00",
           "ultimo_cambio": "2026-12-14T19:57:40.975377+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -17646,7 +17631,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.25,
-          "consultada_en": "2026-12-17T04:52:46.822207+00:00",
+          "consultada_en": "2026-12-17T05:51:33.483193+00:00",
           "ultimo_cambio": "2026-12-16T15:14:35.915808+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -17673,7 +17658,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.48,
-          "consultada_en": "2026-12-17T04:53:02.473583+00:00",
+          "consultada_en": "2026-12-17T05:52:52.994154+00:00",
           "ultimo_cambio": "2026-12-16T09:25:16.747523+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -17695,7 +17680,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.5333333333333332,
-          "consultada_en": "2026-12-17T04:52:46.808771+00:00",
+          "consultada_en": "2026-12-17T05:51:33.481831+00:00",
           "ultimo_cambio": "2026-12-16T11:13:25.143166+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -17717,10 +17702,10 @@
     "TUR": "2026-12-14T06:45:50.013009+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-17T04:53:08.504867+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-17T05:53:11.344701+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 1034,
-    "candidatos": 19,
+    "partidos_proveedor": 1025,
+    "candidatos": 18,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 11,
     "emparejados_con_mercado_1x2_vigente": 11,
@@ -17808,10 +17793,10 @@
       }
     ],
     "partidos_con_polled_at": 11,
-    "antiguedad_comprobacion_minima_minutos": 0.1,
+    "antiguedad_comprobacion_minima_minutos": 0.3,
     "antiguedad_comprobacion_maxima_minutos": 1.6,
-    "antiguedad_1x2_minima_minutos": 329.5,
-    "antiguedad_1x2_maxima_minutos": 3415.5,
+    "antiguedad_1x2_minima_minutos": 389.6,
+    "antiguedad_1x2_maxima_minutos": 3475.5,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 33
   }
