@@ -309,7 +309,9 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "1",
           "consultada_en": "2026-12-15T17:35:39.446341+00:00",
-          "estado": "pendiente"
+          "estado": "fallado",
+          "marcador": "1-1",
+          "fuente_resultado": "SportAPI.ai"
         },
         {
           "liga": "POR",
@@ -346,7 +348,9 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "2",
           "consultada_en": "2026-12-15T17:35:11.794657+00:00",
-          "estado": "pendiente"
+          "estado": "acertado",
+          "marcador": "0-3",
+          "fuente_resultado": "SportAPI.ai"
         },
         {
           "liga": "SUI",
@@ -420,7 +424,9 @@
           "casa_apuestas": "MoviOdds",
           "seleccion": "1",
           "consultada_en": "2026-12-15T17:35:06.669034+00:00",
-          "estado": "pendiente"
+          "estado": "acertado",
+          "marcador": "4-1",
+          "fuente_resultado": "OpenLigaDB"
         },
         {
           "liga": "GRE",
@@ -439,7 +445,7 @@
     }
   ],
   "version": 2,
-  "actualizado_en": "2026-12-19T09:15:52.113614+00:00",
+  "actualizado_en": "2026-12-20T14:52:12.198892+00:00",
   "stake_simulado": 5,
   "confirmaciones": {
     "2026-12-01": {
