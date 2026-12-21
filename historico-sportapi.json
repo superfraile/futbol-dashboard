@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-14T06:45:50.013009+00:00",
-  "consultas": 355,
+  "fecha": "2026-12-21T05:40:10.717133+00:00",
+  "consultas": 362,
   "ligas": {
     "DEN": {
       "temporada": "2026/27",
@@ -315,22 +315,22 @@
     },
     "SCO": {
       "temporada": "2026/27",
-      "partidos": 105,
+      "partidos": 111,
       "equipos_discrepantes": [],
       "fechas_invalidas": [],
       "estado": "validado",
       "estadisticas": {
         "Dundee United": {
           "local": {
-            "pj": 8,
-            "g": 2,
+            "pj": 9,
+            "g": 3,
             "e": 3,
             "p": 3,
-            "gf": 9,
+            "gf": 10,
             "gc": 16,
-            "puntos": 9,
-            "ppp": 1.12,
-            "victorias_pct": 25.0
+            "puntos": 12,
+            "ppp": 1.33,
+            "victorias_pct": 33.33
           },
           "visitante": {
             "pj": 9,
@@ -357,15 +357,15 @@
             "victorias_pct": 66.67
           },
           "local": {
-            "pj": 8,
-            "g": 7,
+            "pj": 9,
+            "g": 8,
             "e": 0,
             "p": 1,
-            "gf": 18,
-            "gc": 6,
-            "puntos": 21,
-            "ppp": 2.62,
-            "victorias_pct": 87.5
+            "gf": 22,
+            "gc": 7,
+            "puntos": 24,
+            "ppp": 2.67,
+            "victorias_pct": 88.89
           }
         },
         "Falkirk": {
@@ -381,15 +381,15 @@
             "victorias_pct": 44.44
           },
           "visitante": {
-            "pj": 9,
+            "pj": 10,
             "g": 3,
-            "e": 3,
+            "e": 4,
             "p": 3,
-            "gf": 12,
-            "gc": 10,
-            "puntos": 12,
-            "ppp": 1.33,
-            "victorias_pct": 33.33
+            "gf": 14,
+            "gc": 12,
+            "puntos": 13,
+            "ppp": 1.3,
+            "victorias_pct": 30.0
           }
         },
         "St. Mirren": {
@@ -405,28 +405,28 @@
             "victorias_pct": 44.44
           },
           "local": {
-            "pj": 9,
+            "pj": 10,
             "g": 2,
-            "e": 2,
+            "e": 3,
             "p": 5,
-            "gf": 9,
-            "gc": 21,
-            "puntos": 8,
-            "ppp": 0.89,
-            "victorias_pct": 22.22
+            "gf": 11,
+            "gc": 23,
+            "puntos": 9,
+            "ppp": 0.9,
+            "victorias_pct": 20.0
           }
         },
         "Aberdeen": {
           "local": {
-            "pj": 9,
+            "pj": 10,
             "g": 3,
             "e": 1,
-            "p": 5,
+            "p": 6,
             "gf": 8,
-            "gc": 11,
+            "gc": 14,
             "puntos": 10,
-            "ppp": 1.11,
-            "victorias_pct": 33.33
+            "ppp": 1.0,
+            "victorias_pct": 30.0
           },
           "visitante": {
             "pj": 9,
@@ -442,15 +442,15 @@
         },
         "Hearts": {
           "visitante": {
-            "pj": 8,
+            "pj": 9,
             "g": 4,
             "e": 1,
-            "p": 3,
-            "gf": 22,
-            "gc": 13,
+            "p": 4,
+            "gf": 23,
+            "gc": 17,
             "puntos": 13,
-            "ppp": 1.62,
-            "victorias_pct": 50.0
+            "ppp": 1.44,
+            "victorias_pct": 44.44
           },
           "local": {
             "pj": 9,
@@ -477,28 +477,28 @@
             "victorias_pct": 37.5
           },
           "visitante": {
-            "pj": 9,
+            "pj": 10,
             "g": 2,
-            "e": 2,
+            "e": 3,
             "p": 5,
-            "gf": 14,
-            "gc": 19,
-            "puntos": 8,
-            "ppp": 0.89,
-            "victorias_pct": 22.22
+            "gf": 16,
+            "gc": 21,
+            "puntos": 9,
+            "ppp": 0.9,
+            "victorias_pct": 20.0
           }
         },
         "Kilmarnock": {
           "visitante": {
-            "pj": 9,
+            "pj": 10,
             "g": 3,
             "e": 1,
-            "p": 5,
+            "p": 6,
             "gf": 11,
-            "gc": 15,
+            "gc": 16,
             "puntos": 10,
-            "ppp": 1.11,
-            "victorias_pct": 33.33
+            "ppp": 1.0,
+            "victorias_pct": 30.0
           },
           "local": {
             "pj": 9,
@@ -514,15 +514,15 @@
         },
         "Hibernian": {
           "local": {
-            "pj": 9,
+            "pj": 10,
             "g": 1,
-            "e": 1,
+            "e": 2,
             "p": 7,
-            "gf": 8,
-            "gc": 18,
-            "puntos": 4,
-            "ppp": 0.44,
-            "victorias_pct": 11.11
+            "gf": 10,
+            "gc": 20,
+            "puntos": 5,
+            "ppp": 0.5,
+            "victorias_pct": 10.0
           },
           "visitante": {
             "pj": 8,
@@ -549,15 +549,15 @@
             "victorias_pct": 11.11
           },
           "local": {
-            "pj": 9,
-            "g": 3,
+            "pj": 10,
+            "g": 4,
             "e": 1,
             "p": 5,
-            "gf": 8,
+            "gf": 10,
             "gc": 11,
-            "puntos": 10,
-            "ppp": 1.11,
-            "victorias_pct": 33.33
+            "puntos": 13,
+            "ppp": 1.3,
+            "victorias_pct": 40.0
           }
         },
         "Celtic": {
@@ -573,28 +573,28 @@
             "victorias_pct": 77.78
           },
           "visitante": {
-            "pj": 8,
-            "g": 6,
+            "pj": 9,
+            "g": 7,
             "e": 0,
             "p": 2,
-            "gf": 16,
+            "gf": 19,
             "gc": 9,
-            "puntos": 18,
-            "ppp": 2.25,
-            "victorias_pct": 75.0
+            "puntos": 21,
+            "ppp": 2.33,
+            "victorias_pct": 77.78
           }
         },
         "Dundee": {
           "visitante": {
-            "pj": 9,
+            "pj": 10,
             "g": 2,
             "e": 0,
-            "p": 7,
+            "p": 8,
             "gf": 9,
-            "gc": 15,
+            "gc": 17,
             "puntos": 6,
-            "ppp": 0.67,
-            "victorias_pct": 22.22
+            "ppp": 0.6,
+            "victorias_pct": 20.0
           },
           "local": {
             "pj": 9,
@@ -610,23 +610,23 @@
         }
       },
       "elo": {
-        "Rangers": 1602.3,
-        "Dundee United": 1500.0,
-        "St. Mirren": 1466.8,
-        "Falkirk": 1511.3,
-        "Hearts": 1558.7,
-        "Aberdeen": 1458.2,
-        "Kilmarnock": 1463.5,
-        "St. Johnstone": 1485.4,
-        "Motherwell": 1458.4,
-        "Hibernian": 1459.0,
-        "Dundee": 1462.0,
-        "Celtic": 1574.4
+        "Rangers": 1609.4,
+        "Dundee United": 1507.3,
+        "St. Mirren": 1466.4,
+        "Falkirk": 1511.7,
+        "Hearts": 1551.6,
+        "Aberdeen": 1449.8,
+        "Kilmarnock": 1456.2,
+        "St. Johnstone": 1486.4,
+        "Motherwell": 1466.8,
+        "Hibernian": 1458.0,
+        "Dundee": 1453.6,
+        "Celtic": 1582.8
       }
     },
     "GRE": {
       "temporada": "2026/27",
-      "partidos": 95,
+      "partidos": 104,
       "equipos_discrepantes": [],
       "fechas_invalidas": [],
       "estado": "validado",
@@ -644,28 +644,28 @@
             "victorias_pct": 100.0
           },
           "visitante": {
-            "pj": 5,
-            "g": 2,
-            "e": 2,
+            "pj": 7,
+            "g": 3,
+            "e": 3,
             "p": 1,
-            "gf": 5,
+            "gf": 8,
             "gc": 5,
-            "puntos": 8,
-            "ppp": 1.6,
-            "victorias_pct": 40.0
+            "puntos": 12,
+            "ppp": 1.71,
+            "victorias_pct": 42.86
           }
         },
         "Iraklis 1908": {
           "visitante": {
-            "pj": 8,
+            "pj": 9,
             "g": 1,
             "e": 3,
-            "p": 4,
-            "gf": 7,
-            "gc": 16,
+            "p": 5,
+            "gf": 8,
+            "gc": 19,
             "puntos": 6,
-            "ppp": 0.75,
-            "victorias_pct": 12.5
+            "ppp": 0.67,
+            "victorias_pct": 11.11
           },
           "local": {
             "pj": 6,
@@ -692,15 +692,15 @@
             "victorias_pct": 50.0
           },
           "visitante": {
-            "pj": 6,
+            "pj": 7,
             "g": 1,
             "e": 3,
-            "p": 2,
+            "p": 3,
             "gf": 7,
-            "gc": 12,
+            "gc": 13,
             "puntos": 6,
-            "ppp": 1.0,
-            "victorias_pct": 16.67
+            "ppp": 0.86,
+            "victorias_pct": 14.29
           }
         },
         "Aris": {
@@ -716,28 +716,28 @@
             "victorias_pct": 50.0
           },
           "local": {
-            "pj": 6,
+            "pj": 7,
             "g": 4,
-            "e": 1,
+            "e": 2,
             "p": 1,
             "gf": 11,
             "gc": 6,
-            "puntos": 13,
-            "ppp": 2.17,
-            "victorias_pct": 66.67
+            "puntos": 14,
+            "ppp": 2.0,
+            "victorias_pct": 57.14
           }
         },
         "Olympiakos": {
           "local": {
-            "pj": 6,
-            "g": 4,
+            "pj": 7,
+            "g": 5,
             "e": 1,
             "p": 1,
-            "gf": 14,
+            "gf": 18,
             "gc": 4,
-            "puntos": 13,
-            "ppp": 2.17,
-            "victorias_pct": 66.67
+            "puntos": 16,
+            "ppp": 2.29,
+            "victorias_pct": 71.43
           },
           "visitante": {
             "pj": 7,
@@ -753,50 +753,50 @@
         },
         "Atromitos": {
           "visitante": {
-            "pj": 7,
+            "pj": 8,
             "g": 0,
             "e": 3,
-            "p": 4,
-            "gf": 5,
-            "gc": 10,
+            "p": 5,
+            "gf": 6,
+            "gc": 12,
             "puntos": 3,
-            "ppp": 0.43,
+            "ppp": 0.38,
             "victorias_pct": 0.0
           },
           "local": {
-            "pj": 6,
+            "pj": 7,
             "g": 1,
             "e": 1,
-            "p": 4,
+            "p": 5,
             "gf": 7,
-            "gc": 11,
+            "gc": 14,
             "puntos": 4,
-            "ppp": 0.67,
-            "victorias_pct": 16.67
+            "ppp": 0.57,
+            "victorias_pct": 14.29
           }
         },
         "OFI": {
           "local": {
-            "pj": 7,
-            "g": 5,
+            "pj": 8,
+            "g": 6,
             "e": 2,
             "p": 0,
-            "gf": 11,
+            "gf": 12,
             "gc": 3,
-            "puntos": 17,
-            "ppp": 2.43,
-            "victorias_pct": 71.43
+            "puntos": 20,
+            "ppp": 2.5,
+            "victorias_pct": 75.0
           },
           "visitante": {
-            "pj": 6,
+            "pj": 7,
             "g": 2,
-            "e": 0,
+            "e": 1,
             "p": 4,
-            "gf": 6,
-            "gc": 11,
-            "puntos": 6,
+            "gf": 8,
+            "gc": 13,
+            "puntos": 7,
             "ppp": 1.0,
-            "victorias_pct": 33.33
+            "victorias_pct": 28.57
           }
         },
         "Volos NFC": {
@@ -812,14 +812,14 @@
             "victorias_pct": 0.0
           },
           "local": {
-            "pj": 6,
+            "pj": 7,
             "g": 0,
-            "e": 3,
+            "e": 4,
             "p": 3,
-            "gf": 4,
-            "gc": 8,
-            "puntos": 3,
-            "ppp": 0.5,
+            "gf": 6,
+            "gc": 10,
+            "puntos": 4,
+            "ppp": 0.57,
             "victorias_pct": 0.0
           }
         },
@@ -836,27 +836,27 @@
             "victorias_pct": 75.0
           },
           "visitante": {
-            "pj": 6,
-            "g": 2,
+            "pj": 7,
+            "g": 3,
             "e": 1,
             "p": 3,
-            "gf": 10,
-            "gc": 11,
-            "puntos": 7,
-            "ppp": 1.17,
-            "victorias_pct": 33.33
+            "gf": 12,
+            "gc": 12,
+            "puntos": 10,
+            "ppp": 1.43,
+            "victorias_pct": 42.86
           }
         },
         "Levadiakos": {
           "visitante": {
-            "pj": 7,
+            "pj": 8,
             "g": 0,
-            "e": 2,
+            "e": 3,
             "p": 5,
-            "gf": 2,
-            "gc": 12,
-            "puntos": 2,
-            "ppp": 0.29,
+            "gf": 4,
+            "gc": 14,
+            "puntos": 3,
+            "ppp": 0.38,
             "victorias_pct": 0.0
           },
           "local": {
@@ -884,15 +884,15 @@
             "victorias_pct": 57.14
           },
           "visitante": {
-            "pj": 7,
+            "pj": 8,
             "g": 1,
             "e": 0,
-            "p": 6,
+            "p": 7,
             "gf": 3,
-            "gc": 18,
+            "gc": 22,
             "puntos": 3,
-            "ppp": 0.43,
-            "victorias_pct": 14.29
+            "ppp": 0.38,
+            "victorias_pct": 12.5
           }
         },
         "Asteras Tripolis": {
@@ -908,28 +908,28 @@
             "victorias_pct": 0.0
           },
           "local": {
-            "pj": 8,
+            "pj": 9,
             "g": 1,
             "e": 3,
-            "p": 4,
-            "gf": 5,
-            "gc": 11,
+            "p": 5,
+            "gf": 6,
+            "gc": 13,
             "puntos": 6,
-            "ppp": 0.75,
-            "victorias_pct": 12.5
+            "ppp": 0.67,
+            "victorias_pct": 11.11
           }
         },
         "Kifisia": {
           "local": {
-            "pj": 6,
-            "g": 1,
-            "e": 3,
+            "pj": 8,
+            "g": 2,
+            "e": 4,
             "p": 2,
-            "gf": 8,
-            "gc": 8,
-            "puntos": 6,
-            "ppp": 1.0,
-            "victorias_pct": 16.67
+            "gf": 12,
+            "gc": 11,
+            "puntos": 10,
+            "ppp": 1.25,
+            "victorias_pct": 25.0
           },
           "visitante": {
             "pj": 7,
@@ -956,33 +956,33 @@
             "victorias_pct": 85.71
           },
           "local": {
-            "pj": 7,
-            "g": 7,
+            "pj": 8,
+            "g": 8,
             "e": 0,
             "p": 0,
-            "gf": 20,
-            "gc": 3,
-            "puntos": 21,
+            "gf": 23,
+            "gc": 4,
+            "puntos": 24,
             "ppp": 3.0,
             "victorias_pct": 100.0
           }
         }
       },
       "elo": {
-        "Iraklis 1908": 1466.8,
-        "AEK Athens": 1565.5,
-        "Aris": 1526.7,
-        "Kalamata": 1500.6,
-        "Atromitos": 1442.5,
-        "Olympiakos": 1579.7,
-        "Volos NFC": 1416.8,
-        "OFI": 1524.6,
-        "Levadiakos": 1441.2,
-        "PAOK": 1522.2,
-        "Asteras Tripolis": 1445.2,
-        "Panaitolikos": 1462.4,
-        "Kifisia": 1502.7,
-        "Panathinaikos": 1603.0
+        "Iraklis 1908": 1461.9,
+        "AEK Athens": 1574.0,
+        "Aris": 1526.3,
+        "Kalamata": 1493.0,
+        "Atromitos": 1427.8,
+        "Olympiakos": 1585.0,
+        "Volos NFC": 1415.8,
+        "OFI": 1533.3,
+        "Levadiakos": 1442.3,
+        "PAOK": 1531.7,
+        "Asteras Tripolis": 1435.7,
+        "Panaitolikos": 1457.1,
+        "Kifisia": 1508.1,
+        "Panathinaikos": 1607.9
       }
     },
     "NOR": {
@@ -1809,21 +1809,21 @@
     },
     "SUI": {
       "temporada": "2026/27",
-      "partidos": 102,
+      "partidos": 107,
       "equipos_discrepantes": [],
       "fechas_invalidas": [],
       "estado": "validado",
       "estadisticas": {
         "Lausanne-Sport": {
           "local": {
-            "pj": 8,
+            "pj": 9,
             "g": 0,
-            "e": 4,
+            "e": 5,
             "p": 4,
-            "gf": 13,
-            "gc": 20,
-            "puntos": 4,
-            "ppp": 0.5,
+            "gf": 15,
+            "gc": 22,
+            "puntos": 5,
+            "ppp": 0.56,
             "victorias_pct": 0.0
           },
           "visitante": {
@@ -1851,28 +1851,28 @@
             "victorias_pct": 11.11
           },
           "local": {
-            "pj": 8,
-            "g": 2,
+            "pj": 9,
+            "g": 3,
             "e": 3,
             "p": 3,
-            "gf": 12,
-            "gc": 17,
-            "puntos": 9,
-            "ppp": 1.12,
-            "victorias_pct": 25.0
+            "gf": 15,
+            "gc": 19,
+            "puntos": 12,
+            "ppp": 1.33,
+            "victorias_pct": 33.33
           }
         },
         "Servette": {
           "local": {
-            "pj": 8,
+            "pj": 9,
             "g": 3,
             "e": 3,
-            "p": 2,
-            "gf": 8,
-            "gc": 6,
+            "p": 3,
+            "gf": 9,
+            "gc": 8,
             "puntos": 12,
-            "ppp": 1.5,
-            "victorias_pct": 37.5
+            "ppp": 1.33,
+            "victorias_pct": 33.33
           },
           "visitante": {
             "pj": 9,
@@ -1923,15 +1923,15 @@
             "victorias_pct": 44.44
           },
           "visitante": {
-            "pj": 8,
+            "pj": 9,
             "g": 1,
             "e": 4,
-            "p": 3,
-            "gf": 12,
-            "gc": 18,
+            "p": 4,
+            "gf": 14,
+            "gc": 21,
             "puntos": 7,
-            "ppp": 0.88,
-            "victorias_pct": 12.5
+            "ppp": 0.78,
+            "victorias_pct": 11.11
           }
         },
         "FC Thun": {
@@ -1947,15 +1947,15 @@
             "victorias_pct": 44.44
           },
           "local": {
-            "pj": 8,
+            "pj": 9,
             "g": 1,
             "e": 3,
-            "p": 4,
+            "p": 5,
             "gf": 12,
-            "gc": 20,
+            "gc": 21,
             "puntos": 6,
-            "ppp": 0.75,
-            "victorias_pct": 12.5
+            "ppp": 0.67,
+            "victorias_pct": 11.11
           }
         },
         "Young Boys": {
@@ -1971,28 +1971,28 @@
             "victorias_pct": 66.67
           },
           "visitante": {
-            "pj": 8,
-            "g": 6,
+            "pj": 9,
+            "g": 7,
             "e": 2,
             "p": 0,
-            "gf": 21,
-            "gc": 8,
-            "puntos": 20,
-            "ppp": 2.5,
-            "victorias_pct": 75.0
+            "gf": 23,
+            "gc": 9,
+            "puntos": 23,
+            "ppp": 2.56,
+            "victorias_pct": 77.78
           }
         },
         "Sion": {
           "visitante": {
-            "pj": 8,
-            "g": 4,
+            "pj": 9,
+            "g": 5,
             "e": 2,
             "p": 2,
-            "gf": 19,
+            "gf": 20,
             "gc": 13,
-            "puntos": 14,
-            "ppp": 1.75,
-            "victorias_pct": 50.0
+            "puntos": 17,
+            "ppp": 1.89,
+            "victorias_pct": 55.56
           },
           "local": {
             "pj": 9,
@@ -2019,15 +2019,15 @@
             "victorias_pct": 88.89
           },
           "visitante": {
-            "pj": 8,
+            "pj": 9,
             "g": 5,
-            "e": 2,
+            "e": 3,
             "p": 1,
-            "gf": 19,
-            "gc": 13,
-            "puntos": 17,
-            "ppp": 2.12,
-            "victorias_pct": 62.5
+            "gf": 21,
+            "gc": 15,
+            "puntos": 18,
+            "ppp": 2.0,
+            "victorias_pct": 55.56
           }
         },
         "Vaduz": {
@@ -2043,15 +2043,15 @@
             "victorias_pct": 11.11
           },
           "local": {
-            "pj": 8,
+            "pj": 9,
             "g": 3,
-            "e": 1,
+            "e": 2,
             "p": 4,
-            "gf": 16,
-            "gc": 15,
-            "puntos": 10,
-            "ppp": 1.25,
-            "victorias_pct": 37.5
+            "gf": 18,
+            "gc": 17,
+            "puntos": 11,
+            "ppp": 1.22,
+            "victorias_pct": 33.33
           }
         },
         "St.Gallen": {
@@ -2067,15 +2067,15 @@
             "victorias_pct": 55.56
           },
           "visitante": {
-            "pj": 8,
+            "pj": 9,
             "g": 3,
-            "e": 1,
+            "e": 2,
             "p": 4,
-            "gf": 11,
-            "gc": 15,
-            "puntos": 10,
-            "ppp": 1.25,
-            "victorias_pct": 37.5
+            "gf": 13,
+            "gc": 17,
+            "puntos": 11,
+            "ppp": 1.22,
+            "victorias_pct": 33.33
           }
         },
         "Zürich": {
@@ -2104,38 +2104,38 @@
         }
       },
       "elo": {
-        "Grasshoppers": 1461.7,
-        "Lausanne-Sport": 1435.7,
+        "Grasshoppers": 1471.1,
+        "Lausanne-Sport": 1436.0,
         "Basel": 1453.8,
-        "Servette": 1476.4,
-        "FC Thun": 1471.2,
-        "Luzern": 1497.9,
-        "Sion": 1543.5,
-        "Young Boys": 1588.0,
-        "Vaduz": 1457.5,
-        "Lugano": 1589.7,
+        "Servette": 1467.9,
+        "FC Thun": 1461.6,
+        "Luzern": 1488.6,
+        "Sion": 1553.1,
+        "Young Boys": 1596.5,
+        "Vaduz": 1459.5,
+        "Lugano": 1587.7,
         "Zürich": 1519.4,
-        "St.Gallen": 1505.1
+        "St.Gallen": 1504.8
       }
     },
     "TUR": {
       "temporada": "2026/27",
-      "partidos": 134,
+      "partidos": 143,
       "equipos_discrepantes": [],
       "fechas_invalidas": [],
       "estado": "validado",
       "estadisticas": {
         "Galatasaray": {
           "local": {
-            "pj": 8,
+            "pj": 9,
             "g": 7,
-            "e": 1,
+            "e": 2,
             "p": 0,
-            "gf": 20,
-            "gc": 12,
-            "puntos": 22,
-            "ppp": 2.75,
-            "victorias_pct": 87.5
+            "gf": 21,
+            "gc": 13,
+            "puntos": 23,
+            "ppp": 2.56,
+            "victorias_pct": 77.78
           },
           "visitante": {
             "pj": 7,
@@ -2151,15 +2151,15 @@
         },
         "Çorum": {
           "visitante": {
-            "pj": 8,
+            "pj": 9,
             "g": 3,
             "e": 1,
-            "p": 4,
-            "gf": 17,
-            "gc": 19,
+            "p": 5,
+            "gf": 18,
+            "gc": 21,
             "puntos": 10,
-            "ppp": 1.25,
-            "victorias_pct": 37.5
+            "ppp": 1.11,
+            "victorias_pct": 33.33
           },
           "local": {
             "pj": 7,
@@ -2175,15 +2175,15 @@
         },
         "Kasımpaşa": {
           "local": {
-            "pj": 7,
+            "pj": 8,
             "g": 2,
-            "e": 5,
+            "e": 6,
             "p": 0,
             "gf": 12,
             "gc": 8,
-            "puntos": 11,
-            "ppp": 1.57,
-            "victorias_pct": 28.57
+            "puntos": 12,
+            "ppp": 1.5,
+            "victorias_pct": 25.0
           },
           "visitante": {
             "pj": 8,
@@ -2223,15 +2223,15 @@
         },
         "Konyaspor": {
           "local": {
-            "pj": 8,
-            "g": 3,
+            "pj": 9,
+            "g": 4,
             "e": 1,
             "p": 4,
-            "gf": 8,
+            "gf": 9,
             "gc": 11,
-            "puntos": 10,
-            "ppp": 1.25,
-            "victorias_pct": 37.5
+            "puntos": 13,
+            "ppp": 1.44,
+            "victorias_pct": 44.44
           },
           "visitante": {
             "pj": 7,
@@ -2247,15 +2247,15 @@
         },
         "Rizespor": {
           "visitante": {
-            "pj": 8,
+            "pj": 9,
             "g": 4,
             "e": 2,
-            "p": 2,
+            "p": 3,
             "gf": 12,
-            "gc": 8,
+            "gc": 11,
             "puntos": 14,
-            "ppp": 1.75,
-            "victorias_pct": 50.0
+            "ppp": 1.56,
+            "victorias_pct": 44.44
           },
           "local": {
             "pj": 7,
@@ -2271,39 +2271,39 @@
         },
         "Gaziantep FK": {
           "local": {
-            "pj": 7,
+            "pj": 8,
             "g": 0,
             "e": 2,
-            "p": 5,
-            "gf": 4,
-            "gc": 13,
+            "p": 6,
+            "gf": 5,
+            "gc": 16,
             "puntos": 2,
-            "ppp": 0.29,
+            "ppp": 0.25,
             "victorias_pct": 0.0
           },
           "visitante": {
-            "pj": 7,
+            "pj": 8,
             "g": 2,
-            "e": 0,
+            "e": 1,
             "p": 5,
-            "gf": 6,
-            "gc": 11,
-            "puntos": 6,
-            "ppp": 0.86,
-            "victorias_pct": 28.57
+            "gf": 7,
+            "gc": 12,
+            "puntos": 7,
+            "ppp": 0.88,
+            "victorias_pct": 25.0
           }
         },
         "Alanyaspor": {
           "visitante": {
-            "pj": 8,
+            "pj": 9,
             "g": 2,
-            "e": 2,
+            "e": 3,
             "p": 4,
-            "gf": 7,
-            "gc": 15,
-            "puntos": 8,
+            "gf": 8,
+            "gc": 16,
+            "puntos": 9,
             "ppp": 1.0,
-            "victorias_pct": 25.0
+            "victorias_pct": 22.22
           },
           "local": {
             "pj": 7,
@@ -2319,15 +2319,15 @@
         },
         "Gençlerbirliği": {
           "local": {
-            "pj": 8,
-            "g": 3,
+            "pj": 9,
+            "g": 4,
             "e": 3,
             "p": 2,
-            "gf": 12,
-            "gc": 7,
-            "puntos": 12,
-            "ppp": 1.5,
-            "victorias_pct": 37.5
+            "gf": 14,
+            "gc": 8,
+            "puntos": 15,
+            "ppp": 1.67,
+            "victorias_pct": 44.44
           },
           "visitante": {
             "pj": 7,
@@ -2343,15 +2343,15 @@
         },
         "Fenerbahçe": {
           "visitante": {
-            "pj": 8,
+            "pj": 9,
             "g": 3,
-            "e": 3,
+            "e": 4,
             "p": 2,
             "gf": 16,
             "gc": 8,
-            "puntos": 12,
-            "ppp": 1.5,
-            "victorias_pct": 37.5
+            "puntos": 13,
+            "ppp": 1.44,
+            "victorias_pct": 33.33
           },
           "local": {
             "pj": 7,
@@ -2367,15 +2367,15 @@
         },
         "İstanbul Başakşehir": {
           "local": {
-            "pj": 8,
+            "pj": 9,
             "g": 5,
-            "e": 2,
+            "e": 3,
             "p": 1,
-            "gf": 22,
-            "gc": 11,
-            "puntos": 17,
-            "ppp": 2.12,
-            "victorias_pct": 62.5
+            "gf": 23,
+            "gc": 12,
+            "puntos": 18,
+            "ppp": 2.0,
+            "victorias_pct": 55.56
           },
           "visitante": {
             "pj": 7,
@@ -2415,15 +2415,15 @@
         },
         "Amed": {
           "local": {
-            "pj": 8,
-            "g": 6,
+            "pj": 9,
+            "g": 7,
             "e": 1,
             "p": 1,
-            "gf": 20,
+            "gf": 23,
             "gc": 7,
-            "puntos": 19,
-            "ppp": 2.38,
-            "victorias_pct": 75.0
+            "puntos": 22,
+            "ppp": 2.44,
+            "victorias_pct": 77.78
           },
           "visitante": {
             "pj": 7,
@@ -2439,15 +2439,15 @@
         },
         "Erzurumspor FK": {
           "visitante": {
-            "pj": 7,
+            "pj": 8,
             "g": 1,
-            "e": 2,
+            "e": 3,
             "p": 4,
-            "gf": 5,
-            "gc": 13,
-            "puntos": 5,
-            "ppp": 0.71,
-            "victorias_pct": 14.29
+            "gf": 6,
+            "gc": 14,
+            "puntos": 6,
+            "ppp": 0.75,
+            "victorias_pct": 12.5
           },
           "local": {
             "pj": 8,
@@ -2463,38 +2463,38 @@
         },
         "Beşiktaş": {
           "local": {
-            "pj": 8,
-            "g": 7,
+            "pj": 9,
+            "g": 8,
             "e": 1,
             "p": 0,
-            "gf": 24,
+            "gf": 27,
             "gc": 6,
-            "puntos": 22,
-            "ppp": 2.75,
-            "victorias_pct": 87.5
+            "puntos": 25,
+            "ppp": 2.78,
+            "victorias_pct": 88.89
           },
           "visitante": {
-            "pj": 6,
-            "g": 2,
+            "pj": 7,
+            "g": 3,
             "e": 1,
             "p": 3,
-            "gf": 10,
-            "gc": 11,
-            "puntos": 7,
-            "ppp": 1.17,
-            "victorias_pct": 33.33
+            "gf": 13,
+            "gc": 12,
+            "puntos": 10,
+            "ppp": 1.43,
+            "victorias_pct": 42.86
           }
         },
         "Eyüpspor": {
           "visitante": {
-            "pj": 7,
+            "pj": 8,
             "g": 0,
             "e": 1,
-            "p": 6,
+            "p": 7,
             "gf": 1,
-            "gc": 20,
+            "gc": 21,
             "puntos": 1,
-            "ppp": 0.14,
+            "ppp": 0.12,
             "victorias_pct": 0.0
           },
           "local": {
@@ -2511,15 +2511,15 @@
         },
         "Samsunspor": {
           "local": {
-            "pj": 7,
+            "pj": 8,
             "g": 2,
-            "e": 1,
+            "e": 2,
             "p": 4,
-            "gf": 9,
-            "gc": 16,
-            "puntos": 7,
+            "gf": 10,
+            "gc": 17,
+            "puntos": 8,
             "ppp": 1.0,
-            "victorias_pct": 28.57
+            "victorias_pct": 25.0
           },
           "visitante": {
             "pj": 8,
@@ -2535,15 +2535,15 @@
         },
         "Göztepe": {
           "visitante": {
-            "pj": 8,
+            "pj": 9,
             "g": 4,
             "e": 3,
-            "p": 1,
+            "p": 2,
             "gf": 17,
-            "gc": 11,
+            "gc": 14,
             "puntos": 15,
-            "ppp": 1.88,
-            "victorias_pct": 50.0
+            "ppp": 1.67,
+            "victorias_pct": 44.44
           },
           "local": {
             "pj": 7,
@@ -2559,24 +2559,24 @@
         }
       },
       "elo": {
-        "Çorum": 1467.0,
-        "Galatasaray": 1590.4,
+        "Çorum": 1458.5,
+        "Galatasaray": 1585.2,
         "Trabzonspor": 1567.8,
-        "Kasımpaşa": 1540.1,
-        "Rizespor": 1516.6,
-        "Konyaspor": 1459.3,
-        "Alanyaspor": 1451.8,
-        "Gaziantep FK": 1426.8,
-        "Fenerbahçe": 1541.2,
-        "Gençlerbirliği": 1458.9,
+        "Kasımpaşa": 1538.4,
+        "Rizespor": 1509.5,
+        "Konyaspor": 1466.0,
+        "Alanyaspor": 1457.0,
+        "Gaziantep FK": 1421.3,
+        "Fenerbahçe": 1542.9,
+        "Gençlerbirliği": 1467.4,
         "Kocaelispor": 1534.1,
-        "İstanbul Başakşehir": 1515.9,
-        "Erzurumspor FK": 1462.8,
-        "Amed": 1543.3,
-        "Eyüpspor": 1402.2,
-        "Beşiktaş": 1549.3,
-        "Göztepe": 1516.1,
-        "Samsunspor": 1456.4
+        "İstanbul Başakşehir": 1512.8,
+        "Erzurumspor FK": 1466.0,
+        "Amed": 1550.8,
+        "Eyüpspor": 1395.4,
+        "Beşiktaş": 1564.7,
+        "Göztepe": 1508.6,
+        "Samsunspor": 1453.6
       }
     }
   }
