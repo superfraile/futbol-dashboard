@@ -16767,11 +16767,11 @@
       "ppp_rival": 1.21,
       "bonus_local": 0.0,
       "valoracion": 1.65,
-      "cuota": 1.3636363636363638,
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "consultada_en": "2026-12-21T12:59:37.635427+00:00",
-      "ultimo_cambio": "2026-12-21T09:56:27.440708+00:00",
+      "cuota": 1.3636363636363638,
+      "consultada_en": "2026-12-21T18:53:26.919273+00:00",
+      "ultimo_cambio": "2026-12-21T15:53:34.951260+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
@@ -16807,7 +16807,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.2222222222222223,
-      "consultada_en": "2026-12-21T12:58:58.875784+00:00",
+      "consultada_en": "2026-12-21T18:52:53.792175+00:00",
       "ultimo_cambio": "2026-12-21T08:44:28.045193+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16829,7 +16829,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.3636363636363638,
-      "consultada_en": "2026-12-21T12:58:58.879017+00:00",
+      "consultada_en": "2026-12-21T18:52:53.793986+00:00",
       "ultimo_cambio": "2026-12-21T08:45:12.804667+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16867,11 +16867,11 @@
           "ppp_rival": 1.21,
           "bonus_local": 0.0,
           "valoracion": 1.65,
-          "cuota": 1.3636363636363638,
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "consultada_en": "2026-12-21T12:59:37.635427+00:00",
-          "ultimo_cambio": "2026-12-21T09:56:27.440708+00:00",
+          "cuota": 1.3636363636363638,
+          "consultada_en": "2026-12-21T18:53:26.919273+00:00",
+          "ultimo_cambio": "2026-12-21T15:53:34.951260+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
@@ -16892,7 +16892,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.3636363636363638,
-          "consultada_en": "2026-12-21T12:58:58.879017+00:00",
+          "consultada_en": "2026-12-21T18:52:53.793986+00:00",
           "ultimo_cambio": "2026-12-21T08:45:12.804667+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16914,9 +16914,9 @@
     "TUR": "2026-12-21T05:40:10.717133+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-21T12:59:46.106399+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-21T18:53:33.457885+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 689,
+    "partidos_proveedor": 718,
     "candidatos": 6,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 3,
@@ -16938,17 +16938,6 @@
     },
     "propuestas_equivalencias_no_validadas": [
       {
-        "local": "Rio Ave FC",
-        "visitante": "Sport Lisboa e Benfica",
-        "posibles": [
-          [
-            0.698,
-            "Rio Ave",
-            "Benfica"
-          ]
-        ]
-      },
-      {
         "local": "Crystal Palace FC",
         "visitante": "Arsenal FC",
         "posibles": [
@@ -16962,9 +16951,9 @@
     ],
     "partidos_con_polled_at": 3,
     "antiguedad_comprobacion_minima_minutos": 0.1,
-    "antiguedad_comprobacion_maxima_minutos": 0.8,
-    "antiguedad_1x2_minima_minutos": 118.7,
-    "antiguedad_1x2_maxima_minutos": 256.1,
+    "antiguedad_comprobacion_maxima_minutos": 0.7,
+    "antiguedad_1x2_minima_minutos": 108.3,
+    "antiguedad_1x2_maxima_minutos": 609.9,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 9
   }
