@@ -16800,7 +16800,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.2222222222222223,
-      "consultada_en": "2026-12-22T01:21:50.261712+00:00",
+      "consultada_en": "2026-12-22T08:49:00.887094+00:00",
       "ultimo_cambio": "2026-12-21T08:44:28.045193+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16822,7 +16822,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.3636363636363638,
-      "consultada_en": "2026-12-22T01:21:50.267027+00:00",
+      "consultada_en": "2026-12-22T08:49:00.886722+00:00",
       "ultimo_cambio": "2026-12-21T08:45:12.804667+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16863,7 +16863,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.2222222222222223,
-          "consultada_en": "2026-12-22T01:21:50.261712+00:00",
+          "consultada_en": "2026-12-22T08:49:00.887094+00:00",
           "ultimo_cambio": "2026-12-21T08:44:28.045193+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16885,7 +16885,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.3636363636363638,
-          "consultada_en": "2026-12-22T01:21:50.267027+00:00",
+          "consultada_en": "2026-12-22T08:49:00.886722+00:00",
           "ultimo_cambio": "2026-12-21T08:45:12.804667+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16907,9 +16907,9 @@
     "TUR": "2026-12-21T05:40:10.717133+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-22T01:22:28.777734+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-22T08:49:12.135529+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 677,
+    "partidos_proveedor": 726,
     "candidatos": 6,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 2,
@@ -16943,11 +16943,11 @@
       }
     ],
     "partidos_con_polled_at": 2,
-    "antiguedad_comprobacion_minima_minutos": 0.6,
-    "antiguedad_comprobacion_maxima_minutos": 0.6,
-    "antiguedad_1x2_minima_minutos": 997.3,
-    "antiguedad_1x2_maxima_minutos": 998.8,
+    "antiguedad_comprobacion_minima_minutos": 0.2,
+    "antiguedad_comprobacion_maxima_minutos": 0.2,
+    "antiguedad_1x2_minima_minutos": 4.8,
+    "antiguedad_1x2_maxima_minutos": 1444.7,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 6
+    "cotizaciones_1x2_mas_de_60_minutos": 5
   }
 }
