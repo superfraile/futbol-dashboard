@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-22T12:42:39.911484+00:00",
+  "ultima_actualizacion": "2026-12-23T12:19:57.893542+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -2066,15 +2066,15 @@
       },
       {
         "equipo": "Sporting Clube de Portugal",
-        "pj": 14,
-        "g": 9,
+        "pj": 15,
+        "g": 10,
         "e": 3,
         "p": 2,
-        "gf": 31,
-        "gc": 15,
-        "puntos": 30,
+        "gf": 34,
+        "gc": 16,
+        "puntos": 33,
         "posicion": 3,
-        "ppp": 2.14
+        "ppp": 2.2
       },
       {
         "equipo": "CD Santa Clara",
@@ -2089,6 +2089,18 @@
         "ppp": 1.73
       },
       {
+        "equipo": "Sporting Clube de Braga",
+        "pj": 15,
+        "g": 7,
+        "e": 3,
+        "p": 5,
+        "gf": 22,
+        "gc": 19,
+        "puntos": 24,
+        "posicion": 5,
+        "ppp": 1.6
+      },
+      {
         "equipo": "Gil Vicente FC",
         "pj": 15,
         "g": 7,
@@ -2097,7 +2109,7 @@
         "gf": 15,
         "gc": 14,
         "puntos": 24,
-        "posicion": 5,
+        "posicion": 6,
         "ppp": 1.6
       },
       {
@@ -2109,32 +2121,20 @@
         "gf": 17,
         "gc": 13,
         "puntos": 23,
-        "posicion": 6,
+        "posicion": 7,
         "ppp": 1.53
       },
       {
-        "equipo": "Sporting Clube de Braga",
-        "pj": 14,
-        "g": 6,
-        "e": 3,
-        "p": 5,
-        "gf": 19,
-        "gc": 17,
-        "puntos": 21,
-        "posicion": 7,
-        "ppp": 1.5
-      },
-      {
         "equipo": "Académico de Viseu FC",
-        "pj": 14,
+        "pj": 15,
         "g": 6,
         "e": 3,
-        "p": 5,
-        "gf": 18,
-        "gc": 19,
+        "p": 6,
+        "gf": 20,
+        "gc": 22,
         "puntos": 21,
         "posicion": 8,
-        "ppp": 1.5
+        "ppp": 1.4
       },
       {
         "equipo": "FC Alverca",
@@ -2246,15 +2246,15 @@
       },
       {
         "equipo": "GD Estoril Praia",
-        "pj": 13,
+        "pj": 14,
         "g": 1,
         "e": 3,
-        "p": 9,
-        "gf": 8,
-        "gc": 23,
+        "p": 10,
+        "gf": 9,
+        "gc": 26,
         "puntos": 6,
         "posicion": 18,
-        "ppp": 0.46
+        "ppp": 0.43
       }
     ],
     "SWE": [
@@ -3006,7 +3006,7 @@
     {
       "liga": "POR",
       "equipo": "Sporting CP",
-      "elo": 1559.1,
+      "elo": 1564.2,
       "equipo_proveedor": "Sporting Clube de Portugal"
     },
     {
@@ -3018,7 +3018,7 @@
     {
       "liga": "POR",
       "equipo": "Braga",
-      "elo": 1510.3,
+      "elo": 1518.4,
       "equipo_proveedor": "Sporting Clube de Braga"
     },
     {
@@ -3047,18 +3047,6 @@
     }
   ],
   "partidos": [
-    {
-      "liga": "POR",
-      "fecha": "2026-12-22T18:45:00Z",
-      "local": "Sporting Clube de Braga",
-      "visitante": "Académico de Viseu FC"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2026-12-22T20:45:00Z",
-      "local": "Sporting Clube de Portugal",
-      "visitante": "GD Estoril Praia"
-    },
     {
       "liga": "GRE",
       "fecha": "2026-12-23T18:00:00+00:00",
@@ -3726,12 +3714,6 @@
       "visitante": "FC Bayern München"
     },
     {
-      "liga": "ESP",
-      "fecha": "2027-01-09T17:30:00Z",
-      "local": "Valencia CF",
-      "visitante": "Málaga CF"
-    },
-    {
       "liga": "NED",
       "fecha": "2027-01-09T17:45:00Z",
       "local": "PEC Zwolle",
@@ -3838,6 +3820,12 @@
       "fecha": "2027-01-10T15:15:00Z",
       "local": "RCD Espanyol de Barcelona",
       "visitante": "Real Betis Balompié"
+    },
+    {
+      "liga": "ESP",
+      "fecha": "2027-01-10T15:15:00Z",
+      "local": "Valencia CF",
+      "visitante": "Málaga CF"
     },
     {
       "liga": "POR",
@@ -4471,12 +4459,6 @@
     },
     {
       "liga": "NED",
-      "fecha": "2027-01-23T17:45:00Z",
-      "local": "Feyenoord Rotterdam",
-      "visitante": "PEC Zwolle"
-    },
-    {
-      "liga": "NED",
       "fecha": "2027-01-23T19:00:00Z",
       "local": "FC Twente '65",
       "visitante": "SC Heerenveen"
@@ -4516,12 +4498,6 @@
       "fecha": "2027-01-23T20:00:00Z",
       "local": "Brighton & Hove Albion FC",
       "visitante": "Manchester City FC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-01-23T20:00:00Z",
-      "local": "PSV",
-      "visitante": "ADO Den Haag"
     },
     {
       "liga": "ESP",
@@ -4652,12 +4628,6 @@
     {
       "liga": "NED",
       "fecha": "2027-01-24T13:30:00Z",
-      "local": "NEC",
-      "visitante": "Willem II Tilburg"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-01-24T13:30:00Z",
       "local": "Sparta Rotterdam",
       "visitante": "FC Groningen"
     },
@@ -4706,8 +4676,8 @@
     {
       "liga": "NED",
       "fecha": "2027-01-24T15:45:00Z",
-      "local": "AZ",
-      "visitante": "FC Utrecht"
+      "local": "NEC",
+      "visitante": "Willem II Tilburg"
     },
     {
       "liga": "FRA",
@@ -5160,6 +5130,12 @@
       "visitante": "Manchester United FC"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-02-05T17:45:00Z",
+      "local": "FC Twente '65",
+      "visitante": "Sparta Rotterdam"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-05T19:30:00+00:00",
       "local": "SV Werder Bremen",
@@ -5218,12 +5194,6 @@
       "fecha": "2027-02-06T00:00:00Z",
       "local": "AJ Auxerre",
       "visitante": "AS Monaco FC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-06T00:00:00Z",
-      "local": "FC Twente '65",
-      "visitante": "Sparta Rotterdam"
     },
     {
       "liga": "GER",
@@ -5484,10 +5454,22 @@
       "visitante": "Casa Pia AC"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-02-07T13:30:00Z",
+      "local": "Feyenoord Rotterdam",
+      "visitante": "PEC Zwolle"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-07T14:30:00+00:00",
       "local": "FC Bayern München",
       "visitante": "SV 07 Elversberg"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-07T15:45:00Z",
+      "local": "AZ",
+      "visitante": "FC Utrecht"
     },
     {
       "liga": "GER",
@@ -5500,6 +5482,18 @@
       "fecha": "2027-02-07T19:45:00Z",
       "local": "Paris Saint-Germain FC",
       "visitante": "Olympique de Marseille"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-09T19:00:00Z",
+      "local": "NEC",
+      "visitante": "Sparta Rotterdam"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-10T19:00:00Z",
+      "local": "PSV",
+      "visitante": "ADO Den Haag"
     },
     {
       "liga": "ENG",
@@ -5562,6 +5556,12 @@
       "visitante": "Arsenal FC"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-02-12T19:00:00Z",
+      "local": "SC Cambuur-Leeuwarden",
+      "visitante": "FC Utrecht"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-12T19:30:00+00:00",
       "local": "SV 07 Elversberg",
@@ -5622,60 +5622,6 @@
       "visitante": "Racing Club de Lens"
     },
     {
-      "liga": "NED",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "Telstar 1963",
-      "visitante": "SC Heerenveen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "Fortuna Sittard",
-      "visitante": "ADO Den Haag"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "Feyenoord Rotterdam",
-      "visitante": "NEC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "SC Cambuur-Leeuwarden",
-      "visitante": "FC Utrecht"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "PSV",
-      "visitante": "FC Twente '65"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "FC Groningen",
-      "visitante": "AZ"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "Go Ahead Eagles",
-      "visitante": "PEC Zwolle"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "SBV Excelsior",
-      "visitante": "AFC Ajax"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "Willem II Tilburg",
-      "visitante": "Sparta Rotterdam"
-    },
-    {
       "liga": "GER",
       "fecha": "2027-02-13T14:30:00+00:00",
       "local": "Borussia Dortmund",
@@ -5706,10 +5652,34 @@
       "visitante": "FC Bayern München"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-02-13T15:30:00Z",
+      "local": "Feyenoord Rotterdam",
+      "visitante": "NEC"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-13T17:30:00+00:00",
       "local": "1. FC Köln",
       "visitante": "Hamburger SV"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-13T17:45:00Z",
+      "local": "FC Groningen",
+      "visitante": "AZ"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-13T19:00:00Z",
+      "local": "PSV",
+      "visitante": "FC Twente '65"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-13T20:00:00Z",
+      "local": "Fortuna Sittard",
+      "visitante": "ADO Den Haag"
     },
     {
       "liga": "ESP",
@@ -5886,16 +5856,46 @@
       "visitante": "CD Santa Clara"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-02-14T11:15:00Z",
+      "local": "Go Ahead Eagles",
+      "visitante": "PEC Zwolle"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-14T13:30:00Z",
+      "local": "SBV Excelsior",
+      "visitante": "AFC Ajax"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-14T13:30:00Z",
+      "local": "Willem II Tilburg",
+      "visitante": "Sparta Rotterdam"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-14T14:30:00+00:00",
       "local": "FC Augsburg",
       "visitante": "SV Werder Bremen"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-02-14T15:45:00Z",
+      "local": "Telstar 1963",
+      "visitante": "SC Heerenveen"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-14T16:30:00+00:00",
       "local": "SC Freiburg",
       "visitante": "Eintracht Frankfurt"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-19T19:00:00Z",
+      "local": "PEC Zwolle",
+      "visitante": "FC Groningen"
     },
     {
       "liga": "GER",
@@ -5956,60 +5956,6 @@
       "fecha": "2027-02-20T00:00:00Z",
       "local": "Racing Club de Lens",
       "visitante": "ES Troyes AC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-20T00:00:00Z",
-      "local": "NEC",
-      "visitante": "Sparta Rotterdam"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-20T00:00:00Z",
-      "local": "Feyenoord Rotterdam",
-      "visitante": "Telstar 1963"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-20T00:00:00Z",
-      "local": "FC Utrecht",
-      "visitante": "ADO Den Haag"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-20T00:00:00Z",
-      "local": "AZ",
-      "visitante": "Fortuna Sittard"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-20T00:00:00Z",
-      "local": "SC Heerenveen",
-      "visitante": "Willem II Tilburg"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-20T00:00:00Z",
-      "local": "PEC Zwolle",
-      "visitante": "FC Groningen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-20T00:00:00Z",
-      "local": "AFC Ajax",
-      "visitante": "Go Ahead Eagles"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-20T00:00:00Z",
-      "local": "PSV",
-      "visitante": "SC Cambuur-Leeuwarden"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-20T00:00:00Z",
-      "local": "FC Twente '65",
-      "visitante": "SBV Excelsior"
     },
     {
       "liga": "GER",
@@ -6096,10 +6042,34 @@
       "visitante": "Aston Villa FC"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-02-20T15:30:00Z",
+      "local": "PSV",
+      "visitante": "SC Cambuur-Leeuwarden"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-20T17:30:00+00:00",
       "local": "Eintracht Frankfurt",
       "visitante": "RB Leipzig"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-20T17:45:00Z",
+      "local": "Feyenoord Rotterdam",
+      "visitante": "Telstar 1963"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-20T19:00:00Z",
+      "local": "FC Twente '65",
+      "visitante": "SBV Excelsior"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-20T20:00:00Z",
+      "local": "SC Heerenveen",
+      "visitante": "Willem II Tilburg"
     },
     {
       "liga": "ESP",
@@ -6276,10 +6246,28 @@
       "visitante": "CD Nacional"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-02-21T11:15:00Z",
+      "local": "FC Utrecht",
+      "visitante": "ADO Den Haag"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-21T13:30:00Z",
+      "local": "AFC Ajax",
+      "visitante": "Go Ahead Eagles"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-21T14:30:00+00:00",
       "local": "Borussia Mönchengladbach",
       "visitante": "1. FC Köln"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-21T15:45:00Z",
+      "local": "AZ",
+      "visitante": "Fortuna Sittard"
     },
     {
       "liga": "GER",
@@ -6292,6 +6280,12 @@
       "fecha": "2027-02-21T18:30:00+00:00",
       "local": "Bayer 04 Leverkusen",
       "visitante": "1. FSV Mainz 05"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-26T19:00:00Z",
+      "local": "Fortuna Sittard",
+      "visitante": "FC Utrecht"
     },
     {
       "liga": "FRA",
@@ -6340,60 +6334,6 @@
       "fecha": "2027-02-27T00:00:00Z",
       "local": "Le Mans FC",
       "visitante": "Paris FC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-27T00:00:00Z",
-      "local": "Sparta Rotterdam",
-      "visitante": "PSV"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-27T00:00:00Z",
-      "local": "NEC",
-      "visitante": "AZ"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-27T00:00:00Z",
-      "local": "SC Cambuur-Leeuwarden",
-      "visitante": "PEC Zwolle"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-27T00:00:00Z",
-      "local": "SBV Excelsior",
-      "visitante": "SC Heerenveen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-27T00:00:00Z",
-      "local": "ADO Den Haag",
-      "visitante": "FC Twente '65"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-27T00:00:00Z",
-      "local": "AFC Ajax",
-      "visitante": "Feyenoord Rotterdam"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-27T00:00:00Z",
-      "local": "Willem II Tilburg",
-      "visitante": "FC Groningen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-27T00:00:00Z",
-      "local": "Fortuna Sittard",
-      "visitante": "FC Utrecht"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-02-27T00:00:00Z",
-      "local": "Telstar 1963",
-      "visitante": "Go Ahead Eagles"
     },
     {
       "liga": "GER",
@@ -6508,6 +6448,30 @@
       "fecha": "2027-02-27T15:00:00Z",
       "local": "Hull City AFC",
       "visitante": "Manchester City FC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-27T15:30:00Z",
+      "local": "SBV Excelsior",
+      "visitante": "SC Heerenveen"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-27T17:45:00Z",
+      "local": "Telstar 1963",
+      "visitante": "Go Ahead Eagles"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-27T19:00:00Z",
+      "local": "ADO Den Haag",
+      "visitante": "FC Twente '65"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-27T20:00:00Z",
+      "local": "Willem II Tilburg",
+      "visitante": "FC Groningen"
     },
     {
       "liga": "ESP",
@@ -6682,6 +6646,30 @@
       "fecha": "2027-02-28T00:00:00Z",
       "local": "Académico de Viseu FC",
       "visitante": "CF Estrela da Amadora"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-28T11:15:00Z",
+      "local": "Sparta Rotterdam",
+      "visitante": "PSV"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-28T13:30:00Z",
+      "local": "SC Cambuur-Leeuwarden",
+      "visitante": "PEC Zwolle"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-28T13:30:00Z",
+      "local": "AFC Ajax",
+      "visitante": "Feyenoord Rotterdam"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-02-28T15:45:00Z",
+      "local": "NEC",
+      "visitante": "AZ"
     },
     {
       "liga": "FRA",
@@ -6804,6 +6792,12 @@
       "visitante": "Coventry City FC"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-03-05T19:00:00Z",
+      "local": "Go Ahead Eagles",
+      "visitante": "SBV Excelsior"
+    },
+    {
       "liga": "FRA",
       "fecha": "2027-03-06T00:00:00Z",
       "local": "Le Havre AC",
@@ -6858,60 +6852,6 @@
       "visitante": "Olympique de Marseille"
     },
     {
-      "liga": "NED",
-      "fecha": "2027-03-06T00:00:00Z",
-      "local": "FC Twente '65",
-      "visitante": "AZ"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-06T00:00:00Z",
-      "local": "Feyenoord Rotterdam",
-      "visitante": "SC Heerenveen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-06T00:00:00Z",
-      "local": "Go Ahead Eagles",
-      "visitante": "SBV Excelsior"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-06T00:00:00Z",
-      "local": "PSV",
-      "visitante": "FC Utrecht"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-06T00:00:00Z",
-      "local": "ADO Den Haag",
-      "visitante": "AFC Ajax"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-06T00:00:00Z",
-      "local": "FC Groningen",
-      "visitante": "Telstar 1963"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-06T00:00:00Z",
-      "local": "PEC Zwolle",
-      "visitante": "Willem II Tilburg"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-06T00:00:00Z",
-      "local": "Fortuna Sittard",
-      "visitante": "NEC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-06T00:00:00Z",
-      "local": "Sparta Rotterdam",
-      "visitante": "SC Cambuur-Leeuwarden"
-    },
-    {
       "liga": "GER",
       "fecha": "2027-03-06T14:30:00+00:00",
       "local": "Borussia Dortmund",
@@ -6964,6 +6904,30 @@
       "fecha": "2027-03-06T14:30:00+00:00",
       "local": "SC Paderborn 07",
       "visitante": "Borussia Mönchengladbach"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-06T15:30:00Z",
+      "local": "PSV",
+      "visitante": "FC Utrecht"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-06T17:45:00Z",
+      "local": "FC Twente '65",
+      "visitante": "AZ"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-06T19:00:00Z",
+      "local": "FC Groningen",
+      "visitante": "Telstar 1963"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-06T20:00:00Z",
+      "local": "Feyenoord Rotterdam",
+      "visitante": "SC Heerenveen"
     },
     {
       "liga": "ESP",
@@ -7140,6 +7104,36 @@
       "visitante": "Académico de Viseu FC"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-03-07T11:15:00Z",
+      "local": "ADO Den Haag",
+      "visitante": "AFC Ajax"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-07T13:30:00Z",
+      "local": "PEC Zwolle",
+      "visitante": "Willem II Tilburg"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-07T13:30:00Z",
+      "local": "Sparta Rotterdam",
+      "visitante": "SC Cambuur-Leeuwarden"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-07T15:45:00Z",
+      "local": "Fortuna Sittard",
+      "visitante": "NEC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-12T19:00:00Z",
+      "local": "SC Heerenveen",
+      "visitante": "Fortuna Sittard"
+    },
+    {
       "liga": "FRA",
       "fecha": "2027-03-13T00:00:00Z",
       "local": "OGC Nice",
@@ -7192,60 +7186,6 @@
       "fecha": "2027-03-13T00:00:00Z",
       "local": "Olympique Lyonnais",
       "visitante": "ES Troyes AC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-13T00:00:00Z",
-      "local": "AFC Ajax",
-      "visitante": "PEC Zwolle"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-13T00:00:00Z",
-      "local": "SC Cambuur-Leeuwarden",
-      "visitante": "ADO Den Haag"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-13T00:00:00Z",
-      "local": "SBV Excelsior",
-      "visitante": "NEC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-13T00:00:00Z",
-      "local": "Go Ahead Eagles",
-      "visitante": "Feyenoord Rotterdam"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-13T00:00:00Z",
-      "local": "Telstar 1963",
-      "visitante": "PSV"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-13T00:00:00Z",
-      "local": "AZ",
-      "visitante": "Sparta Rotterdam"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-13T00:00:00Z",
-      "local": "Willem II Tilburg",
-      "visitante": "FC Twente '65"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-13T00:00:00Z",
-      "local": "FC Utrecht",
-      "visitante": "FC Groningen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-13T00:00:00Z",
-      "local": "SC Heerenveen",
-      "visitante": "Fortuna Sittard"
     },
     {
       "liga": "GER",
@@ -7360,6 +7300,24 @@
       "fecha": "2027-03-13T15:00:00Z",
       "local": "Sunderland AFC",
       "visitante": "Brentford FC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-13T15:30:00Z",
+      "local": "FC Utrecht",
+      "visitante": "FC Groningen"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-13T17:45:00Z",
+      "local": "Go Ahead Eagles",
+      "visitante": "Feyenoord Rotterdam"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-13T20:00:00Z",
+      "local": "Telstar 1963",
+      "visitante": "PSV"
     },
     {
       "liga": "ESP",
@@ -7536,6 +7494,42 @@
       "visitante": "GD Estoril Praia"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-03-14T11:15:00Z",
+      "local": "SC Cambuur-Leeuwarden",
+      "visitante": "ADO Den Haag"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-14T13:30:00Z",
+      "local": "SBV Excelsior",
+      "visitante": "NEC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-14T13:30:00Z",
+      "local": "AZ",
+      "visitante": "Sparta Rotterdam"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-14T15:45:00Z",
+      "local": "AFC Ajax",
+      "visitante": "PEC Zwolle"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-14T19:00:00Z",
+      "local": "Willem II Tilburg",
+      "visitante": "FC Twente '65"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-19T19:00:00Z",
+      "local": "FC Utrecht",
+      "visitante": "Sparta Rotterdam"
+    },
+    {
       "liga": "FRA",
       "fecha": "2027-03-20T00:00:00Z",
       "local": "Angers SCO",
@@ -7582,60 +7576,6 @@
       "fecha": "2027-03-20T00:00:00Z",
       "local": "FC Lorient",
       "visitante": "OGC Nice"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-20T00:00:00Z",
-      "local": "FC Utrecht",
-      "visitante": "Sparta Rotterdam"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-20T00:00:00Z",
-      "local": "Feyenoord Rotterdam",
-      "visitante": "SC Cambuur-Leeuwarden"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-20T00:00:00Z",
-      "local": "AZ",
-      "visitante": "SBV Excelsior"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-20T00:00:00Z",
-      "local": "PEC Zwolle",
-      "visitante": "SC Heerenveen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-20T00:00:00Z",
-      "local": "Telstar 1963",
-      "visitante": "Fortuna Sittard"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-20T00:00:00Z",
-      "local": "NEC",
-      "visitante": "AFC Ajax"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-20T00:00:00Z",
-      "local": "FC Groningen",
-      "visitante": "PSV"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-20T00:00:00Z",
-      "local": "ADO Den Haag",
-      "visitante": "Willem II Tilburg"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-03-20T00:00:00Z",
-      "local": "FC Twente '65",
-      "visitante": "Go Ahead Eagles"
     },
     {
       "liga": "GER",
@@ -7750,6 +7690,30 @@
       "fecha": "2027-03-20T15:00:00Z",
       "local": "Newcastle United FC",
       "visitante": "Leeds United FC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-20T15:30:00Z",
+      "local": "ADO Den Haag",
+      "visitante": "Willem II Tilburg"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-20T17:45:00Z",
+      "local": "Telstar 1963",
+      "visitante": "Fortuna Sittard"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-20T19:00:00Z",
+      "local": "FC Groningen",
+      "visitante": "PSV"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-20T20:00:00Z",
+      "local": "PEC Zwolle",
+      "visitante": "SC Heerenveen"
     },
     {
       "liga": "ESP",
@@ -7924,6 +7888,30 @@
       "fecha": "2027-03-21T00:00:00Z",
       "local": "FC Famalicão",
       "visitante": "Sporting Clube de Braga"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-21T11:15:00Z",
+      "local": "Feyenoord Rotterdam",
+      "visitante": "SC Cambuur-Leeuwarden"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-21T13:30:00Z",
+      "local": "AZ",
+      "visitante": "SBV Excelsior"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-21T13:30:00Z",
+      "local": "FC Twente '65",
+      "visitante": "Go Ahead Eagles"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-03-21T15:45:00Z",
+      "local": "NEC",
+      "visitante": "AFC Ajax"
     },
     {
       "liga": "FRA",
@@ -7986,60 +7974,6 @@
       "visitante": "Olympique Lyonnais"
     },
     {
-      "liga": "NED",
-      "fecha": "2027-04-03T00:00:00Z",
-      "local": "PSV",
-      "visitante": "AZ"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-03T00:00:00Z",
-      "local": "Fortuna Sittard",
-      "visitante": "Feyenoord Rotterdam"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-03T00:00:00Z",
-      "local": "SC Heerenveen",
-      "visitante": "FC Groningen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-03T00:00:00Z",
-      "local": "AFC Ajax",
-      "visitante": "FC Twente '65"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-03T00:00:00Z",
-      "local": "SC Cambuur-Leeuwarden",
-      "visitante": "Telstar 1963"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-03T00:00:00Z",
-      "local": "SBV Excelsior",
-      "visitante": "PEC Zwolle"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-03T00:00:00Z",
-      "local": "Sparta Rotterdam",
-      "visitante": "ADO Den Haag"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-03T00:00:00Z",
-      "local": "Go Ahead Eagles",
-      "visitante": "NEC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-03T00:00:00Z",
-      "local": "Willem II Tilburg",
-      "visitante": "FC Utrecht"
-    },
-    {
       "liga": "GER",
       "fecha": "2027-04-03T13:30:00+00:00",
       "local": "FC Bayern München",
@@ -8092,6 +8026,36 @@
       "fecha": "2027-04-03T13:30:00+00:00",
       "local": "SV 07 Elversberg",
       "visitante": "1. FC Köln"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-03T14:30:00Z",
+      "local": "Fortuna Sittard",
+      "visitante": "Feyenoord Rotterdam"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-03T16:45:00Z",
+      "local": "Go Ahead Eagles",
+      "visitante": "NEC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-03T18:00:00Z",
+      "local": "PSV",
+      "visitante": "AZ"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-03T18:00:00Z",
+      "local": "SC Cambuur-Leeuwarden",
+      "visitante": "Telstar 1963"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-03T19:00:00Z",
+      "local": "SBV Excelsior",
+      "visitante": "PEC Zwolle"
     },
     {
       "liga": "ESP",
@@ -8268,6 +8232,36 @@
       "visitante": "CF Estrela da Amadora"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-04-04T10:15:00Z",
+      "local": "Willem II Tilburg",
+      "visitante": "FC Utrecht"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-04T12:30:00Z",
+      "local": "SC Heerenveen",
+      "visitante": "FC Groningen"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-04T12:30:00Z",
+      "local": "Sparta Rotterdam",
+      "visitante": "ADO Den Haag"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-04T14:45:00Z",
+      "local": "AFC Ajax",
+      "visitante": "FC Twente '65"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-09T18:00:00Z",
+      "local": "FC Groningen",
+      "visitante": "SBV Excelsior"
+    },
+    {
       "liga": "FRA",
       "fecha": "2027-04-10T00:00:00Z",
       "local": "FC Lorient",
@@ -8320,60 +8314,6 @@
       "fecha": "2027-04-10T00:00:00Z",
       "local": "OGC Nice",
       "visitante": "Paris FC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-10T00:00:00Z",
-      "local": "ADO Den Haag",
-      "visitante": "Feyenoord Rotterdam"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-10T00:00:00Z",
-      "local": "SC Cambuur-Leeuwarden",
-      "visitante": "Fortuna Sittard"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-10T00:00:00Z",
-      "local": "NEC",
-      "visitante": "SC Heerenveen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-10T00:00:00Z",
-      "local": "FC Groningen",
-      "visitante": "SBV Excelsior"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-10T00:00:00Z",
-      "local": "Willem II Tilburg",
-      "visitante": "AZ"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-10T00:00:00Z",
-      "local": "FC Utrecht",
-      "visitante": "AFC Ajax"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-10T00:00:00Z",
-      "local": "Telstar 1963",
-      "visitante": "FC Twente '65"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-10T00:00:00Z",
-      "local": "PEC Zwolle",
-      "visitante": "PSV"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-10T00:00:00Z",
-      "local": "Sparta Rotterdam",
-      "visitante": "Go Ahead Eagles"
     },
     {
       "liga": "GER",
@@ -8488,6 +8428,24 @@
       "fecha": "2027-04-10T14:00:00Z",
       "local": "Aston Villa FC",
       "visitante": "Brighton & Hove Albion FC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-10T14:30:00Z",
+      "local": "SC Cambuur-Leeuwarden",
+      "visitante": "Fortuna Sittard"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-10T16:45:00Z",
+      "local": "PEC Zwolle",
+      "visitante": "PSV"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-10T19:00:00Z",
+      "local": "Sparta Rotterdam",
+      "visitante": "Go Ahead Eagles"
     },
     {
       "liga": "ESP",
@@ -8662,6 +8620,36 @@
       "fecha": "2027-04-11T00:00:00Z",
       "local": "GD Estoril Praia",
       "visitante": "Gil Vicente FC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-11T10:15:00Z",
+      "local": "ADO Den Haag",
+      "visitante": "Feyenoord Rotterdam"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-11T12:30:00Z",
+      "local": "NEC",
+      "visitante": "SC Heerenveen"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-11T12:30:00Z",
+      "local": "FC Utrecht",
+      "visitante": "AFC Ajax"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-11T14:45:00Z",
+      "local": "Willem II Tilburg",
+      "visitante": "AZ"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-11T18:00:00Z",
+      "local": "Telstar 1963",
+      "visitante": "FC Twente '65"
     },
     {
       "liga": "FRA",
@@ -9064,6 +9052,12 @@
       "fecha": "2027-04-21T00:00:00Z",
       "local": "RCD Espanyol de Barcelona",
       "visitante": "Real Sociedad de Fútbol"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-23T18:00:00Z",
+      "local": "FC Twente '65",
+      "visitante": "NEC"
     },
     {
       "liga": "FRA",
@@ -9120,60 +9114,6 @@
       "visitante": "Stade Rennais FC 1901"
     },
     {
-      "liga": "NED",
-      "fecha": "2027-04-24T00:00:00Z",
-      "local": "FC Twente '65",
-      "visitante": "NEC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-24T00:00:00Z",
-      "local": "SC Heerenveen",
-      "visitante": "ADO Den Haag"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-24T00:00:00Z",
-      "local": "SBV Excelsior",
-      "visitante": "Willem II Tilburg"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-24T00:00:00Z",
-      "local": "Go Ahead Eagles",
-      "visitante": "FC Utrecht"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-24T00:00:00Z",
-      "local": "AZ",
-      "visitante": "SC Cambuur-Leeuwarden"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-24T00:00:00Z",
-      "local": "PEC Zwolle",
-      "visitante": "Telstar 1963"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-24T00:00:00Z",
-      "local": "Fortuna Sittard",
-      "visitante": "FC Groningen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-24T00:00:00Z",
-      "local": "Feyenoord Rotterdam",
-      "visitante": "Sparta Rotterdam"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-04-24T00:00:00Z",
-      "local": "PSV",
-      "visitante": "AFC Ajax"
-    },
-    {
       "liga": "GER",
       "fecha": "2027-04-24T13:30:00+00:00",
       "local": "Borussia Dortmund",
@@ -9286,6 +9226,30 @@
       "fecha": "2027-04-24T14:00:00Z",
       "local": "Leeds United FC",
       "visitante": "Liverpool FC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-24T14:30:00Z",
+      "local": "AZ",
+      "visitante": "SC Cambuur-Leeuwarden"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-24T16:45:00Z",
+      "local": "Fortuna Sittard",
+      "visitante": "FC Groningen"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-24T18:00:00Z",
+      "local": "Feyenoord Rotterdam",
+      "visitante": "Sparta Rotterdam"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-24T19:00:00Z",
+      "local": "PEC Zwolle",
+      "visitante": "Telstar 1963"
     },
     {
       "liga": "ITA",
@@ -9402,6 +9366,36 @@
       "visitante": "Moreirense FC"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-04-25T10:15:00Z",
+      "local": "Go Ahead Eagles",
+      "visitante": "FC Utrecht"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-25T12:30:00Z",
+      "local": "SBV Excelsior",
+      "visitante": "Willem II Tilburg"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-25T12:30:00Z",
+      "local": "PSV",
+      "visitante": "AFC Ajax"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-25T14:45:00Z",
+      "local": "SC Heerenveen",
+      "visitante": "ADO Den Haag"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-04-30T18:00:00Z",
+      "local": "SBV Excelsior",
+      "visitante": "SC Cambuur-Leeuwarden"
+    },
+    {
       "liga": "FRA",
       "fecha": "2027-05-01T00:00:00Z",
       "local": "RC Strasbourg Alsace",
@@ -9454,60 +9448,6 @@
       "fecha": "2027-05-01T00:00:00Z",
       "local": "Toulouse FC",
       "visitante": "Olympique de Marseille"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-01T00:00:00Z",
-      "local": "Go Ahead Eagles",
-      "visitante": "PSV"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-01T00:00:00Z",
-      "local": "SC Heerenveen",
-      "visitante": "FC Utrecht"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-01T00:00:00Z",
-      "local": "Sparta Rotterdam",
-      "visitante": "FC Twente '65"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-01T00:00:00Z",
-      "local": "FC Groningen",
-      "visitante": "ADO Den Haag"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-01T00:00:00Z",
-      "local": "NEC",
-      "visitante": "PEC Zwolle"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-01T00:00:00Z",
-      "local": "AFC Ajax",
-      "visitante": "Fortuna Sittard"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-01T00:00:00Z",
-      "local": "SBV Excelsior",
-      "visitante": "SC Cambuur-Leeuwarden"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-01T00:00:00Z",
-      "local": "Telstar 1963",
-      "visitante": "AZ"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-01T00:00:00Z",
-      "local": "Feyenoord Rotterdam",
-      "visitante": "Willem II Tilburg"
     },
     {
       "liga": "ENG",
@@ -9568,6 +9508,30 @@
       "fecha": "2027-05-01T14:00:00Z",
       "local": "Ipswich Town FC",
       "visitante": "Leeds United FC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-01T14:30:00Z",
+      "local": "Feyenoord Rotterdam",
+      "visitante": "Willem II Tilburg"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-01T16:45:00Z",
+      "local": "SC Heerenveen",
+      "visitante": "FC Utrecht"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-01T18:00:00Z",
+      "local": "Go Ahead Eagles",
+      "visitante": "PSV"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-01T19:00:00Z",
+      "local": "NEC",
+      "visitante": "PEC Zwolle"
     },
     {
       "liga": "ESP",
@@ -9744,6 +9708,30 @@
       "visitante": "Rio Ave FC"
     },
     {
+      "liga": "NED",
+      "fecha": "2027-05-02T10:15:00Z",
+      "local": "Telstar 1963",
+      "visitante": "AZ"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-02T12:30:00Z",
+      "local": "Sparta Rotterdam",
+      "visitante": "FC Twente '65"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-02T12:30:00Z",
+      "local": "FC Groningen",
+      "visitante": "ADO Den Haag"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-02T14:45:00Z",
+      "local": "AFC Ajax",
+      "visitante": "Fortuna Sittard"
+    },
+    {
       "liga": "FRA",
       "fecha": "2027-05-08T00:00:00Z",
       "local": "Paris FC",
@@ -9790,60 +9778,6 @@
       "fecha": "2027-05-08T00:00:00Z",
       "local": "OGC Nice",
       "visitante": "Olympique de Marseille"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-08T00:00:00Z",
-      "local": "PSV",
-      "visitante": "SBV Excelsior"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-08T00:00:00Z",
-      "local": "FC Utrecht",
-      "visitante": "Feyenoord Rotterdam"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-08T00:00:00Z",
-      "local": "FC Twente '65",
-      "visitante": "FC Groningen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-08T00:00:00Z",
-      "local": "PEC Zwolle",
-      "visitante": "Sparta Rotterdam"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-08T00:00:00Z",
-      "local": "Fortuna Sittard",
-      "visitante": "Go Ahead Eagles"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-08T00:00:00Z",
-      "local": "SC Cambuur-Leeuwarden",
-      "visitante": "SC Heerenveen"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-08T00:00:00Z",
-      "local": "AZ",
-      "visitante": "AFC Ajax"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-08T00:00:00Z",
-      "local": "ADO Den Haag",
-      "visitante": "NEC"
-    },
-    {
-      "liga": "NED",
-      "fecha": "2027-05-08T00:00:00Z",
-      "local": "Willem II Tilburg",
-      "visitante": "Telstar 1963"
     },
     {
       "liga": "GER",
@@ -9958,6 +9892,36 @@
       "fecha": "2027-05-08T14:00:00Z",
       "local": "AFC Bournemouth",
       "visitante": "Manchester United FC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-08T14:30:00Z",
+      "local": "ADO Den Haag",
+      "visitante": "NEC"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-08T16:45:00Z",
+      "local": "PEC Zwolle",
+      "visitante": "Sparta Rotterdam"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-08T18:00:00Z",
+      "local": "PSV",
+      "visitante": "SBV Excelsior"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-08T18:00:00Z",
+      "local": "Willem II Tilburg",
+      "visitante": "Telstar 1963"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-08T19:00:00Z",
+      "local": "Fortuna Sittard",
+      "visitante": "Go Ahead Eagles"
     },
     {
       "liga": "ESP",
@@ -10132,6 +10096,30 @@
       "fecha": "2027-05-09T00:00:00Z",
       "local": "CD Nacional",
       "visitante": "FC Porto"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-09T10:15:00Z",
+      "local": "FC Utrecht",
+      "visitante": "Feyenoord Rotterdam"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-09T12:30:00Z",
+      "local": "SC Cambuur-Leeuwarden",
+      "visitante": "SC Heerenveen"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-09T12:30:00Z",
+      "local": "AZ",
+      "visitante": "AFC Ajax"
+    },
+    {
+      "liga": "NED",
+      "fecha": "2027-05-09T14:45:00Z",
+      "local": "FC Twente '65",
+      "visitante": "FC Groningen"
     },
     {
       "liga": "FRA",
@@ -15179,12 +15167,12 @@
           "victorias_pct": 14.29
         },
         "visitante": {
-          "pj": 6,
+          "pj": 7,
           "g": 0,
           "e": 0,
-          "p": 6,
-          "gf": 3,
-          "gc": 15,
+          "p": 7,
+          "gf": 4,
+          "gc": 18,
           "puntos": 0,
           "ppp": 0.0,
           "victorias_pct": 0.0
@@ -15347,15 +15335,15 @@
           "victorias_pct": 57.14
         },
         "local": {
-          "pj": 7,
-          "g": 5,
+          "pj": 8,
+          "g": 6,
           "e": 1,
           "p": 1,
-          "gf": 15,
-          "gc": 9,
-          "puntos": 16,
-          "ppp": 2.29,
-          "victorias_pct": 71.43
+          "gf": 18,
+          "gc": 10,
+          "puntos": 19,
+          "ppp": 2.38,
+          "victorias_pct": 75.0
         }
       },
       "FC Porto": {
@@ -15443,15 +15431,15 @@
           "victorias_pct": 25.0
         },
         "local": {
-          "pj": 6,
-          "g": 4,
+          "pj": 7,
+          "g": 5,
           "e": 0,
           "p": 2,
-          "gf": 10,
-          "gc": 7,
-          "puntos": 12,
-          "ppp": 2.0,
-          "victorias_pct": 66.67
+          "gf": 13,
+          "gc": 9,
+          "puntos": 15,
+          "ppp": 2.14,
+          "victorias_pct": 71.43
         }
       },
       "Gil Vicente FC": {
@@ -15528,15 +15516,15 @@
       },
       "Académico de Viseu FC": {
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 3,
           "e": 2,
-          "p": 2,
-          "gf": 10,
-          "gc": 9,
+          "p": 3,
+          "gf": 12,
+          "gc": 12,
           "puntos": 11,
-          "ppp": 1.57,
-          "victorias_pct": 42.86
+          "ppp": 1.38,
+          "victorias_pct": 37.5
         },
         "local": {
           "pj": 7,
@@ -16712,21 +16700,6 @@
   },
   "candidatos": [
     {
-      "liga": "POR",
-      "fecha": "2026-12-22T20:45:00Z",
-      "local": "Sporting Clube de Portugal",
-      "visitante": "GD Estoril Praia",
-      "favorito": "Sporting CP",
-      "equipo_proveedor": "Sporting Clube de Portugal",
-      "ppp": 2.14,
-      "ppp_rival": 0.46,
-      "bonus_local": 0.2,
-      "valoracion": 1.88,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
       "liga": "SCO",
       "fecha": "2026-12-26T15:00:00+00:00",
       "local": "Celtic",
@@ -16740,7 +16713,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.2,
-      "consultada_en": "2026-12-23T09:51:53.142617+00:00",
+      "consultada_en": "2026-12-23T12:19:50.601754+00:00",
       "ultimo_cambio": "2026-12-22T15:47:09.671280+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16762,7 +16735,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.3,
-      "consultada_en": "2026-12-23T09:51:53.148644+00:00",
+      "consultada_en": "2026-12-23T12:19:50.602529+00:00",
       "ultimo_cambio": "2026-12-22T17:45:39.357666+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16818,7 +16791,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.2,
-          "consultada_en": "2026-12-23T09:51:53.142617+00:00",
+          "consultada_en": "2026-12-23T12:19:50.601754+00:00",
           "ultimo_cambio": "2026-12-22T15:47:09.671280+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16840,7 +16813,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.3,
-          "consultada_en": "2026-12-23T09:51:53.148644+00:00",
+          "consultada_en": "2026-12-23T12:19:50.602529+00:00",
           "ultimo_cambio": "2026-12-22T17:45:39.357666+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16862,10 +16835,10 @@
     "TUR": "2026-12-21T05:40:10.717133+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-23T09:52:51.824535+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-23T12:19:58.346013+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 923,
-    "candidatos": 5,
+    "partidos_proveedor": 936,
+    "candidatos": 4,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 3,
     "emparejados_con_mercado_1x2_vigente": 3,
@@ -16898,10 +16871,10 @@
       }
     ],
     "partidos_con_polled_at": 3,
-    "antiguedad_comprobacion_minima_minutos": 0.1,
-    "antiguedad_comprobacion_maxima_minutos": 1.0,
-    "antiguedad_1x2_minima_minutos": 614.0,
-    "antiguedad_1x2_maxima_minutos": 1995.7,
+    "antiguedad_comprobacion_minima_minutos": 0.0,
+    "antiguedad_comprobacion_maxima_minutos": 0.1,
+    "antiguedad_1x2_minima_minutos": 761.1,
+    "antiguedad_1x2_maxima_minutos": 2142.8,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 9
   }
