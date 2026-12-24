@@ -16743,7 +16743,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.2,
-      "consultada_en": "2026-12-24T12:27:45.633569+00:00",
+      "consultada_en": "2026-12-24T18:41:41.598127+00:00",
       "ultimo_cambio": "2026-12-22T15:47:09.671280+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16765,7 +16765,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.3,
-      "consultada_en": "2026-12-24T12:27:45.635163+00:00",
+      "consultada_en": "2026-12-24T18:41:41.606103+00:00",
       "ultimo_cambio": "2026-12-22T17:45:39.357666+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16846,7 +16846,7 @@
       "valoracion": 1.65,
       "cuota": null,
       "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
     }
   ],
   "dobles": [
@@ -16866,7 +16866,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.2,
-          "consultada_en": "2026-12-24T12:27:45.633569+00:00",
+          "consultada_en": "2026-12-24T18:41:41.598127+00:00",
           "ultimo_cambio": "2026-12-22T15:47:09.671280+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16888,7 +16888,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.3,
-          "consultada_en": "2026-12-24T12:27:45.635163+00:00",
+          "consultada_en": "2026-12-24T18:41:41.606103+00:00",
           "ultimo_cambio": "2026-12-22T17:45:39.357666+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16910,27 +16910,27 @@
     "TUR": "2026-12-21T05:40:10.717133+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-24T12:29:10.555243+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-24T18:41:42.081084+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 656,
+    "partidos_proveedor": 907,
     "candidatos": 7,
     "candidatos_sin_hora": 0,
-    "emparejamientos_unicos": 3,
-    "emparejados_con_mercado_1x2_vigente": 3,
+    "emparejamientos_unicos": 4,
+    "emparejados_con_mercado_1x2_vigente": 4,
     "selecciones_en_rango": 2,
-    "emparejados_con_favorito_identificado": 3,
+    "emparejados_con_favorito_identificado": 4,
     "sin_cuota_vigente_del_favorito": 0,
-    "cuotas_fuera_de_1_20_a_1_80": 1,
-    "candidatos_con_nombres_exactos_en_proveedor": 2,
+    "cuotas_fuera_de_1_20_a_1_80": 2,
+    "candidatos_con_nombres_exactos_en_proveedor": 3,
     "coincidencias_nombres_sin_horario_compatible": 0,
     "nombres_coincidentes_con_horario_mas_de_3h": 0,
     "nombres_coincidentes_sin_hora_proveedor": 0,
     "detalle_mercado_1x2": {
-      "con_grupo_1x2": 3,
-      "grupo_1x2_con_cotizaciones_recientes": 3
+      "con_grupo_1x2": 4,
+      "grupo_1x2_con_cotizaciones_recientes": 4
     },
     "formatos_fechas_cuotas": {
-      "ts:iso_con_zona": 9
+      "ts:iso_con_zona": 12
     },
     "propuestas_equivalencias_no_validadas": [
       {
@@ -16954,14 +16954,25 @@
             "Arsenal"
           ]
         ]
+      },
+      {
+        "local": "Dundee United",
+        "visitante": "Celtic",
+        "posibles": [
+          [
+            0.929,
+            "Dundee Utd",
+            "Celtic"
+          ]
+        ]
       }
     ],
-    "partidos_con_polled_at": 3,
-    "antiguedad_comprobacion_minima_minutos": 0.3,
-    "antiguedad_comprobacion_maxima_minutos": 1.4,
-    "antiguedad_1x2_minima_minutos": 10.5,
-    "antiguedad_1x2_maxima_minutos": 2682.0,
+    "partidos_con_polled_at": 4,
+    "antiguedad_comprobacion_minima_minutos": 0.0,
+    "antiguedad_comprobacion_maxima_minutos": 0.0,
+    "antiguedad_1x2_minima_minutos": 341.6,
+    "antiguedad_1x2_maxima_minutos": 3054.5,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 7
+    "cotizaciones_1x2_mas_de_60_minutos": 12
   }
 }
