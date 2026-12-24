@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-23T12:19:57.893542+00:00",
+  "ultima_actualizacion": "2026-12-24T12:29:09.576960+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -989,26 +989,26 @@
       {
         "equipo": "Olympiakos",
         "posicion": 2,
-        "pj": 14,
+        "pj": 15,
         "g": 11,
-        "e": 2,
+        "e": 3,
         "p": 1,
-        "gf": 30,
-        "gc": 8,
-        "puntos": 35,
-        "ppp": 2.5
+        "gf": 31,
+        "gc": 9,
+        "puntos": 36,
+        "ppp": 2.4
       },
       {
         "equipo": "AEK Athens",
         "posicion": 3,
-        "pj": 14,
+        "pj": 15,
         "g": 10,
-        "e": 3,
+        "e": 4,
         "p": 1,
-        "gf": 34,
-        "gc": 8,
-        "puntos": 33,
-        "ppp": 2.36
+        "gf": 35,
+        "gc": 9,
+        "puntos": 34,
+        "ppp": 2.27
       },
       {
         "equipo": "PAOK",
@@ -3048,12 +3048,6 @@
   ],
   "partidos": [
     {
-      "liga": "GRE",
-      "fecha": "2026-12-23T18:00:00+00:00",
-      "local": "Olympiakos",
-      "visitante": "AEK Athens"
-    },
-    {
       "liga": "ENG",
       "fecha": "2026-12-26T12:30:00Z",
       "local": "Aston Villa FC",
@@ -3232,6 +3226,42 @@
       "fecha": "2026-12-30T19:30:00Z",
       "local": "Crystal Palace FC",
       "visitante": "AFC Bournemouth"
+    },
+    {
+      "liga": "SCO",
+      "fecha": "2026-12-30T19:45:00+00:00",
+      "local": "Aberdeen",
+      "visitante": "Motherwell"
+    },
+    {
+      "liga": "SCO",
+      "fecha": "2026-12-30T19:45:00+00:00",
+      "local": "Dundee United",
+      "visitante": "Celtic"
+    },
+    {
+      "liga": "SCO",
+      "fecha": "2026-12-30T19:45:00+00:00",
+      "local": "Hibernian",
+      "visitante": "St. Mirren"
+    },
+    {
+      "liga": "SCO",
+      "fecha": "2026-12-30T19:45:00+00:00",
+      "local": "Kilmarnock",
+      "visitante": "Falkirk"
+    },
+    {
+      "liga": "SCO",
+      "fecha": "2026-12-30T19:45:00+00:00",
+      "local": "Rangers",
+      "visitante": "Dundee"
+    },
+    {
+      "liga": "SCO",
+      "fecha": "2026-12-30T19:45:00+00:00",
+      "local": "St. Johnstone",
+      "visitante": "Hearts"
     },
     {
       "liga": "ENG",
@@ -4388,8 +4418,8 @@
     {
       "liga": "ITA",
       "fecha": "2027-01-23T14:00:00Z",
-      "local": "Genoa CFC",
-      "visitante": "Parma Calcio 1913"
+      "local": "ACF Fiorentina",
+      "visitante": "US Sassuolo Calcio"
     },
     {
       "liga": "GER",
@@ -4622,8 +4652,8 @@
     {
       "liga": "ITA",
       "fecha": "2027-01-24T11:30:00Z",
-      "local": "ACF Fiorentina",
-      "visitante": "US Sassuolo Calcio"
+      "local": "Genoa CFC",
+      "visitante": "Parma Calcio 1913"
     },
     {
       "liga": "NED",
@@ -5142,6 +5172,12 @@
       "visitante": "1. FC Köln"
     },
     {
+      "liga": "ENG",
+      "fecha": "2027-02-05T20:00:00Z",
+      "local": "Leeds United FC",
+      "visitante": "AFC Bournemouth"
+    },
+    {
       "liga": "NED",
       "fecha": "2027-02-05T20:00:00Z",
       "local": "ADO Den Haag",
@@ -5196,6 +5232,12 @@
       "visitante": "AS Monaco FC"
     },
     {
+      "liga": "ENG",
+      "fecha": "2027-02-06T12:30:00Z",
+      "local": "Ipswich Town FC",
+      "visitante": "Tottenham Hotspur FC"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-06T14:30:00+00:00",
       "local": "VfB Stuttgart",
@@ -5228,12 +5270,6 @@
     {
       "liga": "ENG",
       "fecha": "2027-02-06T15:00:00Z",
-      "local": "Arsenal FC",
-      "visitante": "Liverpool FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-06T15:00:00Z",
       "local": "Brighton & Hove Albion FC",
       "visitante": "Hull City AFC"
     },
@@ -5252,36 +5288,6 @@
     {
       "liga": "ENG",
       "fecha": "2027-02-06T15:00:00Z",
-      "local": "Ipswich Town FC",
-      "visitante": "Tottenham Hotspur FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-06T15:00:00Z",
-      "local": "Everton FC",
-      "visitante": "Newcastle United FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-06T15:00:00Z",
-      "local": "Fulham FC",
-      "visitante": "Manchester City FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-06T15:00:00Z",
-      "local": "Leeds United FC",
-      "visitante": "AFC Bournemouth"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-06T15:00:00Z",
-      "local": "Manchester United FC",
-      "visitante": "Chelsea FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-06T15:00:00Z",
       "local": "Nottingham Forest FC",
       "visitante": "Brentford FC"
     },
@@ -5290,6 +5296,12 @@
       "fecha": "2027-02-06T17:30:00+00:00",
       "local": "Hamburger SV",
       "visitante": "RB Leipzig"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2027-02-06T17:30:00Z",
+      "local": "Manchester United FC",
+      "visitante": "Chelsea FC"
     },
     {
       "liga": "ESP",
@@ -5460,6 +5472,18 @@
       "visitante": "PEC Zwolle"
     },
     {
+      "liga": "ENG",
+      "fecha": "2027-02-07T14:00:00Z",
+      "local": "Everton FC",
+      "visitante": "Newcastle United FC"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2027-02-07T14:00:00Z",
+      "local": "Fulham FC",
+      "visitante": "Manchester City FC"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-07T14:30:00+00:00",
       "local": "FC Bayern München",
@@ -5478,6 +5502,12 @@
       "visitante": "Borussia Dortmund"
     },
     {
+      "liga": "ENG",
+      "fecha": "2027-02-07T16:30:00Z",
+      "local": "Arsenal FC",
+      "visitante": "Liverpool FC"
+    },
+    {
       "liga": "FRA",
       "fecha": "2027-02-07T19:45:00Z",
       "local": "Paris Saint-Germain FC",
@@ -5490,6 +5520,30 @@
       "visitante": "Sparta Rotterdam"
     },
     {
+      "liga": "ENG",
+      "fecha": "2027-02-09T19:30:00Z",
+      "local": "Hull City AFC",
+      "visitante": "Sunderland AFC"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2027-02-09T19:30:00Z",
+      "local": "Aston Villa FC",
+      "visitante": "AFC Bournemouth"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2027-02-09T19:30:00Z",
+      "local": "Crystal Palace FC",
+      "visitante": "Brentford FC"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2027-02-09T20:15:00Z",
+      "local": "Manchester United FC",
+      "visitante": "Brighton & Hove Albion FC"
+    },
+    {
       "liga": "NED",
       "fecha": "2027-02-10T19:00:00Z",
       "local": "PSV",
@@ -5497,61 +5551,37 @@
     },
     {
       "liga": "ENG",
-      "fecha": "2027-02-10T20:00:00Z",
+      "fecha": "2027-02-10T19:30:00Z",
       "local": "Everton FC",
       "visitante": "Leeds United FC"
     },
     {
       "liga": "ENG",
-      "fecha": "2027-02-10T20:00:00Z",
+      "fecha": "2027-02-10T19:30:00Z",
       "local": "Coventry City FC",
       "visitante": "Liverpool FC"
     },
     {
       "liga": "ENG",
-      "fecha": "2027-02-10T20:00:00Z",
-      "local": "Hull City AFC",
-      "visitante": "Sunderland AFC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-10T20:00:00Z",
-      "local": "Aston Villa FC",
-      "visitante": "AFC Bournemouth"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-10T20:00:00Z",
-      "local": "Crystal Palace FC",
-      "visitante": "Brentford FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-10T20:00:00Z",
+      "fecha": "2027-02-10T19:30:00Z",
       "local": "Newcastle United FC",
       "visitante": "Chelsea FC"
     },
     {
       "liga": "ENG",
-      "fecha": "2027-02-10T20:00:00Z",
+      "fecha": "2027-02-10T19:30:00Z",
       "local": "Fulham FC",
       "visitante": "Nottingham Forest FC"
     },
     {
       "liga": "ENG",
-      "fecha": "2027-02-10T20:00:00Z",
+      "fecha": "2027-02-10T20:15:00Z",
       "local": "Tottenham Hotspur FC",
       "visitante": "Manchester City FC"
     },
     {
       "liga": "ENG",
-      "fecha": "2027-02-10T20:00:00Z",
-      "local": "Manchester United FC",
-      "visitante": "Brighton & Hove Albion FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-10T20:00:00Z",
+      "fecha": "2027-02-11T20:00:00Z",
       "local": "Ipswich Town FC",
       "visitante": "Arsenal FC"
     },
@@ -5958,6 +5988,12 @@
       "visitante": "ES Troyes AC"
     },
     {
+      "liga": "ENG",
+      "fecha": "2027-02-20T12:30:00Z",
+      "local": "Arsenal FC",
+      "visitante": "Fulham FC"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-20T14:30:00+00:00",
       "local": "FC Bayern München",
@@ -5984,12 +6020,6 @@
     {
       "liga": "ENG",
       "fecha": "2027-02-20T15:00:00Z",
-      "local": "Manchester City FC",
-      "visitante": "Newcastle United FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-20T15:00:00Z",
       "local": "AFC Bournemouth",
       "visitante": "Crystal Palace FC"
     },
@@ -6004,30 +6034,6 @@
       "fecha": "2027-02-20T15:00:00Z",
       "local": "Chelsea FC",
       "visitante": "Ipswich Town FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-20T15:00:00Z",
-      "local": "Liverpool FC",
-      "visitante": "Hull City AFC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-20T15:00:00Z",
-      "local": "Arsenal FC",
-      "visitante": "Fulham FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-20T15:00:00Z",
-      "local": "Nottingham Forest FC",
-      "visitante": "Manchester United FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-20T15:00:00Z",
-      "local": "Brighton & Hove Albion FC",
-      "visitante": "Tottenham Hotspur FC"
     },
     {
       "liga": "ENG",
@@ -6052,6 +6058,12 @@
       "fecha": "2027-02-20T17:30:00+00:00",
       "local": "Eintracht Frankfurt",
       "visitante": "RB Leipzig"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2027-02-20T17:30:00Z",
+      "local": "Manchester City FC",
+      "visitante": "Newcastle United FC"
     },
     {
       "liga": "NED",
@@ -6258,6 +6270,12 @@
       "visitante": "Go Ahead Eagles"
     },
     {
+      "liga": "ENG",
+      "fecha": "2027-02-21T14:00:00Z",
+      "local": "Liverpool FC",
+      "visitante": "Hull City AFC"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-21T14:30:00+00:00",
       "local": "Borussia Mönchengladbach",
@@ -6276,16 +6294,34 @@
       "visitante": "TSG Hoffenheim"
     },
     {
+      "liga": "ENG",
+      "fecha": "2027-02-21T16:30:00Z",
+      "local": "Nottingham Forest FC",
+      "visitante": "Manchester United FC"
+    },
+    {
       "liga": "GER",
       "fecha": "2027-02-21T18:30:00+00:00",
       "local": "Bayer 04 Leverkusen",
       "visitante": "1. FSV Mainz 05"
     },
     {
+      "liga": "ENG",
+      "fecha": "2027-02-22T20:00:00Z",
+      "local": "Brighton & Hove Albion FC",
+      "visitante": "Tottenham Hotspur FC"
+    },
+    {
       "liga": "NED",
       "fecha": "2027-02-26T19:00:00Z",
       "local": "Fortuna Sittard",
       "visitante": "FC Utrecht"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2027-02-26T20:00:00Z",
+      "local": "Fulham FC",
+      "visitante": "Leeds United FC"
     },
     {
       "liga": "FRA",
@@ -6334,6 +6370,12 @@
       "fecha": "2027-02-27T00:00:00Z",
       "local": "Le Mans FC",
       "visitante": "Paris FC"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2027-02-27T12:30:00Z",
+      "local": "Hull City AFC",
+      "visitante": "Manchester City FC"
     },
     {
       "liga": "GER",
@@ -6398,12 +6440,6 @@
     {
       "liga": "ENG",
       "fecha": "2027-02-27T15:00:00Z",
-      "local": "Manchester United FC",
-      "visitante": "Arsenal FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-27T15:00:00Z",
       "local": "Ipswich Town FC",
       "visitante": "Brighton & Hove Albion FC"
     },
@@ -6422,38 +6458,20 @@
     {
       "liga": "ENG",
       "fecha": "2027-02-27T15:00:00Z",
-      "local": "Fulham FC",
-      "visitante": "Leeds United FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-27T15:00:00Z",
-      "local": "Aston Villa FC",
-      "visitante": "Chelsea FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-27T15:00:00Z",
-      "local": "Tottenham Hotspur FC",
-      "visitante": "Liverpool FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-27T15:00:00Z",
       "local": "Newcastle United FC",
       "visitante": "Brentford FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2027-02-27T15:00:00Z",
-      "local": "Hull City AFC",
-      "visitante": "Manchester City FC"
     },
     {
       "liga": "NED",
       "fecha": "2027-02-27T15:30:00Z",
       "local": "SBV Excelsior",
       "visitante": "SC Heerenveen"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2027-02-27T17:30:00Z",
+      "local": "Tottenham Hotspur FC",
+      "visitante": "Liverpool FC"
     },
     {
       "liga": "NED",
@@ -6666,10 +6684,22 @@
       "visitante": "Feyenoord Rotterdam"
     },
     {
+      "liga": "ENG",
+      "fecha": "2027-02-28T14:00:00Z",
+      "local": "Aston Villa FC",
+      "visitante": "Chelsea FC"
+    },
+    {
       "liga": "NED",
       "fecha": "2027-02-28T15:45:00Z",
       "local": "NEC",
       "visitante": "AZ"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2027-02-28T16:30:00Z",
+      "local": "Manchester United FC",
+      "visitante": "Arsenal FC"
     },
     {
       "liga": "FRA",
@@ -16713,7 +16743,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.2,
-      "consultada_en": "2026-12-24T11:07:59.716716+00:00",
+      "consultada_en": "2026-12-24T12:27:45.633569+00:00",
       "ultimo_cambio": "2026-12-22T15:47:09.671280+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16735,7 +16765,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.3,
-      "consultada_en": "2026-12-24T11:07:59.716716+00:00",
+      "consultada_en": "2026-12-24T12:27:45.635163+00:00",
       "ultimo_cambio": "2026-12-22T17:45:39.357666+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16772,6 +16802,51 @@
       "cuota": null,
       "estado": "Pendiente de cuota verificada",
       "motivo_cuota_moviodds": "Cuota vigente fuera de 1,20–1,80"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2026-12-30T19:30:00Z",
+      "local": "Fulham FC",
+      "visitante": "Arsenal FC",
+      "favorito": "Arsenal",
+      "equipo_proveedor": "Arsenal FC",
+      "ppp": 2.31,
+      "ppp_rival": 0.81,
+      "bonus_local": 0.0,
+      "valoracion": 1.5,
+      "cuota": null,
+      "estado": "Pendiente de cuota verificada",
+      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+    },
+    {
+      "liga": "SCO",
+      "fecha": "2026-12-30T19:45:00+00:00",
+      "local": "Dundee United",
+      "visitante": "Celtic",
+      "favorito": "Celtic",
+      "equipo_proveedor": "Celtic",
+      "ppp": 2.39,
+      "ppp_rival": 1.44,
+      "bonus_local": 0.0,
+      "valoracion": 0.95,
+      "cuota": null,
+      "estado": "Pendiente de cuota verificada",
+      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+    },
+    {
+      "liga": "SCO",
+      "fecha": "2026-12-30T19:45:00+00:00",
+      "local": "Rangers",
+      "visitante": "Dundee",
+      "favorito": "Rangers",
+      "equipo_proveedor": "Rangers",
+      "ppp": 2.5,
+      "ppp_rival": 1.05,
+      "bonus_local": 0.2,
+      "valoracion": 1.65,
+      "cuota": null,
+      "estado": "Pendiente de cuota verificada",
+      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
     }
   ],
   "dobles": [
@@ -16791,7 +16866,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.2,
-          "consultada_en": "2026-12-24T11:07:59.716716+00:00",
+          "consultada_en": "2026-12-24T12:27:45.633569+00:00",
           "ultimo_cambio": "2026-12-22T15:47:09.671280+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16813,7 +16888,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.3,
-          "consultada_en": "2026-12-24T11:07:59.716716+00:00",
+          "consultada_en": "2026-12-24T12:27:45.635163+00:00",
           "ultimo_cambio": "2026-12-22T17:45:39.357666+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16835,10 +16910,10 @@
     "TUR": "2026-12-21T05:40:10.717133+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-24T11:25:55.452398+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-24T12:29:10.555243+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 715,
-    "candidatos": 4,
+    "partidos_proveedor": 656,
+    "candidatos": 7,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 3,
     "emparejados_con_mercado_1x2_vigente": 3,
@@ -16868,14 +16943,25 @@
             "Arsenal"
           ]
         ]
+      },
+      {
+        "local": "Fulham FC",
+        "visitante": "Arsenal FC",
+        "posibles": [
+          [
+            0.866,
+            "Fulham",
+            "Arsenal"
+          ]
+        ]
       }
     ],
     "partidos_con_polled_at": 3,
-    "antiguedad_comprobacion_minima_minutos": 17.9,
-    "antiguedad_comprobacion_maxima_minutos": 19.1,
-    "antiguedad_1x2_minima_minutos": 439.0,
-    "antiguedad_1x2_maxima_minutos": 2618.8,
+    "antiguedad_comprobacion_minima_minutos": 0.3,
+    "antiguedad_comprobacion_maxima_minutos": 1.4,
+    "antiguedad_1x2_minima_minutos": 10.5,
+    "antiguedad_1x2_maxima_minutos": 2682.0,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 9
+    "cotizaciones_1x2_mas_de_60_minutos": 7
   }
 }
