@@ -16846,9 +16846,9 @@
     "TUR": "2026-12-21T05:40:10.717133+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-26T18:02:08.381835+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-26T21:44:18.095260+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 653,
+    "partidos_proveedor": 713,
     "candidatos": 7,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 2,
@@ -16857,8 +16857,8 @@
     "emparejados_con_favorito_identificado": 2,
     "sin_cuota_vigente_del_favorito": 0,
     "cuotas_fuera_de_1_20_a_1_80": 2,
-    "candidatos_con_nombres_exactos_en_proveedor": 2,
-    "coincidencias_nombres_sin_horario_compatible": 1,
+    "candidatos_con_nombres_exactos_en_proveedor": 1,
+    "coincidencias_nombres_sin_horario_compatible": 0,
     "nombres_coincidentes_con_horario_mas_de_3h": 0,
     "nombres_coincidentes_sin_hora_proveedor": 0,
     "detalle_mercado_1x2": {
@@ -16904,10 +16904,10 @@
       }
     ],
     "partidos_con_polled_at": 2,
-    "antiguedad_comprobacion_minima_minutos": 0.4,
-    "antiguedad_comprobacion_maxima_minutos": 0.6,
-    "antiguedad_1x2_minima_minutos": 1077.7,
-    "antiguedad_1x2_maxima_minutos": 3223.5,
+    "antiguedad_comprobacion_minima_minutos": 0.7,
+    "antiguedad_comprobacion_maxima_minutos": 0.8,
+    "antiguedad_1x2_minima_minutos": 1299.8,
+    "antiguedad_1x2_maxima_minutos": 3445.7,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 6
   }
