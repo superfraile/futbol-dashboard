@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-28T14:19:17.524521+00:00",
+  "ultima_actualizacion": "2026-12-29T13:33:16.149820+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -2042,15 +2042,15 @@
     "POR": [
       {
         "equipo": "FC Porto",
-        "pj": 15,
-        "g": 14,
+        "pj": 16,
+        "g": 15,
         "e": 1,
         "p": 0,
-        "gf": 38,
-        "gc": 12,
-        "puntos": 43,
+        "gf": 41,
+        "gc": 13,
+        "puntos": 46,
         "posicion": 1,
-        "ppp": 2.87
+        "ppp": 2.88
       },
       {
         "equipo": "Sport Lisboa e Benfica",
@@ -2090,39 +2090,39 @@
       },
       {
         "equipo": "Sporting Clube de Braga",
-        "pj": 15,
-        "g": 7,
+        "pj": 16,
+        "g": 8,
         "e": 3,
         "p": 5,
-        "gf": 22,
+        "gf": 24,
         "gc": 19,
-        "puntos": 24,
+        "puntos": 27,
         "posicion": 5,
-        "ppp": 1.6
+        "ppp": 1.69
       },
       {
         "equipo": "Gil Vicente FC",
-        "pj": 15,
+        "pj": 16,
         "g": 7,
-        "e": 3,
+        "e": 4,
         "p": 5,
-        "gf": 15,
-        "gc": 14,
-        "puntos": 24,
+        "gf": 16,
+        "gc": 15,
+        "puntos": 25,
         "posicion": 6,
-        "ppp": 1.6
+        "ppp": 1.56
       },
       {
         "equipo": "FC Arouca",
-        "pj": 15,
+        "pj": 16,
         "g": 6,
-        "e": 5,
+        "e": 6,
         "p": 4,
-        "gf": 17,
-        "gc": 13,
-        "puntos": 23,
+        "gf": 18,
+        "gc": 14,
+        "puntos": 24,
         "posicion": 7,
-        "ppp": 1.53
+        "ppp": 1.5
       },
       {
         "equipo": "Académico de Viseu FC",
@@ -2162,15 +2162,15 @@
       },
       {
         "equipo": "CD Nacional",
-        "pj": 15,
+        "pj": 16,
         "g": 5,
         "e": 2,
-        "p": 8,
-        "gf": 15,
-        "gc": 25,
+        "p": 9,
+        "gf": 16,
+        "gc": 28,
         "puntos": 17,
         "posicion": 11,
-        "ppp": 1.13
+        "ppp": 1.06
       },
       {
         "equipo": "Moreirense FC",
@@ -2234,15 +2234,15 @@
       },
       {
         "equipo": "CS Marítimo",
-        "pj": 14,
+        "pj": 15,
         "g": 2,
         "e": 3,
-        "p": 9,
+        "p": 10,
         "gf": 14,
-        "gc": 29,
+        "gc": 31,
         "puntos": 9,
         "posicion": 17,
-        "ppp": 0.64
+        "ppp": 0.6
       },
       {
         "equipo": "GD Estoril Praia",
@@ -3000,7 +3000,7 @@
     {
       "liga": "POR",
       "equipo": "FC Porto",
-      "elo": 1616.9,
+      "elo": 1621.7,
       "equipo_proveedor": "FC Porto"
     },
     {
@@ -3018,7 +3018,7 @@
     {
       "liga": "POR",
       "equipo": "Braga",
-      "elo": 1518.4,
+      "elo": 1527.8,
       "equipo_proveedor": "Sporting Clube de Braga"
     },
     {
@@ -3047,24 +3047,6 @@
     }
   ],
   "partidos": [
-    {
-      "liga": "POR",
-      "fecha": "2026-12-28T18:00:00Z",
-      "local": "CS Marítimo",
-      "visitante": "Sporting Clube de Braga"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2026-12-28T18:45:00Z",
-      "local": "Gil Vicente FC",
-      "visitante": "FC Arouca"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2026-12-28T20:45:00Z",
-      "local": "FC Porto",
-      "visitante": "CD Nacional"
-    },
     {
       "liga": "POR",
       "fecha": "2026-12-29T18:45:00Z",
@@ -3708,30 +3690,6 @@
       "visitante": "SC Heerenveen"
     },
     {
-      "liga": "POR",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "Sporting Clube de Braga",
-      "visitante": "FC Porto"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "Rio Ave FC",
-      "visitante": "Moreirense FC"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "FC Arouca",
-      "visitante": "Sport Lisboa e Benfica"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2027-01-10T00:00:00Z",
-      "local": "Académico de Viseu FC",
-      "visitante": "Casa Pia AC"
-    },
-    {
       "liga": "NED",
       "fecha": "2027-01-10T11:15:00Z",
       "local": "NEC",
@@ -3828,6 +3786,24 @@
       "visitante": "Villarreal CF"
     },
     {
+      "liga": "POR",
+      "fecha": "2027-01-10T18:00:00Z",
+      "local": "Rio Ave FC",
+      "visitante": "Moreirense FC"
+    },
+    {
+      "liga": "POR",
+      "fecha": "2027-01-10T18:00:00Z",
+      "local": "FC Arouca",
+      "visitante": "Sport Lisboa e Benfica"
+    },
+    {
+      "liga": "POR",
+      "fecha": "2027-01-10T18:00:00Z",
+      "local": "Académico de Viseu FC",
+      "visitante": "Casa Pia AC"
+    },
+    {
       "liga": "ITA",
       "fecha": "2027-01-10T19:45:00Z",
       "local": "FC Internazionale Milano",
@@ -3841,21 +3817,21 @@
     },
     {
       "liga": "POR",
-      "fecha": "2027-01-11T00:00:00Z",
-      "local": "CF Estrela da Amadora",
-      "visitante": "GD Estoril Praia"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2027-01-11T00:00:00Z",
-      "local": "FC Famalicão",
-      "visitante": "Vitória SC"
+      "fecha": "2027-01-10T20:30:00Z",
+      "local": "Sporting Clube de Braga",
+      "visitante": "FC Porto"
     },
     {
       "liga": "ITA",
       "fecha": "2027-01-11T17:30:00Z",
       "local": "Cagliari Calcio",
       "visitante": "US Sassuolo Calcio"
+    },
+    {
+      "liga": "POR",
+      "fecha": "2027-01-11T18:45:00Z",
+      "local": "FC Famalicão",
+      "visitante": "Vitória SC"
     },
     {
       "liga": "ITA",
@@ -3868,6 +3844,12 @@
       "fecha": "2027-01-11T20:00:00Z",
       "local": "Sevilla FC",
       "visitante": "RC Celta de Vigo"
+    },
+    {
+      "liga": "POR",
+      "fecha": "2027-01-11T20:15:00Z",
+      "local": "CF Estrela da Amadora",
+      "visitante": "GD Estoril Praia"
     },
     {
       "liga": "GER",
@@ -3952,12 +3934,6 @@
       "fecha": "2027-01-15T20:15:00Z",
       "local": "FC Alverca",
       "visitante": "FC Porto"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2027-01-16T00:00:00Z",
-      "local": "Sporting Clube de Braga",
-      "visitante": "Moreirense FC"
     },
     {
       "liga": "ENG",
@@ -4072,6 +4048,12 @@
       "fecha": "2027-01-16T17:45:00Z",
       "local": "SBV Excelsior",
       "visitante": "Feyenoord Rotterdam"
+    },
+    {
+      "liga": "POR",
+      "fecha": "2027-01-16T18:00:00Z",
+      "local": "Sporting Clube de Braga",
+      "visitante": "Moreirense FC"
     },
     {
       "liga": "NED",
@@ -15168,15 +15150,15 @@
       },
       "CS Marítimo": {
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 1,
           "e": 1,
-          "p": 5,
+          "p": 6,
           "gf": 6,
-          "gc": 13,
+          "gc": 15,
           "puntos": 4,
-          "ppp": 0.57,
-          "victorias_pct": 14.29
+          "ppp": 0.5,
+          "victorias_pct": 12.5
         },
         "visitante": {
           "pj": 7,
@@ -15240,15 +15222,15 @@
       },
       "FC Arouca": {
         "visitante": {
-          "pj": 8,
+          "pj": 9,
           "g": 2,
-          "e": 3,
+          "e": 4,
           "p": 3,
-          "gf": 7,
-          "gc": 9,
-          "puntos": 9,
-          "ppp": 1.12,
-          "victorias_pct": 25.0
+          "gf": 8,
+          "gc": 10,
+          "puntos": 10,
+          "ppp": 1.11,
+          "victorias_pct": 22.22
         },
         "local": {
           "pj": 7,
@@ -15312,13 +15294,13 @@
       },
       "FC Porto": {
         "local": {
-          "pj": 7,
-          "g": 7,
+          "pj": 8,
+          "g": 8,
           "e": 0,
           "p": 0,
-          "gf": 18,
-          "gc": 4,
-          "puntos": 21,
+          "gf": 21,
+          "gc": 5,
+          "puntos": 24,
           "ppp": 3.0,
           "victorias_pct": 100.0
         },
@@ -15384,15 +15366,15 @@
       },
       "Sporting Clube de Braga": {
         "visitante": {
-          "pj": 8,
-          "g": 2,
+          "pj": 9,
+          "g": 3,
           "e": 3,
           "p": 3,
-          "gf": 9,
+          "gf": 11,
           "gc": 10,
-          "puntos": 9,
-          "ppp": 1.12,
-          "victorias_pct": 25.0
+          "puntos": 12,
+          "ppp": 1.33,
+          "victorias_pct": 33.33
         },
         "local": {
           "pj": 7,
@@ -15408,15 +15390,15 @@
       },
       "Gil Vicente FC": {
         "local": {
-          "pj": 8,
+          "pj": 9,
           "g": 3,
-          "e": 2,
+          "e": 3,
           "p": 3,
-          "gf": 8,
-          "gc": 8,
-          "puntos": 11,
-          "ppp": 1.38,
-          "victorias_pct": 37.5
+          "gf": 9,
+          "gc": 9,
+          "puntos": 12,
+          "ppp": 1.33,
+          "victorias_pct": 33.33
         },
         "visitante": {
           "pj": 7,
@@ -15528,15 +15510,15 @@
       },
       "CD Nacional": {
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 2,
           "e": 1,
-          "p": 4,
-          "gf": 7,
-          "gc": 10,
+          "p": 5,
+          "gf": 8,
+          "gc": 13,
           "puntos": 7,
-          "ppp": 1.0,
-          "victorias_pct": 28.57
+          "ppp": 0.88,
+          "victorias_pct": 25.0
         },
         "local": {
           "pj": 8,
@@ -16664,21 +16646,6 @@
   },
   "candidatos": [
     {
-      "liga": "POR",
-      "fecha": "2026-12-28T20:45:00Z",
-      "local": "FC Porto",
-      "visitante": "CD Nacional",
-      "favorito": "FC Porto",
-      "equipo_proveedor": "FC Porto",
-      "ppp": 2.87,
-      "ppp_rival": 1.13,
-      "bonus_local": 0.2,
-      "valoracion": 1.94,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
       "liga": "ENG",
       "fecha": "2026-12-29T20:15:00Z",
       "local": "Everton FC",
@@ -16752,7 +16719,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.7,
-      "consultada_en": "2026-12-29T10:49:40.622488+00:00",
+      "consultada_en": "2026-12-29T13:31:41.891982+00:00",
       "ultimo_cambio": "2026-12-26T17:08:14.432205+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16819,7 +16786,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.27,
-      "consultada_en": "2026-12-29T10:49:47.135837+00:00",
+      "consultada_en": "2026-12-29T13:32:18.265780+00:00",
       "ultimo_cambio": "2026-12-27T11:36:47.253718+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16871,7 +16838,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.6153846153846154,
-      "consultada_en": "2026-12-29T10:49:11.411746+00:00",
+      "consultada_en": "2026-12-29T13:32:23.707014+00:00",
       "ultimo_cambio": "2026-12-28T10:08:15.483172+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16912,7 +16879,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.7,
-          "consultada_en": "2026-12-29T10:49:40.622488+00:00",
+          "consultada_en": "2026-12-29T13:31:41.891982+00:00",
           "ultimo_cambio": "2026-12-26T17:08:14.432205+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16934,7 +16901,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.6153846153846154,
-          "consultada_en": "2026-12-29T10:49:11.411746+00:00",
+          "consultada_en": "2026-12-29T13:32:23.707014+00:00",
           "ultimo_cambio": "2026-12-28T10:08:15.483172+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16956,10 +16923,10 @@
     "TUR": "2026-12-28T13:43:14.945673+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-29T10:50:29.476322+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-29T13:33:17.230471+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 778,
-    "candidatos": 14,
+    "partidos_proveedor": 788,
+    "candidatos": 13,
     "candidatos_sin_hora": 0,
     "emparejamientos_unicos": 4,
     "emparejados_con_mercado_1x2_vigente": 4,
@@ -17058,10 +17025,10 @@
       }
     ],
     "partidos_con_polled_at": 4,
-    "antiguedad_comprobacion_minima_minutos": 0.3,
-    "antiguedad_comprobacion_maxima_minutos": 1.3,
-    "antiguedad_1x2_minima_minutos": 67.7,
-    "antiguedad_1x2_maxima_minutos": 7070.6,
+    "antiguedad_comprobacion_minima_minutos": 0.2,
+    "antiguedad_comprobacion_maxima_minutos": 1.6,
+    "antiguedad_1x2_minima_minutos": 230.5,
+    "antiguedad_1x2_maxima_minutos": 7233.4,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 12
   }
