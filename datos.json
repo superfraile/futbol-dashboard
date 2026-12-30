@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2026-12-29T13:33:16.149820+00:00",
+  "ultima_actualizacion": "2026-12-30T12:51:37.031725+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,NOR,SWE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -1158,27 +1158,39 @@
       },
       {
         "equipo": "Manchester City FC",
-        "pj": 17,
+        "pj": 18,
         "g": 10,
-        "e": 4,
+        "e": 5,
         "p": 3,
         "gf": 34,
         "gc": 22,
-        "puntos": 34,
+        "puntos": 35,
         "posicion": 2,
-        "ppp": 2.0
+        "ppp": 1.94
       },
       {
         "equipo": "Brighton & Hove Albion FC",
-        "pj": 17,
+        "pj": 18,
         "g": 10,
-        "e": 3,
+        "e": 4,
         "p": 4,
-        "gf": 36,
-        "gc": 11,
-        "puntos": 33,
+        "gf": 37,
+        "gc": 12,
+        "puntos": 34,
         "posicion": 3,
-        "ppp": 1.94
+        "ppp": 1.89
+      },
+      {
+        "equipo": "Leeds United FC",
+        "pj": 18,
+        "g": 8,
+        "e": 6,
+        "p": 4,
+        "gf": 27,
+        "gc": 14,
+        "puntos": 30,
+        "posicion": 4,
+        "ppp": 1.67
       },
       {
         "equipo": "Liverpool FC",
@@ -1189,7 +1201,7 @@
         "gf": 24,
         "gc": 17,
         "puntos": 30,
-        "posicion": 4,
+        "posicion": 5,
         "ppp": 1.76
       },
       {
@@ -1201,20 +1213,8 @@
         "gf": 31,
         "gc": 23,
         "puntos": 28,
-        "posicion": 5,
-        "ppp": 1.65
-      },
-      {
-        "equipo": "Leeds United FC",
-        "pj": 17,
-        "g": 7,
-        "e": 6,
-        "p": 4,
-        "gf": 22,
-        "gc": 14,
-        "puntos": 27,
         "posicion": 6,
-        "ppp": 1.59
+        "ppp": 1.65
       },
       {
         "equipo": "Brentford FC",
@@ -1241,18 +1241,6 @@
         "ppp": 1.53
       },
       {
-        "equipo": "Hull City AFC",
-        "pj": 17,
-        "g": 6,
-        "e": 7,
-        "p": 4,
-        "gf": 23,
-        "gc": 17,
-        "puntos": 25,
-        "posicion": 9,
-        "ppp": 1.47
-      },
-      {
         "equipo": "Newcastle United FC",
         "pj": 17,
         "g": 7,
@@ -1261,20 +1249,32 @@
         "gf": 26,
         "gc": 23,
         "puntos": 25,
-        "posicion": 10,
+        "posicion": 9,
         "ppp": 1.47
       },
       {
-        "equipo": "Tottenham Hotspur FC",
-        "pj": 17,
+        "equipo": "Hull City AFC",
+        "pj": 18,
         "g": 6,
-        "e": 5,
+        "e": 7,
+        "p": 5,
+        "gf": 23,
+        "gc": 22,
+        "puntos": 25,
+        "posicion": 10,
+        "ppp": 1.39
+      },
+      {
+        "equipo": "Tottenham Hotspur FC",
+        "pj": 18,
+        "g": 6,
+        "e": 6,
         "p": 6,
-        "gf": 18,
-        "gc": 17,
-        "puntos": 23,
+        "gf": 19,
+        "gc": 18,
+        "puntos": 24,
         "posicion": 11,
-        "ppp": 1.35
+        "ppp": 1.33
       },
       {
         "equipo": "AFC Bournemouth",
@@ -1289,6 +1289,18 @@
         "ppp": 1.35
       },
       {
+        "equipo": "Everton FC",
+        "pj": 18,
+        "g": 4,
+        "e": 7,
+        "p": 7,
+        "gf": 18,
+        "gc": 25,
+        "puntos": 19,
+        "posicion": 13,
+        "ppp": 1.06
+      },
+      {
         "equipo": "Nottingham Forest FC",
         "pj": 17,
         "g": 4,
@@ -1296,18 +1308,6 @@
         "p": 7,
         "gf": 17,
         "gc": 23,
-        "puntos": 18,
-        "posicion": 13,
-        "ppp": 1.06
-      },
-      {
-        "equipo": "Everton FC",
-        "pj": 17,
-        "g": 4,
-        "e": 6,
-        "p": 7,
-        "gf": 18,
-        "gc": 25,
         "puntos": 18,
         "posicion": 14,
         "ppp": 1.06
@@ -2054,27 +2054,27 @@
       },
       {
         "equipo": "Sport Lisboa e Benfica",
-        "pj": 15,
-        "g": 13,
+        "pj": 16,
+        "g": 14,
         "e": 1,
         "p": 1,
-        "gf": 46,
-        "gc": 14,
-        "puntos": 40,
+        "gf": 49,
+        "gc": 15,
+        "puntos": 43,
         "posicion": 2,
-        "ppp": 2.67
+        "ppp": 2.69
       },
       {
         "equipo": "Sporting Clube de Portugal",
-        "pj": 15,
+        "pj": 16,
         "g": 10,
         "e": 3,
-        "p": 2,
-        "gf": 34,
-        "gc": 16,
+        "p": 3,
+        "gf": 35,
+        "gc": 19,
         "puntos": 33,
         "posicion": 3,
-        "ppp": 2.2
+        "ppp": 2.06
       },
       {
         "equipo": "CD Santa Clara",
@@ -2150,15 +2150,15 @@
       },
       {
         "equipo": "FC Famalicão",
-        "pj": 15,
+        "pj": 16,
         "g": 4,
-        "e": 5,
+        "e": 6,
         "p": 6,
-        "gf": 23,
-        "gc": 25,
-        "puntos": 17,
+        "gf": 25,
+        "gc": 27,
+        "puntos": 18,
         "posicion": 10,
-        "ppp": 1.13
+        "ppp": 1.12
       },
       {
         "equipo": "CD Nacional",
@@ -2209,6 +2209,18 @@
         "ppp": 0.94
       },
       {
+        "equipo": "Casa Pia AC",
+        "pj": 16,
+        "g": 2,
+        "e": 6,
+        "p": 8,
+        "gf": 12,
+        "gc": 27,
+        "puntos": 12,
+        "posicion": 15,
+        "ppp": 0.75
+      },
+      {
         "equipo": "Rio Ave FC",
         "pj": 15,
         "g": 3,
@@ -2217,20 +2229,8 @@
         "gf": 15,
         "gc": 32,
         "puntos": 12,
-        "posicion": 15,
-        "ppp": 0.8
-      },
-      {
-        "equipo": "Casa Pia AC",
-        "pj": 15,
-        "g": 2,
-        "e": 5,
-        "p": 8,
-        "gf": 10,
-        "gc": 25,
-        "puntos": 11,
         "posicion": 16,
-        "ppp": 0.73
+        "ppp": 0.8
       },
       {
         "equipo": "CS Marítimo",
@@ -2928,7 +2928,7 @@
     {
       "liga": "ENG",
       "equipo": "Manchester City",
-      "elo": 1555.4,
+      "elo": 1554.6,
       "equipo_proveedor": "Manchester City FC"
     },
     {
@@ -3006,13 +3006,13 @@
     {
       "liga": "POR",
       "equipo": "Sporting CP",
-      "elo": 1564.2,
+      "elo": 1556.9,
       "equipo_proveedor": "Sporting Clube de Portugal"
     },
     {
       "liga": "POR",
       "equipo": "Benfica",
-      "elo": 1602.0,
+      "elo": 1609.2,
       "equipo_proveedor": "Sport Lisboa e Benfica"
     },
     {
@@ -3047,36 +3047,6 @@
     }
   ],
   "partidos": [
-    {
-      "liga": "POR",
-      "fecha": "2026-12-29T18:45:00Z",
-      "local": "Casa Pia AC",
-      "visitante": "FC Famalicão"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-29T19:30:00Z",
-      "local": "Hull City AFC",
-      "visitante": "Leeds United FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-29T19:30:00Z",
-      "local": "Tottenham Hotspur FC",
-      "visitante": "Brighton & Hove Albion FC"
-    },
-    {
-      "liga": "ENG",
-      "fecha": "2026-12-29T20:15:00Z",
-      "local": "Everton FC",
-      "visitante": "Manchester City FC"
-    },
-    {
-      "liga": "POR",
-      "fecha": "2026-12-29T20:45:00Z",
-      "local": "Sport Lisboa e Benfica",
-      "visitante": "Sporting Clube de Portugal"
-    },
     {
       "liga": "ENG",
       "fecha": "2026-12-30T19:30:00Z",
@@ -3930,6 +3900,12 @@
       "visitante": "AS Roma"
     },
     {
+      "liga": "ESP",
+      "fecha": "2027-01-15T20:00:00Z",
+      "local": "Levante UD",
+      "visitante": "RCD Espanyol de Barcelona"
+    },
+    {
       "liga": "POR",
       "fecha": "2027-01-15T20:15:00Z",
       "local": "FC Alverca",
@@ -3940,6 +3916,12 @@
       "fecha": "2027-01-16T12:30:00Z",
       "local": "Coventry City FC",
       "visitante": "Everton FC"
+    },
+    {
+      "liga": "ESP",
+      "fecha": "2027-01-16T13:00:00Z",
+      "local": "Villarreal CF",
+      "visitante": "Deportivo Alavés"
     },
     {
       "liga": "ITA",
@@ -4008,6 +3990,12 @@
       "visitante": "Fulham FC"
     },
     {
+      "liga": "ESP",
+      "fecha": "2027-01-16T15:15:00Z",
+      "local": "Club Atlético de Madrid",
+      "visitante": "Real Sociedad de Fútbol"
+    },
+    {
       "liga": "NED",
       "fecha": "2027-01-16T15:30:00Z",
       "local": "Telstar 1963",
@@ -4036,6 +4024,12 @@
       "fecha": "2027-01-16T17:30:00+00:00",
       "local": "Eintracht Frankfurt",
       "visitante": "FC Bayern München"
+    },
+    {
+      "liga": "ESP",
+      "fecha": "2027-01-16T17:30:00Z",
+      "local": "Real Betis Balompié",
+      "visitante": "RC Deportivo La Coruña"
     },
     {
       "liga": "ENG",
@@ -4098,6 +4092,12 @@
       "visitante": "ACF Fiorentina"
     },
     {
+      "liga": "ESP",
+      "fecha": "2027-01-16T20:00:00Z",
+      "local": "Málaga CF",
+      "visitante": "Real Madrid CF"
+    },
+    {
       "liga": "NED",
       "fecha": "2027-01-16T20:00:00Z",
       "local": "Fortuna Sittard",
@@ -4110,66 +4110,6 @@
       "visitante": "CF Estrela da Amadora"
     },
     {
-      "liga": "ESP",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Málaga CF",
-      "visitante": "Real Madrid CF"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "FC Barcelona",
-      "visitante": "Elche CF"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Villarreal CF",
-      "visitante": "Deportivo Alavés"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Real Racing Club de Santander",
-      "visitante": "CA Osasuna"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Levante UD",
-      "visitante": "RCD Espanyol de Barcelona"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "RC Celta de Vigo",
-      "visitante": "Valencia CF"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Getafe CF",
-      "visitante": "Athletic Club"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Rayo Vallecano de Madrid",
-      "visitante": "Sevilla FC"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Real Betis Balompié",
-      "visitante": "RC Deportivo La Coruña"
-    },
-    {
-      "liga": "ESP",
-      "fecha": "2027-01-17T00:00:00Z",
-      "local": "Club Atlético de Madrid",
-      "visitante": "Real Sociedad de Fútbol"
-    },
-    {
       "liga": "NED",
       "fecha": "2027-01-17T11:15:00Z",
       "local": "FC Utrecht",
@@ -4180,6 +4120,12 @@
       "fecha": "2027-01-17T11:30:00Z",
       "local": "US Lecce",
       "visitante": "Udinese Calcio"
+    },
+    {
+      "liga": "ESP",
+      "fecha": "2027-01-17T13:00:00Z",
+      "local": "Getafe CF",
+      "visitante": "Athletic Club"
     },
     {
       "liga": "NED",
@@ -4218,6 +4164,12 @@
       "visitante": "SV 07 Elversberg"
     },
     {
+      "liga": "ESP",
+      "fecha": "2027-01-17T15:15:00Z",
+      "local": "FC Barcelona",
+      "visitante": "Elche CF"
+    },
+    {
       "liga": "POR",
       "fecha": "2027-01-17T15:30:00Z",
       "local": "Casa Pia AC",
@@ -4254,6 +4206,12 @@
       "visitante": "Torino FC"
     },
     {
+      "liga": "ESP",
+      "fecha": "2027-01-17T17:30:00Z",
+      "local": "Rayo Vallecano de Madrid",
+      "visitante": "Sevilla FC"
+    },
+    {
       "liga": "POR",
       "fecha": "2027-01-17T18:00:00Z",
       "local": "Académico de Viseu FC",
@@ -4272,6 +4230,12 @@
       "visitante": "Genoa CFC"
     },
     {
+      "liga": "ESP",
+      "fecha": "2027-01-17T20:00:00Z",
+      "local": "RC Celta de Vigo",
+      "visitante": "Valencia CF"
+    },
+    {
       "liga": "POR",
       "fecha": "2027-01-17T20:30:00Z",
       "local": "Rio Ave FC",
@@ -4288,6 +4252,12 @@
       "fecha": "2027-01-18T19:45:00Z",
       "local": "Venezia FC",
       "visitante": "Frosinone Calcio"
+    },
+    {
+      "liga": "ESP",
+      "fecha": "2027-01-18T20:00:00Z",
+      "local": "Real Racing Club de Santander",
+      "visitante": "CA Osasuna"
     },
     {
       "liga": "ENG",
@@ -13366,15 +13336,15 @@
       },
       "Hull City AFC": {
         "local": {
-          "pj": 9,
+          "pj": 10,
           "g": 3,
           "e": 6,
-          "p": 0,
+          "p": 1,
           "gf": 13,
-          "gc": 7,
+          "gc": 12,
           "puntos": 15,
-          "ppp": 1.67,
-          "victorias_pct": 33.33
+          "ppp": 1.5,
+          "victorias_pct": 30.0
         },
         "visitante": {
           "pj": 8,
@@ -13486,15 +13456,15 @@
       },
       "Leeds United FC": {
         "visitante": {
-          "pj": 9,
-          "g": 2,
+          "pj": 10,
+          "g": 3,
           "e": 3,
           "p": 4,
-          "gf": 7,
+          "gf": 12,
           "gc": 10,
-          "puntos": 9,
-          "ppp": 1.0,
-          "victorias_pct": 22.22
+          "puntos": 12,
+          "ppp": 1.2,
+          "victorias_pct": 30.0
         },
         "local": {
           "pj": 8,
@@ -13510,15 +13480,15 @@
       },
       "Everton FC": {
         "local": {
-          "pj": 8,
+          "pj": 9,
           "g": 3,
-          "e": 3,
+          "e": 4,
           "p": 2,
           "gf": 11,
           "gc": 10,
-          "puntos": 12,
-          "ppp": 1.5,
-          "victorias_pct": 37.5
+          "puntos": 13,
+          "ppp": 1.44,
+          "victorias_pct": 33.33
         },
         "visitante": {
           "pj": 9,
@@ -13593,15 +13563,15 @@
           "victorias_pct": 25.0
         },
         "local": {
-          "pj": 9,
+          "pj": 10,
           "g": 4,
-          "e": 3,
+          "e": 4,
           "p": 2,
-          "gf": 12,
-          "gc": 8,
-          "puntos": 15,
-          "ppp": 1.67,
-          "victorias_pct": 44.44
+          "gf": 13,
+          "gc": 9,
+          "puntos": 16,
+          "ppp": 1.6,
+          "victorias_pct": 40.0
         }
       },
       "Manchester City FC": {
@@ -13617,15 +13587,15 @@
           "victorias_pct": 66.67
         },
         "visitante": {
-          "pj": 8,
+          "pj": 9,
           "g": 4,
-          "e": 2,
+          "e": 3,
           "p": 2,
           "gf": 15,
           "gc": 10,
-          "puntos": 14,
-          "ppp": 1.75,
-          "victorias_pct": 50.0
+          "puntos": 15,
+          "ppp": 1.67,
+          "victorias_pct": 44.44
         }
       },
       "AFC Bournemouth": {
@@ -13665,15 +13635,15 @@
           "victorias_pct": 75.0
         },
         "visitante": {
-          "pj": 9,
+          "pj": 10,
           "g": 4,
-          "e": 2,
+          "e": 3,
           "p": 3,
-          "gf": 15,
-          "gc": 8,
-          "puntos": 14,
-          "ppp": 1.56,
-          "victorias_pct": 44.44
+          "gf": 16,
+          "gc": 9,
+          "puntos": 15,
+          "ppp": 1.5,
+          "victorias_pct": 40.0
         }
       },
       "Aston Villa FC": {
@@ -15126,15 +15096,15 @@
       },
       "FC Famalicão": {
         "visitante": {
-          "pj": 8,
+          "pj": 9,
           "g": 2,
-          "e": 3,
+          "e": 4,
           "p": 3,
-          "gf": 13,
-          "gc": 13,
-          "puntos": 9,
-          "ppp": 1.12,
-          "victorias_pct": 25.0
+          "gf": 15,
+          "gc": 15,
+          "puntos": 10,
+          "ppp": 1.11,
+          "victorias_pct": 22.22
         },
         "local": {
           "pj": 7,
@@ -15185,14 +15155,14 @@
           "victorias_pct": 25.0
         },
         "local": {
-          "pj": 7,
+          "pj": 8,
           "g": 0,
-          "e": 1,
+          "e": 2,
           "p": 6,
-          "gf": 2,
-          "gc": 17,
-          "puntos": 1,
-          "ppp": 0.14,
+          "gf": 4,
+          "gc": 19,
+          "puntos": 2,
+          "ppp": 0.25,
           "victorias_pct": 0.0
         }
       },
@@ -15270,15 +15240,15 @@
       },
       "Sporting Clube de Portugal": {
         "visitante": {
-          "pj": 7,
+          "pj": 8,
           "g": 4,
           "e": 2,
-          "p": 1,
-          "gf": 16,
-          "gc": 6,
+          "p": 2,
+          "gf": 17,
+          "gc": 9,
           "puntos": 14,
-          "ppp": 2.0,
-          "victorias_pct": 57.14
+          "ppp": 1.75,
+          "victorias_pct": 50.0
         },
         "local": {
           "pj": 8,
@@ -15438,15 +15408,15 @@
       },
       "Sport Lisboa e Benfica": {
         "local": {
-          "pj": 7,
-          "g": 6,
+          "pj": 8,
+          "g": 7,
           "e": 1,
           "p": 0,
-          "gf": 17,
-          "gc": 6,
-          "puntos": 19,
-          "ppp": 2.71,
-          "victorias_pct": 85.71
+          "gf": 20,
+          "gc": 7,
+          "puntos": 22,
+          "ppp": 2.75,
+          "victorias_pct": 87.5
         },
         "visitante": {
           "pj": 8,
@@ -16647,21 +16617,6 @@
   "candidatos": [
     {
       "liga": "ENG",
-      "fecha": "2026-12-29T20:15:00Z",
-      "local": "Everton FC",
-      "visitante": "Manchester City FC",
-      "favorito": "Manchester City",
-      "equipo_proveedor": "Manchester City FC",
-      "ppp": 2.0,
-      "ppp_rival": 1.06,
-      "bonus_local": 0.0,
-      "valoracion": 0.94,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
-    },
-    {
-      "liga": "ENG",
       "fecha": "2026-12-30T19:30:00Z",
       "local": "Fulham FC",
       "visitante": "Arsenal FC",
@@ -16719,7 +16674,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.6666666666666665,
-      "consultada_en": "2026-12-30T07:51:18.898446+00:00",
+      "consultada_en": "2026-12-30T12:51:35.932953+00:00",
       "ultimo_cambio": "2026-12-30T03:53:34.099045+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -16779,15 +16734,15 @@
       "visitante": "CD Santa Clara",
       "favorito": "Sporting CP",
       "equipo_proveedor": "Sporting Clube de Portugal",
-      "ppp": 2.2,
+      "ppp": 2.06,
       "ppp_rival": 1.81,
       "bonus_local": 0.2,
-      "valoracion": 0.59,
+      "valoracion": 0.45,
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "cuota": 1.3333333333333333,
-      "consultada_en": "2026-12-30T07:52:20.168309+00:00",
-      "ultimo_cambio": "2026-12-30T00:14:04.292503+00:00",
+      "cuota": 1.38,
+      "consultada_en": "2026-12-30T12:51:33.953508+00:00",
+      "ultimo_cambio": "2026-12-30T11:08:01.969122+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
@@ -16825,28 +16780,6 @@
       "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
     },
     {
-      "liga": "ENG",
-      "fecha": "2027-01-03T16:30:00Z",
-      "local": "Manchester City FC",
-      "visitante": "Tottenham Hotspur FC",
-      "favorito": "Manchester City",
-      "equipo_proveedor": "Manchester City FC",
-      "ppp": 2.0,
-      "ppp_rival": 1.35,
-      "bonus_local": 0.2,
-      "valoracion": 0.85,
-      "estado": "Cuota MoviOdds; no verificada en bet365",
-      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "cuota": 1.6153846153846154,
-      "consultada_en": "2026-12-30T07:52:23.424580+00:00",
-      "ultimo_cambio": "2026-12-28T10:08:15.483172+00:00",
-      "cuota_verificada": true,
-      "casa_apuestas": "MoviOdds",
-      "mercado": "1X2",
-      "seleccion": "1",
-      "url_fuente": "https://moviodds.com/odds?sport=soccer"
-    },
-    {
       "liga": "FRA",
       "fecha": "2027-01-03T19:45:00Z",
       "local": "Racing Club de Lens",
@@ -16857,6 +16790,36 @@
       "ppp_rival": 1.43,
       "bonus_local": 0.0,
       "valoracion": 1.07,
+      "cuota": null,
+      "estado": "Pendiente de cuota verificada",
+      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+    },
+    {
+      "liga": "ENG",
+      "fecha": "2027-01-05T19:30:00Z",
+      "local": "Arsenal FC",
+      "visitante": "Brentford FC",
+      "favorito": "Arsenal",
+      "equipo_proveedor": "Arsenal FC",
+      "ppp": 2.24,
+      "ppp_rival": 1.53,
+      "bonus_local": 0.2,
+      "valoracion": 0.91,
+      "cuota": null,
+      "estado": "Pendiente de cuota verificada",
+      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+    },
+    {
+      "liga": "ITA",
+      "fecha": "2027-01-05T19:45:00Z",
+      "local": "AC Milan",
+      "visitante": "ACF Fiorentina",
+      "favorito": "AC Milan",
+      "equipo_proveedor": "AC Milan",
+      "ppp": 2.19,
+      "ppp_rival": 0.75,
+      "bonus_local": 0.2,
+      "valoracion": 1.64,
       "cuota": null,
       "estado": "Pendiente de cuota verificada",
       "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
@@ -16879,7 +16842,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.6666666666666665,
-          "consultada_en": "2026-12-30T07:51:18.898446+00:00",
+          "consultada_en": "2026-12-30T12:51:35.932953+00:00",
           "ultimo_cambio": "2026-12-30T03:53:34.099045+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -16888,21 +16851,21 @@
           "url_fuente": "https://moviodds.com/odds?sport=soccer"
         },
         {
-          "liga": "ENG",
-          "fecha": "2027-01-03T16:30:00Z",
-          "local": "Manchester City FC",
-          "visitante": "Tottenham Hotspur FC",
-          "favorito": "Manchester City",
-          "equipo_proveedor": "Manchester City FC",
-          "ppp": 2.0,
-          "ppp_rival": 1.35,
+          "liga": "POR",
+          "fecha": "2027-01-02T20:30:00Z",
+          "local": "Sporting Clube de Portugal",
+          "visitante": "CD Santa Clara",
+          "favorito": "Sporting CP",
+          "equipo_proveedor": "Sporting Clube de Portugal",
+          "ppp": 2.06,
+          "ppp_rival": 1.81,
           "bonus_local": 0.2,
-          "valoracion": 0.85,
+          "valoracion": 0.45,
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "cuota": 1.6153846153846154,
-          "consultada_en": "2026-12-30T07:52:23.424580+00:00",
-          "ultimo_cambio": "2026-12-28T10:08:15.483172+00:00",
+          "cuota": 1.38,
+          "consultada_en": "2026-12-30T12:51:33.953508+00:00",
+          "ultimo_cambio": "2026-12-30T11:08:01.969122+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
@@ -16910,7 +16873,7 @@
           "url_fuente": "https://moviodds.com/odds?sport=soccer"
         }
       ],
-      "cuota_combinada": 2.692
+      "cuota_combinada": 2.3
     }
   ],
   "fecha_estadisticas_por_liga": {
@@ -16923,15 +16886,15 @@
     "TUR": "2026-12-28T13:43:14.945673+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-30T07:52:25.648170+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-30T12:51:37.386589+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 787,
+    "partidos_proveedor": 878,
     "candidatos": 13,
     "candidatos_sin_hora": 0,
-    "emparejamientos_unicos": 4,
-    "emparejados_con_mercado_1x2_vigente": 4,
-    "selecciones_en_rango": 3,
-    "emparejados_con_favorito_identificado": 4,
+    "emparejamientos_unicos": 3,
+    "emparejados_con_mercado_1x2_vigente": 3,
+    "selecciones_en_rango": 2,
+    "emparejados_con_favorito_identificado": 3,
     "sin_cuota_vigente_del_favorito": 0,
     "cuotas_fuera_de_1_20_a_1_80": 1,
     "candidatos_con_nombres_exactos_en_proveedor": 1,
@@ -16939,11 +16902,11 @@
     "nombres_coincidentes_con_horario_mas_de_3h": 0,
     "nombres_coincidentes_sin_hora_proveedor": 0,
     "detalle_mercado_1x2": {
-      "con_grupo_1x2": 4,
-      "grupo_1x2_con_cotizaciones_recientes": 4
+      "con_grupo_1x2": 3,
+      "grupo_1x2_con_cotizaciones_recientes": 3
     },
     "formatos_fechas_cuotas": {
-      "ts:iso_con_zona": 12
+      "ts:iso_con_zona": 9
     },
     "propuestas_equivalencias_no_validadas": [
       {
@@ -17011,14 +16974,25 @@
             "Getafe"
           ]
         ]
+      },
+      {
+        "local": "AC Milan",
+        "visitante": "ACF Fiorentina",
+        "posibles": [
+          [
+            0.935,
+            "AC Milan",
+            "Fiorentina"
+          ]
+        ]
       }
     ],
-    "partidos_con_polled_at": 4,
+    "partidos_con_polled_at": 3,
     "antiguedad_comprobacion_minima_minutos": 0.0,
-    "antiguedad_comprobacion_maxima_minutos": 1.1,
-    "antiguedad_1x2_minima_minutos": 218.8,
-    "antiguedad_1x2_maxima_minutos": 2744.2,
+    "antiguedad_comprobacion_maxima_minutos": 0.2,
+    "antiguedad_1x2_minima_minutos": 36.2,
+    "antiguedad_1x2_maxima_minutos": 538.1,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 12
+    "cotizaciones_1x2_mas_de_60_minutos": 6
   }
 }
