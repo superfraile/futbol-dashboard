@@ -16673,9 +16673,9 @@
       "valoracion": 0.87,
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "cuota": 1.6666666666666665,
-      "consultada_en": "2026-12-30T22:00:09.994691+00:00",
-      "ultimo_cambio": "2026-12-30T03:53:34.099045+00:00",
+      "cuota": 1.7,
+      "consultada_en": "2026-12-31T02:36:19.922694+00:00",
+      "ultimo_cambio": "2026-12-30T23:29:18.337029+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
@@ -16740,9 +16740,9 @@
       "valoracion": 0.45,
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "cuota": 1.38,
-      "consultada_en": "2026-12-30T22:00:09.339838+00:00",
-      "ultimo_cambio": "2026-12-30T11:08:01.969122+00:00",
+      "cuota": 1.3636363636363638,
+      "consultada_en": "2026-12-31T02:35:56.634542+00:00",
+      "ultimo_cambio": "2026-12-30T23:30:54.479086+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
@@ -16805,9 +16805,16 @@
       "ppp_rival": 1.53,
       "bonus_local": 0.2,
       "valoracion": 0.91,
-      "cuota": null,
-      "estado": "Pendiente de cuota verificada",
-      "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+      "cuota": 1.5,
+      "estado": "Cuota MoviOdds; no verificada en bet365",
+      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
+      "consultada_en": "2026-12-31T02:35:51.777478+00:00",
+      "ultimo_cambio": "2026-12-31T02:20:30.039852+00:00",
+      "cuota_verificada": true,
+      "casa_apuestas": "MoviOdds",
+      "mercado": "1X2",
+      "seleccion": "1",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer"
     },
     {
       "liga": "ITA",
@@ -16841,9 +16848,9 @@
           "valoracion": 0.87,
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "cuota": 1.6666666666666665,
-          "consultada_en": "2026-12-30T22:00:09.994691+00:00",
-          "ultimo_cambio": "2026-12-30T03:53:34.099045+00:00",
+          "cuota": 1.7,
+          "consultada_en": "2026-12-31T02:36:19.922694+00:00",
+          "ultimo_cambio": "2026-12-30T23:29:18.337029+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
@@ -16851,21 +16858,21 @@
           "url_fuente": "https://moviodds.com/odds?sport=soccer"
         },
         {
-          "liga": "POR",
-          "fecha": "2027-01-02T20:30:00Z",
-          "local": "Sporting Clube de Portugal",
-          "visitante": "CD Santa Clara",
-          "favorito": "Sporting CP",
-          "equipo_proveedor": "Sporting Clube de Portugal",
-          "ppp": 2.06,
-          "ppp_rival": 1.81,
+          "liga": "ENG",
+          "fecha": "2027-01-05T19:30:00Z",
+          "local": "Arsenal FC",
+          "visitante": "Brentford FC",
+          "favorito": "Arsenal",
+          "equipo_proveedor": "Arsenal FC",
+          "ppp": 2.24,
+          "ppp_rival": 1.53,
           "bonus_local": 0.2,
-          "valoracion": 0.45,
+          "valoracion": 0.91,
+          "cuota": 1.5,
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "cuota": 1.38,
-          "consultada_en": "2026-12-30T22:00:09.339838+00:00",
-          "ultimo_cambio": "2026-12-30T11:08:01.969122+00:00",
+          "consultada_en": "2026-12-31T02:35:51.777478+00:00",
+          "ultimo_cambio": "2026-12-31T02:20:30.039852+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
@@ -16873,7 +16880,7 @@
           "url_fuente": "https://moviodds.com/odds?sport=soccer"
         }
       ],
-      "cuota_combinada": 2.3
+      "cuota_combinada": 2.55
     }
   ],
   "fecha_estadisticas_por_liga": {
@@ -16886,15 +16893,15 @@
     "TUR": "2026-12-28T13:43:14.945673+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2026-12-30T22:01:45.576776+00:00",
+  "ultima_actualizacion_cuotas": "2026-12-31T02:36:28.775924+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 844,
+    "partidos_proveedor": 855,
     "candidatos": 13,
     "candidatos_sin_hora": 0,
-    "emparejamientos_unicos": 2,
-    "emparejados_con_mercado_1x2_vigente": 2,
-    "selecciones_en_rango": 2,
-    "emparejados_con_favorito_identificado": 2,
+    "emparejamientos_unicos": 3,
+    "emparejados_con_mercado_1x2_vigente": 3,
+    "selecciones_en_rango": 3,
+    "emparejados_con_favorito_identificado": 3,
     "sin_cuota_vigente_del_favorito": 0,
     "cuotas_fuera_de_1_20_a_1_80": 0,
     "candidatos_con_nombres_exactos_en_proveedor": 0,
@@ -16902,11 +16909,11 @@
     "nombres_coincidentes_con_horario_mas_de_3h": 0,
     "nombres_coincidentes_sin_hora_proveedor": 0,
     "detalle_mercado_1x2": {
-      "con_grupo_1x2": 2,
-      "grupo_1x2_con_cotizaciones_recientes": 2
+      "con_grupo_1x2": 3,
+      "grupo_1x2_con_cotizaciones_recientes": 3
     },
     "formatos_fechas_cuotas": {
-      "ts:iso_con_zona": 6
+      "ts:iso_con_zona": 9
     },
     "propuestas_equivalencias_no_validadas": [
       {
@@ -16965,11 +16972,11 @@
         ]
       }
     ],
-    "partidos_con_polled_at": 2,
-    "antiguedad_comprobacion_minima_minutos": 1.6,
-    "antiguedad_comprobacion_maxima_minutos": 1.6,
-    "antiguedad_1x2_minima_minutos": 653.3,
-    "antiguedad_1x2_maxima_minutos": 1088.2,
+    "partidos_con_polled_at": 3,
+    "antiguedad_comprobacion_minima_minutos": 0.1,
+    "antiguedad_comprobacion_maxima_minutos": 0.6,
+    "antiguedad_1x2_minima_minutos": 16.0,
+    "antiguedad_1x2_maxima_minutos": 1362.9,
     "cotizaciones_1x2_futuras": 0,
     "cotizaciones_1x2_mas_de_60_minutos": 6
   }
