@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "ultima_actualizacion": "2027-01-01T13:40:31.548520+00:00",
+  "ultima_actualizacion": "2027-01-02T12:15:36.287858+00:00",
   "fuente": "OpenLigaDB (https://www.openligadb.de), ODbL 1.0; GER; football-data.org (PL; ENG); football-data.org (PD; ESP); football-data.org (SA; ITA); football-data.org (FL1; FRA); football-data.org (PPL; POR); football-data.org (DED; NED); SportAPI.ai (https://sportapi.ai/); clasificación y calendario de DEN,SCO,GRE,SUI,TUR",
   "ligas": {
     "GER": [
@@ -1181,6 +1181,18 @@
         "ppp": 1.89
       },
       {
+        "equipo": "Leeds United FC",
+        "pj": 19,
+        "g": 9,
+        "e": 6,
+        "p": 4,
+        "gf": 30,
+        "gc": 15,
+        "puntos": 33,
+        "posicion": 4,
+        "ppp": 1.74
+      },
+      {
         "equipo": "Liverpool FC",
         "pj": 18,
         "g": 9,
@@ -1189,20 +1201,8 @@
         "gf": 29,
         "gc": 19,
         "puntos": 33,
-        "posicion": 4,
-        "ppp": 1.83
-      },
-      {
-        "equipo": "Leeds United FC",
-        "pj": 18,
-        "g": 8,
-        "e": 6,
-        "p": 4,
-        "gf": 27,
-        "gc": 14,
-        "puntos": 30,
         "posicion": 5,
-        "ppp": 1.67
+        "ppp": 1.83
       },
       {
         "equipo": "Brentford FC",
@@ -1302,15 +1302,15 @@
       },
       {
         "equipo": "Everton FC",
-        "pj": 18,
+        "pj": 19,
         "g": 4,
         "e": 7,
-        "p": 7,
-        "gf": 18,
-        "gc": 25,
+        "p": 8,
+        "gf": 19,
+        "gc": 28,
         "puntos": 19,
         "posicion": 14,
-        "ppp": 1.06
+        "ppp": 1.0
       },
       {
         "equipo": "Manchester United FC",
@@ -2661,18 +2661,6 @@
     }
   ],
   "partidos": [
-    {
-      "liga": "ENG",
-      "fecha": "2027-01-01T20:00:00Z",
-      "local": "Leeds United FC",
-      "visitante": "Everton FC"
-    },
-    {
-      "liga": "ITA",
-      "fecha": "2027-01-02T11:30:00Z",
-      "local": "Cagliari Calcio",
-      "visitante": "Genoa CFC"
-    },
     {
       "liga": "SCO",
       "fecha": "2027-01-02T12:30:00+00:00",
@@ -5022,32 +5010,8 @@
     {
       "liga": "FRA",
       "fecha": "2027-02-13T00:00:00Z",
-      "local": "Paris FC",
-      "visitante": "ES Troyes AC"
-    },
-    {
-      "liga": "FRA",
-      "fecha": "2027-02-13T00:00:00Z",
       "local": "Le Mans FC",
       "visitante": "Paris Saint-Germain FC"
-    },
-    {
-      "liga": "FRA",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "FC Lorient",
-      "visitante": "Le Havre AC"
-    },
-    {
-      "liga": "FRA",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "AJ Auxerre",
-      "visitante": "RC Strasbourg Alsace"
-    },
-    {
-      "liga": "FRA",
-      "fecha": "2027-02-13T00:00:00Z",
-      "local": "Toulouse FC",
-      "visitante": "AS Monaco FC"
     },
     {
       "liga": "FRA",
@@ -5120,6 +5084,24 @@
       "fecha": "2027-02-13T19:00:00Z",
       "local": "PSV",
       "visitante": "FC Twente '65"
+    },
+    {
+      "liga": "FRA",
+      "fecha": "2027-02-13T19:45:00Z",
+      "local": "Paris FC",
+      "visitante": "ES Troyes AC"
+    },
+    {
+      "liga": "FRA",
+      "fecha": "2027-02-13T19:45:00Z",
+      "local": "FC Lorient",
+      "visitante": "Le Havre AC"
+    },
+    {
+      "liga": "FRA",
+      "fecha": "2027-02-13T19:45:00Z",
+      "local": "AJ Auxerre",
+      "visitante": "RC Strasbourg Alsace"
     },
     {
       "liga": "NED",
@@ -5318,6 +5300,12 @@
       "fecha": "2027-02-14T13:30:00Z",
       "local": "Willem II Tilburg",
       "visitante": "Sparta Rotterdam"
+    },
+    {
+      "liga": "FRA",
+      "fecha": "2027-02-14T14:00:00Z",
+      "local": "Toulouse FC",
+      "visitante": "AS Monaco FC"
     },
     {
       "liga": "GER",
@@ -12997,15 +12985,15 @@
           "victorias_pct": 30.0
         },
         "local": {
-          "pj": 8,
-          "g": 5,
+          "pj": 9,
+          "g": 6,
           "e": 3,
           "p": 0,
-          "gf": 15,
-          "gc": 4,
-          "puntos": 18,
-          "ppp": 2.25,
-          "victorias_pct": 62.5
+          "gf": 18,
+          "gc": 5,
+          "puntos": 21,
+          "ppp": 2.33,
+          "victorias_pct": 66.67
         }
       },
       "Everton FC": {
@@ -13021,15 +13009,15 @@
           "victorias_pct": 33.33
         },
         "visitante": {
-          "pj": 9,
+          "pj": 10,
           "g": 1,
           "e": 3,
-          "p": 5,
-          "gf": 7,
-          "gc": 15,
+          "p": 6,
+          "gf": 8,
+          "gc": 18,
           "puntos": 6,
-          "ppp": 0.67,
-          "victorias_pct": 11.11
+          "ppp": 0.6,
+          "victorias_pct": 10.0
         }
       },
       "Crystal Palace FC": {
@@ -15388,9 +15376,9 @@
       "valoracion": 0.87,
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-      "cuota": 1.65,
-      "consultada_en": "2027-01-02T11:23:56.427160+00:00",
-      "ultimo_cambio": "2027-01-02T09:21:23.356974+00:00",
+      "cuota": 1.7,
+      "consultada_en": "2027-01-02T12:15:35.631586+00:00",
+      "ultimo_cambio": "2027-01-02T12:14:19.187668+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
       "mercado": "1X2",
@@ -15456,7 +15444,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.4,
-      "consultada_en": "2027-01-02T11:23:58.197599+00:00",
+      "consultada_en": "2027-01-02T12:15:06.347770+00:00",
       "ultimo_cambio": "2027-01-02T10:38:59.755356+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -15523,7 +15511,7 @@
       "estado": "Cuota MoviOdds; no verificada en bet365",
       "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
       "cuota": 1.5333333333333332,
-      "consultada_en": "2027-01-02T11:23:51.145787+00:00",
+      "consultada_en": "2027-01-02T12:15:28.311699+00:00",
       "ultimo_cambio": "2026-12-31T07:42:16.757037+00:00",
       "cuota_verificada": true,
       "casa_apuestas": "MoviOdds",
@@ -15560,6 +15548,28 @@
       "cuota": null,
       "estado": "Pendiente de cuota verificada",
       "motivo_cuota_moviodds": "Partido sin coincidencia inequívoca en MoviOdds"
+    },
+    {
+      "liga": "GER",
+      "fecha": "2027-01-08T19:30:00+00:00",
+      "local": "Borussia Dortmund",
+      "visitante": "1. FSV Mainz 05",
+      "favorito": "Dortmund",
+      "equipo_proveedor": "Borussia Dortmund",
+      "ppp": 2.14,
+      "ppp_rival": 1.21,
+      "bonus_local": 0.2,
+      "valoracion": 1.13,
+      "cuota": 1.6,
+      "estado": "Cuota MoviOdds; no verificada en bet365",
+      "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
+      "consultada_en": "2027-01-02T12:14:29.408244+00:00",
+      "ultimo_cambio": "2026-12-24T09:26:04.067867+00:00",
+      "cuota_verificada": true,
+      "casa_apuestas": "MoviOdds",
+      "mercado": "1X2",
+      "seleccion": "1",
+      "url_fuente": "https://moviodds.com/odds?sport=soccer"
     }
   ],
   "dobles": [
@@ -15578,13 +15588,62 @@
           "valoracion": 0.87,
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
-          "cuota": 1.65,
-          "consultada_en": "2027-01-02T11:23:56.427160+00:00",
-          "ultimo_cambio": "2027-01-02T09:21:23.356974+00:00",
+          "cuota": 1.7,
+          "consultada_en": "2027-01-02T12:15:35.631586+00:00",
+          "ultimo_cambio": "2027-01-02T12:14:19.187668+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
           "mercado": "1X2",
           "seleccion": "2",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+        },
+        {
+          "liga": "GER",
+          "fecha": "2027-01-08T19:30:00+00:00",
+          "local": "Borussia Dortmund",
+          "visitante": "1. FSV Mainz 05",
+          "favorito": "Dortmund",
+          "equipo_proveedor": "Borussia Dortmund",
+          "ppp": 2.14,
+          "ppp_rival": 1.21,
+          "bonus_local": 0.2,
+          "valoracion": 1.13,
+          "cuota": 1.6,
+          "estado": "Cuota MoviOdds; no verificada en bet365",
+          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
+          "consultada_en": "2027-01-02T12:14:29.408244+00:00",
+          "ultimo_cambio": "2026-12-24T09:26:04.067867+00:00",
+          "cuota_verificada": true,
+          "casa_apuestas": "MoviOdds",
+          "mercado": "1X2",
+          "seleccion": "1",
+          "url_fuente": "https://moviodds.com/odds?sport=soccer"
+        }
+      ],
+      "cuota_combinada": 2.72
+    },
+    {
+      "partidos": [
+        {
+          "liga": "POR",
+          "fecha": "2027-01-02T20:30:00Z",
+          "local": "Sporting Clube de Portugal",
+          "visitante": "CD Santa Clara",
+          "favorito": "Sporting CP",
+          "equipo_proveedor": "Sporting Clube de Portugal",
+          "ppp": 2.06,
+          "ppp_rival": 1.81,
+          "bonus_local": 0.2,
+          "valoracion": 0.45,
+          "estado": "Cuota MoviOdds; no verificada en bet365",
+          "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
+          "cuota": 1.4,
+          "consultada_en": "2027-01-02T12:15:06.347770+00:00",
+          "ultimo_cambio": "2027-01-02T10:38:59.755356+00:00",
+          "cuota_verificada": true,
+          "casa_apuestas": "MoviOdds",
+          "mercado": "1X2",
+          "seleccion": "1",
           "url_fuente": "https://moviodds.com/odds?sport=soccer"
         },
         {
@@ -15601,7 +15660,7 @@
           "estado": "Cuota MoviOdds; no verificada en bet365",
           "motivo_cuota_moviodds": "Cuota MoviOdds disponible",
           "cuota": 1.5333333333333332,
-          "consultada_en": "2027-01-02T11:23:51.145787+00:00",
+          "consultada_en": "2027-01-02T12:15:28.311699+00:00",
           "ultimo_cambio": "2026-12-31T07:42:16.757037+00:00",
           "cuota_verificada": true,
           "casa_apuestas": "MoviOdds",
@@ -15610,7 +15669,7 @@
           "url_fuente": "https://moviodds.com/odds?sport=soccer"
         }
       ],
-      "cuota_combinada": 2.53
+      "cuota_combinada": 2.147
     }
   ],
   "fecha_estadisticas_por_liga": {
@@ -15621,15 +15680,15 @@
     "TUR": "2026-12-28T13:43:14.945673+00:00"
   },
   "favoritos_validados": true,
-  "ultima_actualizacion_cuotas": "2027-01-02T11:24:03.529690+00:00",
+  "ultima_actualizacion_cuotas": "2027-01-02T12:15:37.969525+00:00",
   "diagnostico_cuotas": {
-    "partidos_proveedor": 953,
-    "candidatos": 11,
+    "partidos_proveedor": 971,
+    "candidatos": 12,
     "candidatos_sin_hora": 0,
-    "emparejamientos_unicos": 3,
-    "emparejados_con_mercado_1x2_vigente": 3,
-    "selecciones_en_rango": 3,
-    "emparejados_con_favorito_identificado": 3,
+    "emparejamientos_unicos": 4,
+    "emparejados_con_mercado_1x2_vigente": 4,
+    "selecciones_en_rango": 4,
+    "emparejados_con_favorito_identificado": 4,
     "sin_cuota_vigente_del_favorito": 0,
     "cuotas_fuera_de_1_20_a_1_80": 0,
     "candidatos_con_nombres_exactos_en_proveedor": 0,
@@ -15637,11 +15696,11 @@
     "nombres_coincidentes_con_horario_mas_de_3h": 0,
     "nombres_coincidentes_sin_hora_proveedor": 0,
     "detalle_mercado_1x2": {
-      "con_grupo_1x2": 3,
-      "grupo_1x2_con_cotizaciones_recientes": 3
+      "con_grupo_1x2": 4,
+      "grupo_1x2_con_cotizaciones_recientes": 4
     },
     "formatos_fechas_cuotas": {
-      "ts:iso_con_zona": 9
+      "ts:iso_con_zona": 12
     },
     "propuestas_equivalencias_no_validadas": [
       {
@@ -15711,12 +15770,12 @@
         ]
       }
     ],
-    "partidos_con_polled_at": 3,
-    "antiguedad_comprobacion_minima_minutos": 0.1,
-    "antiguedad_comprobacion_maxima_minutos": 0.2,
-    "antiguedad_1x2_minima_minutos": 45.1,
-    "antiguedad_1x2_maxima_minutos": 3509.5,
+    "partidos_con_polled_at": 4,
+    "antiguedad_comprobacion_minima_minutos": 0.0,
+    "antiguedad_comprobacion_maxima_minutos": 1.1,
+    "antiguedad_1x2_minima_minutos": 1.3,
+    "antiguedad_1x2_maxima_minutos": 13129.6,
     "cotizaciones_1x2_futuras": 0,
-    "cotizaciones_1x2_mas_de_60_minutos": 6
+    "cotizaciones_1x2_mas_de_60_minutos": 10
   }
 }
